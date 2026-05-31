@@ -30,11 +30,16 @@ class ChromaRetriever:
         self.last_timings: dict[str, float] = {}
         self._load_lock = threading.RLock()
 
-    def search(self, query: str, top_k: int | None = None) -> list[SearchResult]:
+    def search(self, query: str, top_k: int | None = None, manual_hint: str | None = None) -> list[SearchResult]:
         top_k = top_k or self.config.retrieval.top_k
-        return self.search_many([query], top_k=top_k).get(query, [])
+        return self.search_many([query], top_k=top_k, manual_hint=manual_hint).get(query, [])
 
-    def search_many(self, queries: list[str], top_k: int | None = None) -> dict[str, list[SearchResult]]:
+    def search_many(
+        self,
+        queries: list[str],
+        top_k: int | None = None,
+        manual_hint: str | None = None,
+    ) -> dict[str, list[SearchResult]]:
         total_start = time.perf_counter()
         self._lazy_load()
         top_k = top_k or self.config.retrieval.top_k
@@ -48,23 +53,28 @@ class ChromaRetriever:
         if not clean_queries:
             return {}
 
+        search_top_k = max(top_k, top_k * 8 if manual_hint else top_k)
+
         vector_start = time.perf_counter()
-        vector_map = self._vector_search_many(clean_queries, top_k)
+        vector_map = self._vector_search_many(clean_queries, search_top_k)
         vector_ms = (time.perf_counter() - vector_start) * 1000
 
         lexical_start = time.perf_counter()
-        lexical_map = {query: self._lexical_search(query, top_k) for query in clean_queries}
+        lexical_map = {query: self._lexical_search(query, search_top_k) for query in clean_queries}
         lexical_ms = (time.perf_counter() - lexical_start) * 1000
 
         result: dict[str, list[SearchResult]] = {}
         for query in clean_queries:
-            result[query] = self._merge_rows([*vector_map.get(query, []), *lexical_map.get(query, [])], top_k)
+            rows = [*vector_map.get(query, []), *lexical_map.get(query, [])]
+            rows = self._filter_by_manual_hint(rows, manual_hint)
+            result[query] = self._merge_rows(rows, top_k)
 
         self.last_timings = {
             "retriever_total_ms": round((time.perf_counter() - total_start) * 1000, 2),
             "vector_search_ms": round(vector_ms, 2),
             "lexical_search_ms": round(lexical_ms, 2),
             "query_count": float(len(clean_queries)),
+            "manual_hint": manual_hint or "",
         }
         return result
 
@@ -96,6 +106,11 @@ class ChromaRetriever:
             if existing is None or item.score > existing.score:
                 merged[item.chunk_id] = item
         return sorted(merged.values(), key=lambda row: row.score, reverse=True)[:top_k]
+
+    def _filter_by_manual_hint(self, rows: list[SearchResult], manual_hint: str | None) -> list[SearchResult]:
+        if not manual_hint:
+            return rows
+        return [row for row in rows if str(row.metadata.get("manual_id", "")).strip() == manual_hint]
 
     def _vector_search(self, query: str, top_k: int) -> list[SearchResult]:
         embedding = self._embedder.encode([query], normalize_embeddings=True).tolist()[0]
@@ -284,6 +299,33 @@ class ChromaRetriever:
 def _query_terms(query: str) -> set[str]:
     lowered = query.lower()
     terms = set(re.findall(r"[a-zA-Z]+[0-9a-zA-Z]*|[0-9]+", lowered))
+    terms -= {
+        "a",
+        "an",
+        "and",
+        "are",
+        "can",
+        "do",
+        "does",
+        "for",
+        "how",
+        "i",
+        "if",
+        "in",
+        "is",
+        "it",
+        "my",
+        "of",
+        "on",
+        "or",
+        "the",
+        "to",
+        "what",
+        "when",
+        "with",
+        "you",
+        "your",
+    }
     domain_terms = [
         "电钻",
         "充电器",
@@ -313,6 +355,55 @@ def _query_terms(query: str) -> set[str]:
         "维修",
         "同样故障",
         "质保",
+        "吹风机",
+        "化油器",
+        "冷机",
+        "热机",
+        "空调",
+        "遥控器",
+        "滤网",
+        "等离子",
+        "蒸汽清洁机",
+        "人体工学椅",
+        "扶手",
+        "洗碗机",
+        "专用盐",
+        "亮碟剂",
+        "空气净化器",
+        "灰尘传感器",
+        "健身单车",
+        "控制台",
+        "心率",
+        "发电机",
+        "燃油",
+        "火花塞",
+        "发动机",
+        "摩托艇",
+        "水泵",
+        "温控器",
+        "热泵",
+        "VR头显",
+        "功能键盘",
+        "儿童电动摩托车",
+        "蓝牙激光鼠标",
+        "烤箱",
+        "相机",
+        "安装",
+        "拆卸",
+        "清洁",
+        "更换",
+        "设置",
+        "启动",
+        "关闭",
+        "调节",
+        "检查",
+        "技术规格",
+        "规格",
+        "防护装备",
+        "安全要点",
+        "燃油排空",
+        "排空燃油",
+        "烤箱外部",
     ]
     for term in domain_terms:
         if term in query:
