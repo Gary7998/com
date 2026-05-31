@@ -1,0 +1,14 @@
+.venv/
+.venv39/
+__pycache__/
+*.py[cod]
+.vite/
+web/node_modules/
+data/uploads/
+data/processed/chroma_db/
+data/processed/eval_logs/
+data/processed/eval_logs_*/
+data/processed/*smoke*.json
+data/processed/*smoke*.csv
+data/processed/vite_test.*.log
+models/

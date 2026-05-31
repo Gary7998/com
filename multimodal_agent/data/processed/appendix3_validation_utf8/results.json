@@ -1,0 +1,1565 @@
+[
+  {
+    "case": {
+      "id": "appendix3_1",
+      "question": "我的DCB107 或 DCB112型号电钻指示灯闪烁时，这些闪烁标识代表什么含义？",
+      "expected_keywords": [
+        "DCB107",
+        "DCB112",
+        "充电中",
+        "已充满",
+        "过热",
+        "过冷"
+      ],
+      "expected_source_hint": [
+        "drill0_04",
+        "drill0_05",
+        "drill0_06"
+      ]
+    },
+    "result": {
+      "answer": "手册中未找到足够相关的内容，建议补充产品型号、故障代码或联系人工客服。",
+      "intent": {
+        "intent": "询问电钻指示灯闪烁的含义",
+        "question_type": "状态灯解释",
+        "image_description": "无",
+        "search_queries": [
+          "DCB107电钻指示灯闪烁含义",
+          "DCB112电钻指示灯闪烁含义"
+        ],
+        "answer_format": "原因解释"
+      },
+      "retrieved_chunks": [
+        {
+          "chunk_id": "发电机手册_s036_t001_img001_Manual18_36_caption",
+          "score": 0.18624651432037354,
+          "metadata": {
+            "page": 36,
+            "title_path": "AE00953 过载指示灯",
+            "chunk_id": "发电机手册_s036_t001_img001_Manual18_36_caption",
+            "manual_id": "发电机手册",
+            "type": "image_caption",
+            "bbox_json": "[]",
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual18_36.jpg\"]",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual18_36.jpg"
+            ]
+          },
+          "text": "手册插图 Manual18_36.jpg，关联内容：# AE00953 过载指示灯 检测到外接电气设备过载、逆变器控制单元过热或交流输出电压升高时，过载指示灯①亮起，电子断路器启动，停止发电以保护发电机及外接电气设备。交流指示灯（绿色）熄灭，过载指示灯（红色）常亮，但发动机不会停机。 [相关插图] 过载指示灯亮起且停止发电时，请按以下步骤操作： 1. 关闭所有外接电气设备并停机。 2. 将外接电气设备总功率降"
+        },
+        {
+          "chunk_id": "发电机手册_s036_t001",
+          "score": 0.18094980716705322,
+          "metadata": {
+            "title_path": "AE00953 过载指示灯",
+            "manual_id": "发电机手册",
+            "page": 36,
+            "type": "text",
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual18_36.jpg\"]",
+            "bbox_json": "[]",
+            "chunk_id": "发电机手册_s036_t001",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual18_36.jpg"
+            ]
+          },
+          "text": "# AE00953 过载指示灯 检测到外接电气设备过载、逆变器控制单元过热或交流输出电压升高时，过载指示灯①亮起，电子断路器启动，停止发电以保护发电机及外接电气设备。交流指示灯（绿色）熄灭，过载指示灯（红色）常亮，但发动机不会停机。 [相关插图] 过载指示灯亮起且停止发电时，请按以下步骤操作： 1. 关闭所有外接电气设备并停机。 2. 将外接电气设备总功率降至适用范围内。 3. 检查冷却进气口及控制单元周围是否堵塞，如有堵塞请清除。 4. 检查完毕后重新启动发动机。"
+        },
+        {
+          "chunk_id": "空调手册_s082_t001",
+          "score": 0.17334508895874023,
+          "metadata": {
+            "title_path": "自诊断功能",
+            "manual_id": "空调手册",
+            "chunk_id": "空调手册_s082_t001",
+            "page": 82,
+            "linked_images_json": "[]",
+            "bbox_json": "[]",
+            "type": "text",
+            "bbox": [],
+            "linked_images": []
+          },
+          "text": "# 自诊断功能 本产品内置自诊断功能，若发生故障，室内机指示灯会以 2 秒为间隔闪烁，出现此情况请联系当地经销商或服务中心。"
+        },
+        {
+          "chunk_id": "相机手册_s014_t001",
+          "score": 0.17000693082809448,
+          "metadata": {
+            "linked_images_json": "[]",
+            "title_path": "■ 闪光灯设置 选择以下设置之一。",
+            "manual_id": "相机手册",
+            "type": "text",
+            "page": 14,
+            "chunk_id": "相机手册_s014_t001",
+            "bbox_json": "[]",
+            "bbox": [],
+            "linked_images": []
+          },
+          "text": "# ■ 闪光灯设置 选择以下设置之一。"
+        },
+        {
+          "chunk_id": "相机手册_s014_t001",
+          "score": 0.1652926206588745,
+          "metadata": {
+            "bbox_json": "[]",
+            "type": "text",
+            "linked_images_json": "[]",
+            "page": 14,
+            "manual_id": "相机手册",
+            "chunk_id": "相机手册_s014_t001",
+            "title_path": "■ 闪光灯设置 选择以下设置之一。",
+            "bbox": [],
+            "linked_images": []
+          },
+          "text": "# ■ 闪光灯设置 选择以下设置之一。"
+        },
+        {
+          "chunk_id": "水泵手册_s051_t001",
+          "score": 0.16093683242797852,
+          "metadata": {
+            "type": "text",
+            "manual_id": "水泵手册",
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual31_45.jpg\"]",
+            "bbox_json": "[]",
+            "title_path": "电路图",
+            "page": 51,
+            "chunk_id": "水泵手册_s051_t001",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual31_45.jpg"
+            ]
+          },
+          "text": "# 电路图 [相关插图] ①机油警告灯 ②发动机开关 ③TCI单元 ④火花塞 ⑤油位开关 ⑥机油警告单元 色标 R红色 Y黄色 B黑色 L蓝色 B/W黑/白"
+        },
+        {
+          "chunk_id": "空调手册_s082_t001",
+          "score": 0.15944766998291016,
+          "metadata": {
+            "linked_images_json": "[]",
+            "chunk_id": "空调手册_s082_t001",
+            "bbox_json": "[]",
+            "manual_id": "空调手册",
+            "page": 82,
+            "type": "text",
+            "title_path": "自诊断功能",
+            "bbox": [],
+            "linked_images": []
+          },
+          "text": "# 自诊断功能 本产品内置自诊断功能，若发生故障，室内机指示灯会以 2 秒为间隔闪烁，出现此情况请联系当地经销商或服务中心。"
+        },
+        {
+          "chunk_id": "水泵手册_s051_t001",
+          "score": 0.15855544805526733,
+          "metadata": {
+            "manual_id": "水泵手册",
+            "title_path": "电路图",
+            "type": "text",
+            "chunk_id": "水泵手册_s051_t001",
+            "bbox_json": "[]",
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual31_45.jpg\"]",
+            "page": 51,
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual31_45.jpg"
+            ]
+          },
+          "text": "# 电路图 [相关插图] ①机油警告灯 ②发动机开关 ③TCI单元 ④火花塞 ⑤油位开关 ⑥机油警告单元 色标 R红色 Y黄色 B黑色 L蓝色 B/W黑/白"
+        },
+        {
+          "chunk_id": "发电机手册_s036_t001",
+          "score": 0.1500176191329956,
+          "metadata": {
+            "manual_id": "发电机手册",
+            "title_path": "AE00953 过载指示灯",
+            "type": "text",
+            "chunk_id": "发电机手册_s036_t001",
+            "bbox_json": "[]",
+            "page": 36,
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual18_36.jpg\"]",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual18_36.jpg"
+            ]
+          },
+          "text": "# AE00953 过载指示灯 检测到外接电气设备过载、逆变器控制单元过热或交流输出电压升高时，过载指示灯①亮起，电子断路器启动，停止发电以保护发电机及外接电气设备。交流指示灯（绿色）熄灭，过载指示灯（红色）常亮，但发动机不会停机。 [相关插图] 过载指示灯亮起且停止发电时，请按以下步骤操作： 1. 关闭所有外接电气设备并停机。 2. 将外接电气设备总功率降至适用范围内。 3. 检查冷却进气口及控制单元周围是否堵塞，如有堵塞请清除。 4. 检查完毕后重新启动发动机。"
+        },
+        {
+          "chunk_id": "发电机手册_s036_t001_img001_Manual18_36_caption",
+          "score": 0.14877957105636597,
+          "metadata": {
+            "bbox_json": "[]",
+            "page": 36,
+            "chunk_id": "发电机手册_s036_t001_img001_Manual18_36_caption",
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual18_36.jpg\"]",
+            "manual_id": "发电机手册",
+            "title_path": "AE00953 过载指示灯",
+            "type": "image_caption",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual18_36.jpg"
+            ]
+          },
+          "text": "手册插图 Manual18_36.jpg，关联内容：# AE00953 过载指示灯 检测到外接电气设备过载、逆变器控制单元过热或交流输出电压升高时，过载指示灯①亮起，电子断路器启动，停止发电以保护发电机及外接电气设备。交流指示灯（绿色）熄灭，过载指示灯（红色）常亮，但发动机不会停机。 [相关插图] 过载指示灯亮起且停止发电时，请按以下步骤操作： 1. 关闭所有外接电气设备并停机。 2. 将外接电气设备总功率降"
+        }
+      ],
+      "sources": [
+        "发电机手册_s036_t001_img001_Manual18_36_caption",
+        "发电机手册_s036_t001",
+        "空调手册_s082_t001",
+        "相机手册_s014_t001",
+        "水泵手册_s051_t001"
+      ],
+      "selected_evidence": [
+        {
+          "chunk_id": "发电机手册_s036_t001_img001_Manual18_36_caption",
+          "score": 0.18624651432037354,
+          "metadata": {
+            "page": 36,
+            "title_path": "AE00953 过载指示灯",
+            "chunk_id": "发电机手册_s036_t001_img001_Manual18_36_caption",
+            "manual_id": "发电机手册",
+            "type": "image_caption",
+            "bbox_json": "[]",
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual18_36.jpg\"]",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual18_36.jpg"
+            ]
+          },
+          "text": "手册插图 Manual18_36.jpg，关联内容：# AE00953 过载指示灯 检测到外接电气设备过载、逆变器控制单元过热或交流输出电压升高时，过载指示灯①亮起，电子断路器启动，停止发电以保护发电机及外接电气设备。交流指示灯（绿色）熄灭，过载指示灯（红色）常亮，但发动机不会停机。 [相关插图] 过载指示灯亮起且停止发电时，请按以下步骤操作： 1. 关闭所有外接电气设备并停机。 2. 将外接电气设备总功率降"
+        },
+        {
+          "chunk_id": "发电机手册_s036_t001",
+          "score": 0.18094980716705322,
+          "metadata": {
+            "title_path": "AE00953 过载指示灯",
+            "manual_id": "发电机手册",
+            "page": 36,
+            "type": "text",
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual18_36.jpg\"]",
+            "bbox_json": "[]",
+            "chunk_id": "发电机手册_s036_t001",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual18_36.jpg"
+            ]
+          },
+          "text": "# AE00953 过载指示灯 检测到外接电气设备过载、逆变器控制单元过热或交流输出电压升高时，过载指示灯①亮起，电子断路器启动，停止发电以保护发电机及外接电气设备。交流指示灯（绿色）熄灭，过载指示灯（红色）常亮，但发动机不会停机。 [相关插图] 过载指示灯亮起且停止发电时，请按以下步骤操作： 1. 关闭所有外接电气设备并停机。 2. 将外接电气设备总功率降至适用范围内。 3. 检查冷却进气口及控制单元周围是否堵塞，如有堵塞请清除。 4. 检查完毕后重新启动发动机。"
+        },
+        {
+          "chunk_id": "空调手册_s082_t001",
+          "score": 0.17334508895874023,
+          "metadata": {
+            "title_path": "自诊断功能",
+            "manual_id": "空调手册",
+            "chunk_id": "空调手册_s082_t001",
+            "page": 82,
+            "linked_images_json": "[]",
+            "bbox_json": "[]",
+            "type": "text",
+            "bbox": [],
+            "linked_images": []
+          },
+          "text": "# 自诊断功能 本产品内置自诊断功能，若发生故障，室内机指示灯会以 2 秒为间隔闪烁，出现此情况请联系当地经销商或服务中心。"
+        },
+        {
+          "chunk_id": "相机手册_s014_t001",
+          "score": 0.17000693082809448,
+          "metadata": {
+            "linked_images_json": "[]",
+            "title_path": "■ 闪光灯设置 选择以下设置之一。",
+            "manual_id": "相机手册",
+            "type": "text",
+            "page": 14,
+            "chunk_id": "相机手册_s014_t001",
+            "bbox_json": "[]",
+            "bbox": [],
+            "linked_images": []
+          },
+          "text": "# ■ 闪光灯设置 选择以下设置之一。"
+        },
+        {
+          "chunk_id": "水泵手册_s051_t001",
+          "score": 0.16093683242797852,
+          "metadata": {
+            "type": "text",
+            "manual_id": "水泵手册",
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual31_45.jpg\"]",
+            "bbox_json": "[]",
+            "title_path": "电路图",
+            "page": 51,
+            "chunk_id": "水泵手册_s051_t001",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual31_45.jpg"
+            ]
+          },
+          "text": "# 电路图 [相关插图] ①机油警告灯 ②发动机开关 ③TCI单元 ④火花塞 ⑤油位开关 ⑥机油警告单元 色标 R红色 Y黄色 B黑色 L蓝色 B/W黑/白"
+        }
+      ],
+      "confidence": "low"
+    },
+    "validation": {
+      "id": "appendix3_1",
+      "question": "我的DCB107 或 DCB112型号电钻指示灯闪烁时，这些闪烁标识代表什么含义？",
+      "confidence": "low",
+      "sources": "发电机手册_s036_t001_img001_Manual18_36_caption;发电机手册_s036_t001;空调手册_s082_t001;相机手册_s014_t001;水泵手册_s051_t001",
+      "keyword_recall": 0.0,
+      "keyword_hits": "",
+      "source_hits": "",
+      "pass_basic": false,
+      "answer": "手册中未找到足够相关的内容，建议补充产品型号、故障代码或联系人工客服。"
+    }
+  },
+  {
+    "case": {
+      "id": "appendix3_2",
+      "question": "我想更换健身追踪器的表带，有其他尺寸可选吗？",
+      "expected_keywords": [
+        "表带",
+        "尺寸",
+        "单独销售",
+        "配件"
+      ],
+      "expected_source_hint": [
+        "Manual16_51",
+        "Manual16_52"
+      ]
+    },
+    "result": {
+      "answer": "健身追踪器包装盒内包含额外的大号表带，但没有提及其他尺寸的表带。建议您查阅第14页的“更换表带”说明以获取更多信息。\n\n相关图示：fitness_trackers_01.png, fitness_trackers_02.png, fitness_trackers_03.png\n\n参考来源：健身追踪器手册，第2页，开始使用 认识健身追踪器",
+      "intent": {
+        "intent": "询问健身追踪器表带是否有其他尺寸可选",
+        "question_type": "售后咨询",
+        "image_description": "无",
+        "search_queries": [
+          "健身追踪器 表带 尺寸 可选"
+        ],
+        "answer_format": "对照表"
+      },
+      "retrieved_chunks": [
+        {
+          "chunk_id": "健身追踪器手册_s005_t001",
+          "score": 0.5814319550991058,
+          "metadata": {
+            "manual_id": "健身追踪器手册",
+            "title_path": "佩戴健身追踪器 将健身追踪器佩戴在手腕上。如需更换不同尺寸的表带，或购买了其他表带，请参阅第14页“更换表带”说明。",
+            "type": "text",
+            "page": 5,
+            "bbox_json": "[]",
+            "chunk_id": "健身追踪器手册_s005_t001",
+            "linked_images_json": "[]",
+            "bbox": [],
+            "linked_images": []
+          },
+          "text": "# 佩戴健身追踪器 将健身追踪器佩戴在手腕上。如需更换不同尺寸的表带，或购买了其他表带，请参阅第14页“更换表带”说明。"
+        },
+        {
+          "chunk_id": "健身追踪器手册_s002_t001",
+          "score": 0.5544250905513763,
+          "metadata": {
+            "type": "text",
+            "title_path": "开始使用 认识健身追踪器 健身追踪器——一款旨在帮你减轻压力、改善睡眠、更健康生活的智能手表。请花点时间阅读我们完整的安全信息。",
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\fitness_trackers_01.png\", \"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\fitness_trackers_02.png\", \"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\fitness_trackers_03.png\"]",
+            "page": 2,
+            "chunk_id": "健身追踪器手册_s002_t001",
+            "manual_id": "健身追踪器手册",
+            "bbox_json": "[]",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\fitness_trackers_01.png",
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\fitness_trackers_02.png",
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\fitness_trackers_03.png"
+            ]
+          },
+          "text": "# 开始使用 认识健身追踪器 健身追踪器——一款旨在帮你减轻压力、改善睡眠、更健康生活的智能手表。请花点时间阅读我们完整的安全信息。 健身追踪器不用于提供医疗或科学数据。 # 包装盒内含物品 你的健身追踪器包装盒包含： 配有小号表带的手表（颜色和材质仅供参考） [相关插图] 充电线 [相关插图] 额外大号表带 [相关插图] 健身追踪器的可拆卸表带提供多种颜色和材质，需单独购买。"
+        },
+        {
+          "chunk_id": "健身追踪器手册_s002_t001_img003_fitness_trackers_03_caption",
+          "score": 0.538072407245636,
+          "metadata": {
+            "title_path": "开始使用 认识健身追踪器 健身追踪器——一款旨在帮你减轻压力、改善睡眠、更健康生活的智能手表。请花点时间阅读我们完整的安全信息。",
+            "page": 2,
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\fitness_trackers_03.png\"]",
+            "bbox_json": "[]",
+            "type": "image_caption",
+            "manual_id": "健身追踪器手册",
+            "chunk_id": "健身追踪器手册_s002_t001_img003_fitness_trackers_03_caption",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\fitness_trackers_03.png"
+            ]
+          },
+          "text": "手册插图 fitness_trackers_03.png，关联内容：# 开始使用 认识健身追踪器 健身追踪器——一款旨在帮你减轻压力、改善睡眠、更健康生活的智能手表。请花点时间阅读我们完整的安全信息。 健身追踪器不用于提供医疗或科学数据。 # 包装盒内含物品 你的健身追踪器包装盒包含： 配有小号表带的手表（颜色和材质仅供参考） [相关插图] 充电线 [相关插图] 额外大号表带 [相关插图] 健身追踪器的可拆卸表带提供多种颜色"
+        },
+        {
+          "chunk_id": "健身追踪器手册_s002_t001_img002_fitness_trackers_02_caption",
+          "score": 0.5372155606746674,
+          "metadata": {
+            "bbox_json": "[]",
+            "title_path": "开始使用 认识健身追踪器 健身追踪器——一款旨在帮你减轻压力、改善睡眠、更健康生活的智能手表。请花点时间阅读我们完整的安全信息。",
+            "chunk_id": "健身追踪器手册_s002_t001_img002_fitness_trackers_02_caption",
+            "type": "image_caption",
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\fitness_trackers_02.png\"]",
+            "manual_id": "健身追踪器手册",
+            "page": 2,
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\fitness_trackers_02.png"
+            ]
+          },
+          "text": "手册插图 fitness_trackers_02.png，关联内容：# 开始使用 认识健身追踪器 健身追踪器——一款旨在帮你减轻压力、改善睡眠、更健康生活的智能手表。请花点时间阅读我们完整的安全信息。 健身追踪器不用于提供医疗或科学数据。 # 包装盒内含物品 你的健身追踪器包装盒包含： 配有小号表带的手表（颜色和材质仅供参考） [相关插图] 充电线 [相关插图] 额外大号表带 [相关插图] 健身追踪器的可拆卸表带提供多种颜色"
+        },
+        {
+          "chunk_id": "健身追踪器手册_s002_t001_img001_fitness_trackers_01_caption",
+          "score": 0.5357354581356049,
+          "metadata": {
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\fitness_trackers_01.png\"]",
+            "manual_id": "健身追踪器手册",
+            "title_path": "开始使用 认识健身追踪器 健身追踪器——一款旨在帮你减轻压力、改善睡眠、更健康生活的智能手表。请花点时间阅读我们完整的安全信息。",
+            "chunk_id": "健身追踪器手册_s002_t001_img001_fitness_trackers_01_caption",
+            "type": "image_caption",
+            "page": 2,
+            "bbox_json": "[]",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\fitness_trackers_01.png"
+            ]
+          },
+          "text": "手册插图 fitness_trackers_01.png，关联内容：# 开始使用 认识健身追踪器 健身追踪器——一款旨在帮你减轻压力、改善睡眠、更健康生活的智能手表。请花点时间阅读我们完整的安全信息。 健身追踪器不用于提供医疗或科学数据。 # 包装盒内含物品 你的健身追踪器包装盒包含： 配有小号表带的手表（颜色和材质仅供参考） [相关插图] 充电线 [相关插图] 额外大号表带 [相关插图] 健身追踪器的可拆卸表带提供多种颜色"
+        },
+        {
+          "chunk_id": "健身追踪器手册_s008_t001",
+          "score": 0.5143807530403137,
+          "metadata": {
+            "bbox_json": "[]",
+            "title_path": "佩戴与保养提示",
+            "chunk_id": "健身追踪器手册_s008_t001",
+            "manual_id": "健身追踪器手册",
+            "linked_images_json": "[]",
+            "type": "text",
+            "page": 8,
+            "bbox": [],
+            "linked_images": []
+          },
+          "text": "# 佩戴与保养提示 · 定期使用无皂清洁剂清洁表带和手腕。 · 如果手表沾水，活动结束后取下并彻底擦干。 · 适时取下手表。 · 如发现皮肤刺激，请取下手表并联系客服支持。如需更多信息。 如需更多信息，请访问健身追踪器佩戴与保养页面。 # 更换表带 健身追踪器出厂已安装小号表带，包装盒内另附一条大号底部表带。顶部和底部表带均可与配件表带互换，配件表带需单独购买。表带尺寸请参阅第71页“表带尺寸”。 健身追踪器Sense、健身追踪器Versa 3和健身追踪器Versa 4的表带与本健身追踪器兼容。"
+        },
+        {
+          "chunk_id": "健身追踪器手册_s001_t001",
+          "score": 0.5034033358097076,
+          "metadata": {
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual16_0.jpg\"]",
+            "type": "text",
+            "title_path": "健身追踪器",
+            "page": 1,
+            "bbox_json": "[]",
+            "chunk_id": "健身追踪器手册_s001_t001",
+            "manual_id": "健身追踪器手册",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual16_0.jpg"
+            ]
+          },
+          "text": "# 健身追踪器 [相关插图] # 开始使用 包装盒内含物品 为手表充电 8 设置健身追踪器 9 在健身追踪器应用中查看你的数据"
+        },
+        {
+          "chunk_id": "健身追踪器手册_s001_t001_img001_Manual16_0_caption",
+          "score": 0.45697909593582153,
+          "metadata": {
+            "title_path": "健身追踪器",
+            "bbox_json": "[]",
+            "type": "image_caption",
+            "page": 1,
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual16_0.jpg\"]",
+            "chunk_id": "健身追踪器手册_s001_t001_img001_Manual16_0_caption",
+            "manual_id": "健身追踪器手册",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual16_0.jpg"
+            ]
+          },
+          "text": "手册插图 Manual16_0.jpg，关联内容：# 健身追踪器 [相关插图] # 开始使用 包装盒内含物品 为手表充电 8 设置健身追踪器 9 在健身追踪器应用中查看你的数据"
+        },
+        {
+          "chunk_id": "健身追踪器手册_s007_t001",
+          "score": 0.448893666267395,
+          "metadata": {
+            "chunk_id": "健身追踪器手册_s007_t001",
+            "type": "text",
+            "bbox_json": "[]",
+            "title_path": "扣紧表带 1. 将健身追踪器戴在手腕上。",
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual16_6.jpg\", \"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual16_7.jpg\", \"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual16_8.jpg\"]",
+            "manual_id": "健身追踪器手册",
+            "page": 7,
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual16_6.jpg",
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual16_7.jpg",
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual16_8.jpg"
+            ]
+          },
+          "text": "# 扣紧表带 1. 将健身追踪器戴在手腕上。 2. 将底部表带穿入顶部表带的第一个环扣。 [相关插图] 3. 收紧表带至舒适贴合，将表扣钉按入表带上的其中一个孔。如果使用小号表带的最后两个孔，我们建议更换为大号表带以获得更稳固的佩戴效果。 操作说明请参阅下一页“更换表带”。 [相关插图] 4. 将表带的松散端穿入第二个环扣，使其平整贴在手腕上。确保表带不要过紧。佩戴时应留有空隙，可在手腕上轻微移动。 [相关插图] # 佩戴手腕 为提高准确性，你必须指定将健身追踪器佩戴在惯用手还是非惯用手上。惯用手是你写字和吃饭用的手。 初始状态下，手腕设置默认为非惯用手。如果你将健身追踪器戴在惯用手上，请在健身追踪器应用中更改手腕设置： 在健身追踪器应用的今日页面，点击左上角图标 > 健身追踪器卡片 , 手腕 , 惯用手。"
+        },
+        {
+          "chunk_id": "健身追踪器手册_s007_t001_img002_Manual16_7_caption",
+          "score": 0.39032334089279175,
+          "metadata": {
+            "bbox_json": "[]",
+            "page": 7,
+            "type": "image_caption",
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual16_7.jpg\"]",
+            "chunk_id": "健身追踪器手册_s007_t001_img002_Manual16_7_caption",
+            "title_path": "扣紧表带 1. 将健身追踪器戴在手腕上。",
+            "manual_id": "健身追踪器手册",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual16_7.jpg"
+            ]
+          },
+          "text": "手册插图 Manual16_7.jpg，关联内容：# 扣紧表带 1. 将健身追踪器戴在手腕上。 2. 将底部表带穿入顶部表带的第一个环扣。 [相关插图] 3. 收紧表带至舒适贴合，将表扣钉按入表带上的其中一个孔。如果使用小号表带的最后两个孔，我们建议更换为大号表带以获得更稳固的佩戴效果。 操作说明请参阅下一页“更换表带”。 [相关插图] 4. 将表带的松散端穿入第二个环扣，使其平整贴在手腕上。确保表带不要过"
+        }
+      ],
+      "sources": [
+        "健身追踪器手册_s005_t001",
+        "健身追踪器手册_s002_t001",
+        "健身追踪器手册_s002_t001_img003_fitness_trackers_03_caption",
+        "健身追踪器手册_s002_t001_img002_fitness_trackers_02_caption",
+        "健身追踪器手册_s002_t001_img001_fitness_trackers_01_caption"
+      ],
+      "selected_evidence": [
+        {
+          "chunk_id": "健身追踪器手册_s005_t001",
+          "score": 0.5814319550991058,
+          "metadata": {
+            "manual_id": "健身追踪器手册",
+            "title_path": "佩戴健身追踪器 将健身追踪器佩戴在手腕上。如需更换不同尺寸的表带，或购买了其他表带，请参阅第14页“更换表带”说明。",
+            "type": "text",
+            "page": 5,
+            "bbox_json": "[]",
+            "chunk_id": "健身追踪器手册_s005_t001",
+            "linked_images_json": "[]",
+            "bbox": [],
+            "linked_images": []
+          },
+          "text": "# 佩戴健身追踪器 将健身追踪器佩戴在手腕上。如需更换不同尺寸的表带，或购买了其他表带，请参阅第14页“更换表带”说明。"
+        },
+        {
+          "chunk_id": "健身追踪器手册_s002_t001",
+          "score": 0.5544250905513763,
+          "metadata": {
+            "type": "text",
+            "title_path": "开始使用 认识健身追踪器 健身追踪器——一款旨在帮你减轻压力、改善睡眠、更健康生活的智能手表。请花点时间阅读我们完整的安全信息。",
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\fitness_trackers_01.png\", \"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\fitness_trackers_02.png\", \"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\fitness_trackers_03.png\"]",
+            "page": 2,
+            "chunk_id": "健身追踪器手册_s002_t001",
+            "manual_id": "健身追踪器手册",
+            "bbox_json": "[]",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\fitness_trackers_01.png",
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\fitness_trackers_02.png",
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\fitness_trackers_03.png"
+            ]
+          },
+          "text": "# 开始使用 认识健身追踪器 健身追踪器——一款旨在帮你减轻压力、改善睡眠、更健康生活的智能手表。请花点时间阅读我们完整的安全信息。 健身追踪器不用于提供医疗或科学数据。 # 包装盒内含物品 你的健身追踪器包装盒包含： 配有小号表带的手表（颜色和材质仅供参考） [相关插图] 充电线 [相关插图] 额外大号表带 [相关插图] 健身追踪器的可拆卸表带提供多种颜色和材质，需单独购买。"
+        },
+        {
+          "chunk_id": "健身追踪器手册_s002_t001_img003_fitness_trackers_03_caption",
+          "score": 0.538072407245636,
+          "metadata": {
+            "title_path": "开始使用 认识健身追踪器 健身追踪器——一款旨在帮你减轻压力、改善睡眠、更健康生活的智能手表。请花点时间阅读我们完整的安全信息。",
+            "page": 2,
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\fitness_trackers_03.png\"]",
+            "bbox_json": "[]",
+            "type": "image_caption",
+            "manual_id": "健身追踪器手册",
+            "chunk_id": "健身追踪器手册_s002_t001_img003_fitness_trackers_03_caption",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\fitness_trackers_03.png"
+            ]
+          },
+          "text": "手册插图 fitness_trackers_03.png，关联内容：# 开始使用 认识健身追踪器 健身追踪器——一款旨在帮你减轻压力、改善睡眠、更健康生活的智能手表。请花点时间阅读我们完整的安全信息。 健身追踪器不用于提供医疗或科学数据。 # 包装盒内含物品 你的健身追踪器包装盒包含： 配有小号表带的手表（颜色和材质仅供参考） [相关插图] 充电线 [相关插图] 额外大号表带 [相关插图] 健身追踪器的可拆卸表带提供多种颜色"
+        },
+        {
+          "chunk_id": "健身追踪器手册_s002_t001_img002_fitness_trackers_02_caption",
+          "score": 0.5372155606746674,
+          "metadata": {
+            "bbox_json": "[]",
+            "title_path": "开始使用 认识健身追踪器 健身追踪器——一款旨在帮你减轻压力、改善睡眠、更健康生活的智能手表。请花点时间阅读我们完整的安全信息。",
+            "chunk_id": "健身追踪器手册_s002_t001_img002_fitness_trackers_02_caption",
+            "type": "image_caption",
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\fitness_trackers_02.png\"]",
+            "manual_id": "健身追踪器手册",
+            "page": 2,
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\fitness_trackers_02.png"
+            ]
+          },
+          "text": "手册插图 fitness_trackers_02.png，关联内容：# 开始使用 认识健身追踪器 健身追踪器——一款旨在帮你减轻压力、改善睡眠、更健康生活的智能手表。请花点时间阅读我们完整的安全信息。 健身追踪器不用于提供医疗或科学数据。 # 包装盒内含物品 你的健身追踪器包装盒包含： 配有小号表带的手表（颜色和材质仅供参考） [相关插图] 充电线 [相关插图] 额外大号表带 [相关插图] 健身追踪器的可拆卸表带提供多种颜色"
+        },
+        {
+          "chunk_id": "健身追踪器手册_s002_t001_img001_fitness_trackers_01_caption",
+          "score": 0.5357354581356049,
+          "metadata": {
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\fitness_trackers_01.png\"]",
+            "manual_id": "健身追踪器手册",
+            "title_path": "开始使用 认识健身追踪器 健身追踪器——一款旨在帮你减轻压力、改善睡眠、更健康生活的智能手表。请花点时间阅读我们完整的安全信息。",
+            "chunk_id": "健身追踪器手册_s002_t001_img001_fitness_trackers_01_caption",
+            "type": "image_caption",
+            "page": 2,
+            "bbox_json": "[]",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\fitness_trackers_01.png"
+            ]
+          },
+          "text": "手册插图 fitness_trackers_01.png，关联内容：# 开始使用 认识健身追踪器 健身追踪器——一款旨在帮你减轻压力、改善睡眠、更健康生活的智能手表。请花点时间阅读我们完整的安全信息。 健身追踪器不用于提供医疗或科学数据。 # 包装盒内含物品 你的健身追踪器包装盒包含： 配有小号表带的手表（颜色和材质仅供参考） [相关插图] 充电线 [相关插图] 额外大号表带 [相关插图] 健身追踪器的可拆卸表带提供多种颜色"
+        }
+      ],
+      "confidence": "normal"
+    },
+    "validation": {
+      "id": "appendix3_2",
+      "question": "我想更换健身追踪器的表带，有其他尺寸可选吗？",
+      "confidence": "normal",
+      "sources": "健身追踪器手册_s005_t001;健身追踪器手册_s002_t001;健身追踪器手册_s002_t001_img003_fitness_trackers_03_caption;健身追踪器手册_s002_t001_img002_fitness_trackers_02_caption;健身追踪器手册_s002_t001_img001_fitness_trackers_01_caption",
+      "keyword_recall": 0.5,
+      "keyword_hits": "表带;尺寸",
+      "source_hits": "",
+      "pass_basic": false,
+      "answer": "健身追踪器包装盒内包含额外的大号表带，但没有提及其他尺寸的表带。建议您查阅第14页的“更换表带”说明以获取更多信息。  相关图示：fitness_trackers_01.png, fitness_trackers_02.png, fitness_trackers_03.png  参考来源：健身追踪器手册，第2页，开始使用 认识健身追踪器"
+    }
+  },
+  {
+    "case": {
+      "id": "appendix3_3",
+      "question": "请问你们的商品能送到乡镇吗？需要额外加运费吗？多久能到？",
+      "expected_keywords": [
+        "乡镇",
+        "大部分",
+        "运费",
+        "48",
+        "3-5",
+        "5-7"
+      ],
+      "expected_source_hint": []
+    },
+    "result": {
+      "answer": "手册中未找到足够相关的内容，建议补充产品型号、故障代码或联系人工客服。",
+      "intent": {
+        "intent": "询问商品配送范围及运费",
+        "question_type": "售后咨询",
+        "image_description": "无",
+        "search_queries": [
+          "商品配送范围",
+          "乡镇配送费用",
+          "配送时间"
+        ],
+        "answer_format": "简短结论"
+      },
+      "retrieved_chunks": [
+        {
+          "chunk_id": "洗碗机手册_s002_t001",
+          "score": 0.21341824531555176,
+          "metadata": {
+            "bbox_json": "[]",
+            "manual_id": "洗碗机手册",
+            "chunk_id": "洗碗机手册_s002_t001",
+            "page": 2,
+            "type": "text",
+            "title_path": "概览 1. 台式（视型号而定）2. 上层喷淋臂 3. 下层碗篮 4. 下层喷淋臂 5. 过滤器 6. 控制面板 7. 机门 8. 洗涤剂盒 9. 下层喷淋臂槽 10. 餐具篮 11. 专用盐箱盖 12. 上层篮导轨 13. 带支架的上层碗篮 14. 风扇烘干系统（视型号而定）<PIC> # 技术参数 # 本产品符合以下指令： 本产品的研发、生产和销售阶段均符合欧盟相关法规中的安全要求。 2006/95/EC，89/336/EC，93/68/EC，IEC 436/DIN 44990，EN 50242 <PIC> 为提升产品品质，技术参数可能会在不事先通知的情况下变更。 本手册中的图示为示意图，可能与实际产品不完全一致。 产品标签或随附文件中标注的数值是在实验室条件下按照相关标准测得的。根据产品的使用环境和操作条件，这些数值可能会有所不同。 # 测试机构须知： 性能测试所需数据可根据要求提供。 请将申请邮件发送至以下地址： 邮件中请务必注明待测产品的型号、库存号和序列号，以及您的联系方式。产品的型号、库存号和序列号位于机门侧面的铭牌上。",
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Dish_washer_08.png\", \"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual06_0.jpg\"]",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Dish_washer_08.png",
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual06_0.jpg"
+            ]
+          },
+          "text": "# 概览 1. 台式（视型号而定）2. 上层喷淋臂 3. 下层碗篮 4. 下层喷淋臂 5. 过滤器 6. 控制面板 7. 机门 8. 洗涤剂盒 9. 下层喷淋臂槽 10. 餐具篮 11. 专用盐箱盖 12. 上层篮导轨 13. 带支架的上层碗篮 14. 风扇烘干系统（视型号而定） [相关插图] # 技术参数 # 本产品符合以下指令： 本产品的研发、生产和销售阶段均符合欧盟相关法规中的安全要求。 2006/95/EC，89/336/EC，93/68/EC，IEC 436/DIN 44990，EN 50242 [相关插图] 为提升产品品质，技术参数可能会在不事先通知的情况下变更。 本手册中的图示为示意图，可能与实际产品不完全一致。 产品标签或随附文件中标注的数值是在实验室条件下按照相关标准测得的。根据产品的使用环境和操作条件，这些数值可能会有所不同。 # 测试机构须知： 性能测试所需数据可根据要求提供。 请将申请邮件发送至以下地址： 邮件中请务必注明待测产品的型号、库存号和序列号，以及您的联系方式。产品的型号、库存号和序列号位于机门侧面的铭牌上。"
+        },
+        {
+          "chunk_id": "健身追踪器手册_s068_t001",
+          "score": 0.19065886735916138,
+          "metadata": {
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual16_51.jpg\", \"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual16_52.jpg\"]",
+            "title_path": "表带尺寸 表带尺寸如下所示。注意：单独销售的配件表带可能略有差异。",
+            "manual_id": "健身追踪器手册",
+            "page": 68,
+            "type": "text",
+            "bbox_json": "[]",
+            "chunk_id": "健身追踪器手册_s068_t001",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual16_51.jpg",
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual16_52.jpg"
+            ]
+          },
+          "text": "# 表带尺寸 表带尺寸如下所示。注意：单独销售的配件表带可能略有差异。 [相关插图] 环境条件 [相关插图]"
+        },
+        {
+          "chunk_id": "汇总英文手册_s471_t001",
+          "score": 0.13823938369750977,
+          "metadata": {
+            "manual_id": "汇总英文手册",
+            "type": "text",
+            "bbox_json": "[]",
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual22_55.jpg\", \"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual22_56.jpg\"]",
+            "chunk_id": "汇总英文手册_s471_t001",
+            "page": 471,
+            "title_path": "Disposal of your old product  and battery  # Declaration of conformity  Hereby, it is declared that this  product is in compliance with the essential  requirements and other relevant provisions  of Directive 1999/5/EC.  # Use GAP standard  compliance  The GAP standard guarantees that all DECT™  GAP handsets and base stations comply with  a minimum operating standard irrespective of  their make. The handset and base station are  GAP compliant, which means they guarantee  the minimum functions: register a handset,  take the line, make a call and receive a call. The  advanced features may not be available if you  use them with other makes. To register and use  this handset with a GAP compliant base station  of different make, first follow the procedure  described in the manufacturer's instructions,  then follow the procedure described in this  manual for registering a handset. To register a  handset from different make to the base station,  put the base station in registration mode, then  follow the procedure described in the handset  manufacturer's instructions.  # Compliance with EMF  This product complies with all applicable  standards and regulations regarding exposure to  electromagnetic fields.  Your product is designed and manufactured  with high quality materials and components,  which can be recycled and reused.  This symbol on a product means that the  product is covered by European Directive  2012/19/EU.  This symbol means that the product contains  batteries covered by European Directive  2013/56/EU which cannot be disposed of with  normal household waste.  Inform yourself about the local separate  collection system for electrical and electronic  products and batteries. Follow local rules and  never dispose of the product and batteries  with normal household waste. Correct disposal  of old products and batteries helps prevent  negative consequences for the environment and  human health.  # Removing the disposable batteries  To remove the disposable batteries, see the  chapter \"Frequently asked questions\".  When this logo is attached to a product, it  means a financial contribution has been paid to  the associated national recovery and recycling  system.  Environmental information  All unnecessary packaging has been omitted.  We have tried to make the packaging easy to  separate into three materials: cardboard   $(\\mathsf{b o x})$  ,  polystyrene foam (buffer) and polyethylene  (bags, protective foam sheet.)  Your system consists of materials which can  be recycled and reused if disassembled by  a specialized company. Please observe the  local regulations regarding the disposal of  packaging materials, exhausted batteries and old  equipment.  # 16\tAppendix  # Text and number input tables  <PIC>  <PIC>",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual22_55.jpg",
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual22_56.jpg"
+            ]
+          },
+          "text": "# Disposal of your old product and battery # Declaration of conformity Hereby, it is declared that this product is in compliance with the essential requirements and other relevant provisions of Directive 1999/5/EC. # Use GAP standard compliance The GAP standard guarantees that all DECT™ GAP handsets and base stations comply with a minimum operating standard irrespective of their make. The handset and base station are GAP compliant, which means they guarantee the minimum functions: register a handset, take the line, make a call and receive a call. The advanced features may not be available if you use them with other makes. To register and use this handset with a GAP compliant base station of different make, first follow the procedure described in the manufacturer's instructions, then follow the procedure described in this manual for registering a handset. To register a handset from different make to the base station, put the base station in registration mode, then follow the procedure described in the handset manufacturer's instructions. # Compliance with EMF This product complies with all applicable standards and regulations regarding exposure to electromagnetic fields. Your product is designed and manufactured with high quality materials and components, which can be recycled and reused. This symbol on a product means that the product is covered by European Directive 2012/19/EU. This symbol means that the product contains batteries covered by European Directive 2013/56/EU which cannot be disposed of with normal household waste. Inform yourself about the local separate collection system for electrical and electronic products and batteries. Follow local rules and never dispose of the product and batteries with normal household waste. Correct disposal of old products and batteries helps prevent negative consequences for the environment and human health. # Removing the disposable batteries To remove the disposable batteries, see the chapter \"Frequently asked questions\". When this logo is attached to a product, it means a financial contribution has been paid to the associated national recovery and recycling system. Environmental information All unnecessary packaging has been omitted. We have tried to make the packaging easy to separate into three materials: cardboard $(\\mathsf{b o x})$ , polystyrene foam (buffer) and polyethylene (bags, protective foam sheet.) Your system consists of materials which can be recycled and reused if disassembled by a specialized company. Please observe the local regulations regarding the disposal of packaging materials, exhausted batteries and old equipment. # 16 Appendix # Text and number input tables [相关插图] [相关插图]"
+        },
+        {
+          "chunk_id": "健身追踪器手册_s068_t001_img002_Manual16_52_caption",
+          "score": 0.1258527636528015,
+          "metadata": {
+            "manual_id": "健身追踪器手册",
+            "chunk_id": "健身追踪器手册_s068_t001_img002_Manual16_52_caption",
+            "page": 68,
+            "type": "image_caption",
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual16_52.jpg\"]",
+            "bbox_json": "[]",
+            "title_path": "表带尺寸 表带尺寸如下所示。注意：单独销售的配件表带可能略有差异。",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual16_52.jpg"
+            ]
+          },
+          "text": "手册插图 Manual16_52.jpg，关联内容：# 表带尺寸 表带尺寸如下所示。注意：单独销售的配件表带可能略有差异。 [相关插图] 环境条件 [相关插图]"
+        },
+        {
+          "chunk_id": "健身追踪器手册_s068_t001_img001_Manual16_51_caption",
+          "score": 0.12425684928894043,
+          "metadata": {
+            "chunk_id": "健身追踪器手册_s068_t001_img001_Manual16_51_caption",
+            "page": 68,
+            "bbox_json": "[]",
+            "title_path": "表带尺寸 表带尺寸如下所示。注意：单独销售的配件表带可能略有差异。",
+            "manual_id": "健身追踪器手册",
+            "type": "image_caption",
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual16_51.jpg\"]",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual16_51.jpg"
+            ]
+          },
+          "text": "手册插图 Manual16_51.jpg，关联内容：# 表带尺寸 表带尺寸如下所示。注意：单独销售的配件表带可能略有差异。 [相关插图] 环境条件 [相关插图]"
+        },
+        {
+          "chunk_id": "汇总英文手册_s256_t003",
+          "score": 0.12350130081176758,
+          "metadata": {
+            "type": "text",
+            "linked_images_json": "[]",
+            "page": 256,
+            "chunk_id": "汇总英文手册_s256_t003",
+            "manual_id": "汇总英文手册",
+            "bbox_json": "[]",
+            "title_path": "CALIFORNIA PROPOSITION 65  1. Combustion by-products produced when using this product contain chemicals known to the State of California to cause cancer, birth defects, and other reproductive harm.  # Installation Safety Precautions  ·Use grill, as purchased, only with LP (propane) gas and the regulator/valve assembly supplied ·Grill installation must conform with local codes,orin the absence of local codes,with either the National Fuel Gas Code,ANSIZ223.1/NFPA54,Natural GaS and Propane Installation Code,CSAB149.1,or Propane Storage and Handling Code,B149.2,or the Standard for Recreational Vehicles,ANSIA119.2NFPA1192,and CSA Z 240 RV Series, Recreational Vehicle Code,as applicable ·Al electrical accessories(such as rotisserie)mustbe electrically grounded in accordance with local codes,or National Electrical Code,ANSI/NFPA 7 O or Canadian Electrical Code,CSAC22.1.Keep any electrical cords and/or fuel supply hoses away from any hot surfaces. ·Grill is not for use in or on recreational vehicles and/or boats. This grill is safety certified for use in the United States and/or Canada only.Donot modify for use in any other location. Modification will result in a safety hazard.  # Safety Symbols  The symbol sandboxes shown below explain what each heading means.Read and follow all of the messages found throughout themanual.",
+            "bbox": [],
+            "linked_images": []
+          },
+          "text": "CAUTloN:Indicates a potentially hazardous situation which. if not avoided,mayresult in minor or moderate injury # Repair Protection Agreements Congratulations on making a smart purchase.Yournew grill? product is designed and manufactured foryears of dependable operation.But like all products,it may require re pail from time to time.That's when having a Repair Protection Agreement can save you money and aggravation. $\\boxtimes$ Expert service by our 10,000 professional repair specialists Unlimited service and no charge for parts and labor on all covered repairs Discountof $10\\%$ from regular price of service and related installed parts not covered by the agreement; also, $10\\%$ Off regular price of preventive maintenance check phone support from aS ears representative.Thinkofus as a \"talking owner's manual.' Once you purchase the Repair Protection Agreement, a simple phone call is allthat it takes for you to schedule service. You can call anytime day or night, or schedule a service appointment online. The Repair Protection Agreement is a risk-free purchase.If you cancel for any reason during theproduct warranty period we will provide a full refund.Or,a prorated refund anytime after the product warranty period expires. Purchase your Repair Protection Agreement today! Some limitations and exclusions apply.For prices and additional information in the U.S.A.call1-800-827-6655. \\*Coverage in Canada varies on some items. For full details callS ears Canada at 1-800-361-6665. # WARRANTY # KEN MORE GRILL WARRANTY # One Year Full Warranty ongrill Grill If this grill fails due to a defect in material or workmanship within one year from the date of purchase,call1-800-4-MYHOME to arrange for free repair (or replacement if repair proves impossible). # Ten-Year Limited Warranty on Burners For ten years from the date of purchase, any burner that rusts through will be replaced free of charge.After the firstyear from the date of purchase,you payfor laborif you wish tohave it installed. All warranty coverage exclude sign it or batteries and grill part paintloss, discoloration orrusting,which are either expendable parts that can wear out from normal use within the warranty period, or are conditions that can be the result ofnormal use,accident orimproper maintenance. All warranty coverage is void if this grill is ever used fol commercial or rental purposes All warranty coverage applies only if this grill is used in the United States. This warranty gives you specific legal rights, and you may also have other rights which vary from state to state. # Sears Installation Service For Sears professional installation of home appliances, garage door openers,water heaters,and other major home items,inthe U.S.A or Canada call 1-800-4-MY-HOME?"
+        },
+        {
+          "chunk_id": "健身单车手册_s001_t002",
+          "score": 0.11871373653411865,
+          "metadata": {
+            "bbox_json": "[]",
+            "title_path": "请遵守以下警告：阅读并理解本机上的所有警告。！仔细阅读并理解装配说明。装配产品时，请始终让旁观者和儿童远离。在得到指示前，请勿将电源连接到机器上。请勿在室外、潮湿或湿润环境中装配本机。请在合适的工作区域完成装配，远离行人通道和旁观者。本机部分部件可能较重或难以握持。进行涉及这些部件的装配步骤时，请由另一人协助。请勿独自完成需要重物搬运或姿势别扭的操作步骤。将本机放置在坚固、水平的平面上。请勿试图更改本机的设计或功能，否则可能降低本机安全性并使保修失效。如需更换零件，请仅使用Nautilus原厂替换零件及配件。未使用原厂零件可能对使用者造成危险、影响机器正常运行并使保修失效。在本机完全装配完毕并按照手册检查性能正常前，请勿使用。首次使用前，请阅读并理解随本机提供的完整手册，并妥善保管以备日后参考。请按给定顺序完成所有装配步骤。装配不当可能导致受伤或功能异常。本产品含有磁铁。近距离情况下，磁场可能干扰部分医疗设备的正常使用。在装配、维护和/或使用产品时，使用者可能靠近磁铁区域。鉴于起搏器等设备的重要性，使用本设备前请务必咨询医疗服务人员。请查阅“安全警告标签与序列号”部分，确定本产品磁铁位置。",
+            "page": 1,
+            "type": "text",
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual14_1.jpg\", \"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual14_2.jpg\", \"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual14_3.jpg\", \"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual14_4.jpg\", \"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual14_5.jpg\", \"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual14_6.jpg\", \"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual14_7.jpg\", \"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual14_8.jpg\"]",
+            "chunk_id": "健身单车手册_s001_t002",
+            "manual_id": "健身单车手册",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual14_1.jpg",
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual14_2.jpg",
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual14_3.jpg",
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual14_4.jpg",
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual14_5.jpg",
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual14_6.jpg",
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual14_7.jpg",
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual14_8.jpg"
+            ]
+          },
+          "text": "[相关插图] 最大使用者重量：136 千克（300 磅）设备总占地面积：5670 平方厘米 机器重量：26.5 千克（58.4 磅）# 电源要求：工作电压：220V–240V 交流电，50Hz 工作电流：0.4A # 认证标准：交流电源适配器：符合 CE 认证。 [相关插图] 本产品符合固定式健身器材 EN ISO 20957 国际标准，S 级 # 装配前 选择放置和使用机器的区域。为安全运行，场地必须坚固、水平。运动区域最小预留空间：2.3 米 × 1.8 米（90 英寸 × 70 英寸）。 [相关插图] # 基本装配提示 装配本机时请遵循以下要点：1. 装配前阅读并理解“重要安全说明”。2. 收集每个装配步骤所需的所有零件。3. 使用推荐扳手，顺时针拧紧螺栓和螺母，逆时针松开，除非另有说明。4. 连接两个部件时，轻轻抬起并对准螺栓孔，帮助螺栓穿过。5. 装配可能需要两人配合。零件 [相关插图] [相关插图] 注：多媒体线在包装袋内。配件/工具 [相关插图] [相关插图] [相关插图] 装配步骤# 1. 将稳定器安装到主机架上 注：带*的配件已预装在稳定器上，不在配件卡上。确保前稳定器的移动轮朝前，后稳定器上的标签朝外。"
+        },
+        {
+          "chunk_id": "烤箱手册_s004_t006_img003_Manual28_13_caption",
+          "score": 0.10138595104217529,
+          "metadata": {
+            "bbox_json": "[]",
+            "chunk_id": "烤箱手册_s004_t006_img003_Manual28_13_caption",
+            "page": 4,
+            "type": "image_caption",
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual28_13.jpg\"]",
+            "title_path": "佩戴防护手套。 执行以下操作前，请确保烤箱已冷却。维护前请断开电源。# 拆卸烤箱门# 拆卸门体：1. 完全打开烤箱门。2. 抬起卡扣并向前推至极限位置（图1）。<PIC>3. 将烤箱门关至最大角度（A），向上抬起（B）并转动（C）直至脱开（D）（图2）。<PIC># 安装门体：1. 将铰链装入对应位置。2. 完全打开烤箱门。3. 放下两个卡扣。4. 关闭烤箱门。# 移动顶部加热元件（仅限部分型号）1. 取下侧边配件支架格栅（图3）。<PIC>2. 轻轻拉出加热元件（图4）<PIC>并向下放下（图5）。<PIC>3. 复位时，抬起加热元件并轻轻向自身方向拉动，确保其支撑在侧支架上。# 更换烤箱灯# 更换后部灯（如有）：1. 断开烤箱电源。2. 拧下灯罩（图6），<PIC>更换灯泡（参见灯泡型号说明），再拧回灯罩（图7）。<PIC>3. 重新接通烤箱电源。# 注意：- 仅使用25‑40W/230V E‑14、耐温300℃白炽灯。- 灯泡可从售后服务中心购买。 重要提示：- 灯罩复位前，请勿使用烤箱。# 烤箱使用说明 电气连接参见安装章节",
+            "manual_id": "烤箱手册",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual28_13.jpg"
+            ]
+          },
+          "text": "手册插图 Manual28_13.jpg，关联内容：[相关插图] [相关插图] [相关插图] 表中时间为延迟启动模式下的烹饪时间（如有）。烹饪时间可能因菜品不同而延长。注意：烹饪功能符号可能与图示略有差异。 注意：烹饪时间与温度为4人份参考值。# 推荐使用与技巧# 如何阅读烹饪表 表格标注了各类食物推荐使用的最佳功能，可单层或多层同时烹饪。烹饪时间从食物放入烤箱开始计算，不含预热时间（如需预热）。烹饪温度与时"
+        },
+        {
+          "chunk_id": "汇总英文手册_s237_t001",
+          "score": 0.10130250453948975,
+          "metadata": {
+            "title_path": "Product Safety Guide  Read this guide before attempting to operate the product, or before attempting any maintenance, and ensure that you follow all warnings and instructions marked on the product. If you have concerns about how to use your product safely after reading this guide, contact brand of the fax customer service or your local brand of the fax dealer. Failure to follow these instructions may result in an increased risk of personal injury or damage to property, including through fire, electrical shock, burns or suffocation. brand of the fax shall not be liable for the damage caused where the product owner has failed to follow the instructions set out in this guide or on the product.  For more advanced instructions, information, and product specifications, see the  Online User's Guide.  # Symbols and Conventions Used in the Documentation  Prohibition icons indicate actions that must not be performed.",
+            "type": "text",
+            "bbox_json": "[]",
+            "manual_id": "汇总英文手册",
+            "linked_images_json": "[]",
+            "chunk_id": "汇总英文手册_s237_t001",
+            "page": 237,
+            "bbox": [],
+            "linked_images": []
+          },
+          "text": "# Product Safety Guide Read this guide before attempting to operate the product, or before attempting any maintenance, and ensure that you follow all warnings and instructions marked on the product. If you have concerns about how to use your product safely after reading this guide, contact brand of the fax customer service or your local brand of the fax dealer. Failure to follow these instructions may result in an increased risk of personal injury or damage to property, including through fire, electrical shock, burns or suffocation. brand of the fax shall not be liable for the damage caused where the product owner has failed to follow the instructions set out in this guide or on the product. For more advanced instructions, information, and product specifications, see the Online User's Guide. # Symbols and Conventions Used in the Documentation Prohibition icons indicate actions that must not be performed."
+        },
+        {
+          "chunk_id": "发电机手册_s004_t001",
+          "score": 0.10082501173019409,
+          "metadata": {
+            "title_path": "注意：这些编号的前三位为机型标识，其余数字为产品生产编号。请妥善记录，以便向发电机经销商订购配件时参考。",
+            "bbox_json": "[]",
+            "page": 4,
+            "linked_images_json": "[]",
+            "chunk_id": "发电机手册_s004_t001",
+            "manual_id": "发电机手册",
+            "type": "text",
+            "bbox": [],
+            "linked_images": []
+          },
+          "text": "# 注意：这些编号的前三位为机型标识，其余数字为产品生产编号。请妥善记录，以便向发电机经销商订购配件时参考。"
+        }
+      ],
+      "sources": [
+        "洗碗机手册_s002_t001",
+        "健身追踪器手册_s068_t001",
+        "汇总英文手册_s471_t001",
+        "健身追踪器手册_s068_t001_img002_Manual16_52_caption",
+        "健身追踪器手册_s068_t001_img001_Manual16_51_caption"
+      ],
+      "selected_evidence": [
+        {
+          "chunk_id": "洗碗机手册_s002_t001",
+          "score": 0.21341824531555176,
+          "metadata": {
+            "bbox_json": "[]",
+            "manual_id": "洗碗机手册",
+            "chunk_id": "洗碗机手册_s002_t001",
+            "page": 2,
+            "type": "text",
+            "title_path": "概览 1. 台式（视型号而定）2. 上层喷淋臂 3. 下层碗篮 4. 下层喷淋臂 5. 过滤器 6. 控制面板 7. 机门 8. 洗涤剂盒 9. 下层喷淋臂槽 10. 餐具篮 11. 专用盐箱盖 12. 上层篮导轨 13. 带支架的上层碗篮 14. 风扇烘干系统（视型号而定）<PIC> # 技术参数 # 本产品符合以下指令： 本产品的研发、生产和销售阶段均符合欧盟相关法规中的安全要求。 2006/95/EC，89/336/EC，93/68/EC，IEC 436/DIN 44990，EN 50242 <PIC> 为提升产品品质，技术参数可能会在不事先通知的情况下变更。 本手册中的图示为示意图，可能与实际产品不完全一致。 产品标签或随附文件中标注的数值是在实验室条件下按照相关标准测得的。根据产品的使用环境和操作条件，这些数值可能会有所不同。 # 测试机构须知： 性能测试所需数据可根据要求提供。 请将申请邮件发送至以下地址： 邮件中请务必注明待测产品的型号、库存号和序列号，以及您的联系方式。产品的型号、库存号和序列号位于机门侧面的铭牌上。",
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Dish_washer_08.png\", \"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual06_0.jpg\"]",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Dish_washer_08.png",
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual06_0.jpg"
+            ]
+          },
+          "text": "# 概览 1. 台式（视型号而定）2. 上层喷淋臂 3. 下层碗篮 4. 下层喷淋臂 5. 过滤器 6. 控制面板 7. 机门 8. 洗涤剂盒 9. 下层喷淋臂槽 10. 餐具篮 11. 专用盐箱盖 12. 上层篮导轨 13. 带支架的上层碗篮 14. 风扇烘干系统（视型号而定） [相关插图] # 技术参数 # 本产品符合以下指令： 本产品的研发、生产和销售阶段均符合欧盟相关法规中的安全要求。 2006/95/EC，89/336/EC，93/68/EC，IEC 436/DIN 44990，EN 50242 [相关插图] 为提升产品品质，技术参数可能会在不事先通知的情况下变更。 本手册中的图示为示意图，可能与实际产品不完全一致。 产品标签或随附文件中标注的数值是在实验室条件下按照相关标准测得的。根据产品的使用环境和操作条件，这些数值可能会有所不同。 # 测试机构须知： 性能测试所需数据可根据要求提供。 请将申请邮件发送至以下地址： 邮件中请务必注明待测产品的型号、库存号和序列号，以及您的联系方式。产品的型号、库存号和序列号位于机门侧面的铭牌上。"
+        },
+        {
+          "chunk_id": "健身追踪器手册_s068_t001",
+          "score": 0.19065886735916138,
+          "metadata": {
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual16_51.jpg\", \"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual16_52.jpg\"]",
+            "title_path": "表带尺寸 表带尺寸如下所示。注意：单独销售的配件表带可能略有差异。",
+            "manual_id": "健身追踪器手册",
+            "page": 68,
+            "type": "text",
+            "bbox_json": "[]",
+            "chunk_id": "健身追踪器手册_s068_t001",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual16_51.jpg",
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual16_52.jpg"
+            ]
+          },
+          "text": "# 表带尺寸 表带尺寸如下所示。注意：单独销售的配件表带可能略有差异。 [相关插图] 环境条件 [相关插图]"
+        },
+        {
+          "chunk_id": "汇总英文手册_s471_t001",
+          "score": 0.13823938369750977,
+          "metadata": {
+            "manual_id": "汇总英文手册",
+            "type": "text",
+            "bbox_json": "[]",
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual22_55.jpg\", \"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual22_56.jpg\"]",
+            "chunk_id": "汇总英文手册_s471_t001",
+            "page": 471,
+            "title_path": "Disposal of your old product  and battery  # Declaration of conformity  Hereby, it is declared that this  product is in compliance with the essential  requirements and other relevant provisions  of Directive 1999/5/EC.  # Use GAP standard  compliance  The GAP standard guarantees that all DECT™  GAP handsets and base stations comply with  a minimum operating standard irrespective of  their make. The handset and base station are  GAP compliant, which means they guarantee  the minimum functions: register a handset,  take the line, make a call and receive a call. The  advanced features may not be available if you  use them with other makes. To register and use  this handset with a GAP compliant base station  of different make, first follow the procedure  described in the manufacturer's instructions,  then follow the procedure described in this  manual for registering a handset. To register a  handset from different make to the base station,  put the base station in registration mode, then  follow the procedure described in the handset  manufacturer's instructions.  # Compliance with EMF  This product complies with all applicable  standards and regulations regarding exposure to  electromagnetic fields.  Your product is designed and manufactured  with high quality materials and components,  which can be recycled and reused.  This symbol on a product means that the  product is covered by European Directive  2012/19/EU.  This symbol means that the product contains  batteries covered by European Directive  2013/56/EU which cannot be disposed of with  normal household waste.  Inform yourself about the local separate  collection system for electrical and electronic  products and batteries. Follow local rules and  never dispose of the product and batteries  with normal household waste. Correct disposal  of old products and batteries helps prevent  negative consequences for the environment and  human health.  # Removing the disposable batteries  To remove the disposable batteries, see the  chapter \"Frequently asked questions\".  When this logo is attached to a product, it  means a financial contribution has been paid to  the associated national recovery and recycling  system.  Environmental information  All unnecessary packaging has been omitted.  We have tried to make the packaging easy to  separate into three materials: cardboard   $(\\mathsf{b o x})$  ,  polystyrene foam (buffer) and polyethylene  (bags, protective foam sheet.)  Your system consists of materials which can  be recycled and reused if disassembled by  a specialized company. Please observe the  local regulations regarding the disposal of  packaging materials, exhausted batteries and old  equipment.  # 16\tAppendix  # Text and number input tables  <PIC>  <PIC>",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual22_55.jpg",
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual22_56.jpg"
+            ]
+          },
+          "text": "# Disposal of your old product and battery # Declaration of conformity Hereby, it is declared that this product is in compliance with the essential requirements and other relevant provisions of Directive 1999/5/EC. # Use GAP standard compliance The GAP standard guarantees that all DECT™ GAP handsets and base stations comply with a minimum operating standard irrespective of their make. The handset and base station are GAP compliant, which means they guarantee the minimum functions: register a handset, take the line, make a call and receive a call. The advanced features may not be available if you use them with other makes. To register and use this handset with a GAP compliant base station of different make, first follow the procedure described in the manufacturer's instructions, then follow the procedure described in this manual for registering a handset. To register a handset from different make to the base station, put the base station in registration mode, then follow the procedure described in the handset manufacturer's instructions. # Compliance with EMF This product complies with all applicable standards and regulations regarding exposure to electromagnetic fields. Your product is designed and manufactured with high quality materials and components, which can be recycled and reused. This symbol on a product means that the product is covered by European Directive 2012/19/EU. This symbol means that the product contains batteries covered by European Directive 2013/56/EU which cannot be disposed of with normal household waste. Inform yourself about the local separate collection system for electrical and electronic products and batteries. Follow local rules and never dispose of the product and batteries with normal household waste. Correct disposal of old products and batteries helps prevent negative consequences for the environment and human health. # Removing the disposable batteries To remove the disposable batteries, see the chapter \"Frequently asked questions\". When this logo is attached to a product, it means a financial contribution has been paid to the associated national recovery and recycling system. Environmental information All unnecessary packaging has been omitted. We have tried to make the packaging easy to separate into three materials: cardboard $(\\mathsf{b o x})$ , polystyrene foam (buffer) and polyethylene (bags, protective foam sheet.) Your system consists of materials which can be recycled and reused if disassembled by a specialized company. Please observe the local regulations regarding the disposal of packaging materials, exhausted batteries and old equipment. # 16 Appendix # Text and number input tables [相关插图] [相关插图]"
+        },
+        {
+          "chunk_id": "健身追踪器手册_s068_t001_img002_Manual16_52_caption",
+          "score": 0.1258527636528015,
+          "metadata": {
+            "manual_id": "健身追踪器手册",
+            "chunk_id": "健身追踪器手册_s068_t001_img002_Manual16_52_caption",
+            "page": 68,
+            "type": "image_caption",
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual16_52.jpg\"]",
+            "bbox_json": "[]",
+            "title_path": "表带尺寸 表带尺寸如下所示。注意：单独销售的配件表带可能略有差异。",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual16_52.jpg"
+            ]
+          },
+          "text": "手册插图 Manual16_52.jpg，关联内容：# 表带尺寸 表带尺寸如下所示。注意：单独销售的配件表带可能略有差异。 [相关插图] 环境条件 [相关插图]"
+        },
+        {
+          "chunk_id": "健身追踪器手册_s068_t001_img001_Manual16_51_caption",
+          "score": 0.12425684928894043,
+          "metadata": {
+            "chunk_id": "健身追踪器手册_s068_t001_img001_Manual16_51_caption",
+            "page": 68,
+            "bbox_json": "[]",
+            "title_path": "表带尺寸 表带尺寸如下所示。注意：单独销售的配件表带可能略有差异。",
+            "manual_id": "健身追踪器手册",
+            "type": "image_caption",
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual16_51.jpg\"]",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual16_51.jpg"
+            ]
+          },
+          "text": "手册插图 Manual16_51.jpg，关联内容：# 表带尺寸 表带尺寸如下所示。注意：单独销售的配件表带可能略有差异。 [相关插图] 环境条件 [相关插图]"
+        }
+      ],
+      "confidence": "low"
+    },
+    "validation": {
+      "id": "appendix3_3",
+      "question": "请问你们的商品能送到乡镇吗？需要额外加运费吗？多久能到？",
+      "confidence": "low",
+      "sources": "洗碗机手册_s002_t001;健身追踪器手册_s068_t001;汇总英文手册_s471_t001;健身追踪器手册_s068_t001_img002_Manual16_52_caption;健身追踪器手册_s068_t001_img001_Manual16_51_caption",
+      "keyword_recall": 0.0,
+      "keyword_hits": "",
+      "source_hits": "",
+      "pass_basic": false,
+      "answer": "手册中未找到足够相关的内容，建议补充产品型号、故障代码或联系人工客服。"
+    }
+  },
+  {
+    "case": {
+      "id": "appendix3_4",
+      "question": "物流一直显示待揽收，是什么原因？",
+      "expected_keywords": [
+        "待揽收",
+        "打包",
+        "快递员",
+        "24",
+        "催促"
+      ],
+      "expected_source_hint": []
+    },
+    "result": {
+      "answer": "手册中未找到足够相关的内容，建议补充产品型号、故障代码或联系人工客服。",
+      "intent": {
+        "intent": "询问物流状态显示待揽收的原因",
+        "question_type": "故障排查",
+        "image_description": "无",
+        "search_queries": [
+          "物流待揽收原因",
+          "快递待揽收状态"
+        ],
+        "answer_format": "原因解释"
+      },
+      "retrieved_chunks": [
+        {
+          "chunk_id": "蒸汽清洁机手册_s007_t002",
+          "score": 0.0,
+          "metadata": {
+            "manual_id": "蒸汽清洁机手册",
+            "page": 7,
+            "type": "text",
+            "title_path": "硬质地面清洁 本蒸汽清洁机适用于瓷砖、 Vinyl 地板、复合地板、大理石、石材及封边木地板。 在打蜡或部分未打蜡地板上使用可能降低光泽度。 不可用于未封边木地板。 为达到最佳效果，请在不显眼处测试或查阅地板厂家保养说明。  蒸汽清洁前请先扫地或吸尘  缓慢移动清洁，同时按下开关出蒸汽。  如需对区域消毒，将蒸汽拖把置于该区域至少 15 秒，但不超过 20 秒。  不出蒸汽时，拔掉电源、取下水箱加水后继续清洁。 注： 首次使用时，机器可能需数秒才出蒸汽。 水需通过过滤器流入加热器。 该延迟仅首次使用出现。 # 警告： 使用配件时请安装在手持蒸汽器（部件 13）上。 安装配件前请拔掉电源并等待机器冷却。 # 产品收纳",
+            "chunk_id": "蒸汽清洁机手册_s007_t002",
+            "bbox_json": "[]",
+            "linked_images_json": "[]",
+            "bbox": [],
+            "linked_images": []
+          },
+          "text": "从插座拔下电源线（部件 19），等待机器冷却 从旋转拖头（部件 18）上小心取下拖布（部件 16）。 收纳前请排空水箱（部件 9）内剩余水分。 拖布（部件 16）可热水机洗、烘干。 将电源线（部件 19）绕在机身两侧电源线挂钩（部件 3）上。 用软布擦拭机器所有表面。直立存放于干燥安全处。 # 注意： 拖布潮湿时直立存放可能在地板上留下白印。 可用醋擦拭去除白印。 # 警告： 为降低火灾、触电或受伤风险，维修前请拔掉电源并确保机器完全冷却。 我们不断优化产品；因此，本说明书参数如有更改，恕不另行通知。 # 客户服务如产品出现问题需要技术支持，请联系技术热线： 电压：120V 功率：1500 瓦 联系时请提供产品型号 请记录产品型号 _____________________________ 请记录购买日期 _____________________________ 注：请保留原始购买凭证。 保修时需提供购买证明及日期。 # 重要提示：请保留包装箱 自购买之日起一年内，原始用户可享受免费维修或更换服务。 本保修仅限家用，不适用于商业或租赁用途。 因疏忽、滥用、不当使用或非授权维修造成的损坏不在保修范围内。"
+        },
+        {
+          "chunk_id": "冰箱手册_s004_t012",
+          "score": 0.0,
+          "metadata": {
+            "manual_id": "冰箱手册",
+            "chunk_id": "冰箱手册_s004_t012",
+            "bbox_json": "[]",
+            "page": 4,
+            "linked_images_json": "[]",
+            "type": "text",
+            "title_path": "若电源线或电源插头损坏、插座插孔松动，请勿使用。",
+            "bbox": [],
+            "linked_images": []
+          },
+          "text": "• 冰箱安装地面不平或放置不稳。通过调节底脚调平冰箱。 • 物品掉落或存放在冰箱后方。 # 冷冻食物结霜或冰晶 • 门体未关严或包装卡住门体。 • 开门过于频繁或时间过长。 • 包装内结霜属正常现象。 # 箱体表面产生湿气 • 安装环境湿度大或潮湿时易出现此现象。用干毛巾擦拭即可。 # 故障 可能原因 # 冰箱内部积水、有异味 • 开门过于频繁或时间过长。 • 潮湿天气下，开门时空气中湿气进入冰箱。# 冰箱有异味 • 异味较重的食物应密封存放。 • 检查是否有变质食物。 • 内部需要清洁。参阅清洁章节。 # 门体无法正常关闭 • 食物包装卡住门体。移动阻碍门体关闭的包装。 • 冰箱未调平。调节调平螺丝。 • 冰箱安装地面不平或放置不稳。调节底脚，使冰箱略微向后倾斜。 # 内部灯不亮 • 插座无电。 • 灯泡需要更换。参阅灯泡更换章节 # 旧电器废弃处理 1. 产品带有带叉车轮子符号时，表示产品符合欧盟2002/96/EC指令。 2. 所有电气电子产品应与市政垃圾分开，通过政府或当地指定回收设施处理。 3. 正确处理旧电器有助于避免对环境和人体健康造成潜在负面影响。 4. 如需了解旧电器废弃处理的详细信息，请联系当地市政部门、垃圾处理部门或购买产品的商店。"
+        },
+        {
+          "chunk_id": "冰箱手册_s004_t006",
+          "score": 0.0,
+          "metadata": {
+            "bbox_json": "[]",
+            "manual_id": "冰箱手册",
+            "chunk_id": "冰箱手册_s004_t006",
+            "type": "text",
+            "title_path": "若电源线或电源插头损坏、插座插孔松动，请勿使用。",
+            "page": 4,
+            "linked_images_json": "[]",
+            "bbox": [],
+            "linked_images": []
+          },
+          "text": "发生短路时，接地保护通过为电流提供泄放线路降低触电风险。为防止触电，本电器必须接地。接地插头使用不当可能导致触电。 # 重要安全说明 # 警告 保持电器外壳或嵌入式结构内的通风口畅通无阻。除制造商推荐外，请勿使用机械设备或其他方式加速化霜过程。请勿损坏制冷剂回路。除非为制造商推荐类型，否则请勿在电器食品储藏室内使用电器。 本电器使用的制冷剂及绝缘发泡气体需要特殊处理。废弃处理时请咨询售后服务人员或同等资质人员。 本电器含少量异丁烷制冷剂（R600a），为环保型天然气，但具有可燃性。运输与安装电器时，应确保制冷回路无损坏。管道喷出的制冷剂可能引燃或导致眼部受伤。若发现泄漏，应避免明火及潜在火源，并将电器所在房间通风数分钟。 为避免制冷回路泄漏形成可燃气体混合物，电器安装房间面积需根据制冷剂量确定。每8克R600a制冷剂，房间面积至少1平方米。电器内部铭牌标注本产品制冷剂含量。 若电器有明显损坏，切勿启动。如有疑问，请咨询经销商。 # 重要安全说明 # 注意 • 若墙壁插座松动，请勿插入电源插头。可能引发触电或火灾。 • 切勿拉扯电源线拔下冰箱插头。务必握紧插头直接从插座拔出，否则可能导致电线断开、短路，引发触电或火灾。 • 请勿用湿布清洁插头。清除电源插脚上的异物。 否则有火灾风险。 • 请勿将手伸入电器底部区域。 尖锐边缘可能造成人身伤害。 • 拔下电器插头后，至少等待5分钟再重新插入插座。 冷冻室异常运行可能导致物品损坏。 • 若电器长期不使用，请拔下电源插头。绝缘层老化可能引发火灾。 • 请勿让儿童触碰或玩耍电器正面控制面板。 • 冰箱冰柜使用的制冷剂及绝缘材料气体需要特殊处理。废弃前确保电器背部管道无损坏。 # 部件标识"
+        },
+        {
+          "chunk_id": "功能键盘手册_s016_t001",
+          "score": 0.0,
+          "metadata": {
+            "manual_id": "功能键盘手册",
+            "chunk_id": "功能键盘手册_s016_t001",
+            "linked_images_json": "[]",
+            "title_path": "III. 保修范围与除外责任 请注意，本保修并非无条件保障。若产品在保修期内出现经合理判定的故障，我们将根据库存情况，自行决定为您提供维修或更换服务，更换产品可为全新或翻新，功能相近且价值相等或更高。 以下情况不在保修范围内： • 未经许可对产品或序列号/保修标签进行改装； • 非制造缺陷导致的任何损坏； • 因意外、滥用、误用、疏忽、火灾、进水、雷击或其他自然灾害、未经授权改装产品或未遵循产品说明书操作导致的损坏、老化或故障； • 安装不当、未经授权的更改或改装、或由非授权人员进行维修或尝试维修； • 运输途中损坏（需向承运方提出索赔）； • 正常磨损。 我们不保证本产品满足您的所有需求。您有责任判断本产品是否适用于您的用途。官网订单的换货与退货，我们承担往返运费。其他授权经销商处购买的产品，售后不承担退货运费，仅承担换货时寄回给最终用户的单程运费。参与“三日换新”计划的电源供应器，无论购买地点，只要是授权经销商，均提供往返加急配送服务。 # IV. 损害免责条款 本保修项下我们的唯一义务与责任，仅限于自行选择以全新或翻新、功能相近且价值相等或更高的产品维修或更换故障产品。在任何情况下，我们均不对任何间接或继发性损害承担责任，包括但不限于服务中断、数据丢失、业务损失，或因本产品或其使用、持有相关的民事侵权责任。 # V. 默示担保限制 不存在其他明示或默示担保，包括但不限于适销性或特定用途适用性担保。默示担保的有效期仅限于I款规定的保修期限。 # VI. 获取技术支持 如您已查阅产品用户手册仍需帮助，可通过电话、电子邮件联系我们，或访问售后支持网站。 # VII. 如何申请保修服务 直接购买的产品如需保修服务，必须通过售后支持网站提交申请并说明问题。若技术人员判定产品存在故障或需要检测，您需提供购买凭证副本，方可提交退货授权（RMA）申请。 申请获批后，您将收到RMA编号，请在寄回的故障产品外包装上清晰标注或粘贴该编号。建议采取适当措施保护产品，避免运输途中损坏。 # VIII. 适用法律及消费者额外法定权利 本保修赋予您特定的法定权利。本条款受美国加利福尼亚州法律管辖并解释（冲突法条款除外），且明确排除《联合国国际货物销售合同公约》的适用。双方同意加利福尼亚州法院的非专属管辖权，即您可在常住国家提起诉讼，以主张与本全球保修相关的消费者权益保护权利，您可能还享有额外权利。 该等权利可能因地区而异。 对于受所在购买国家、州、省（若不同则为居住国家、州、省）消费者保护法律法规保障的原始消费者，本保修赋予的权益为该等法律法规所规定的全部权利及救济之外的额外保障。 在该等消费者法律允许责任限制的范围内，我们的责任仅限于根据库存情况，自行选择维修或更换为全新或翻新、功能相近且价值相等或更高的产品。 # 在英国： • 对于销售给英国客户的产品，在产品预期使用寿命内，您的法定权利包括： > 购买30天内：若商品存在故障，可立即退款。 > 购买6个月内：若商品无法维修或更换，在大多数情况下您有权获得全额退款。 > 购买6年内：若商品未使用合理期限，您可能有权获得部分退款。 • 若主张保修的并非原始消费者，只要能提供保修权益转让证明，本保修仍适用于该消费者。 • 根据2015年《消费者权益法》的默示担保条款，您所购商品必须与描述一致、适用于该类商品的常规用途，且质量合格。 # 在欧盟： • 若您为消费者且常住欧盟地区，您还将受常住地法律中不可通过协议放弃的条款保护。",
+            "type": "text",
+            "bbox_json": "[]",
+            "page": 16,
+            "bbox": [],
+            "linked_images": []
+          },
+          "text": "# III. 保修范围与除外责任 请注意，本保修并非无条件保障。若产品在保修期内出现经合理判定的故障，我们将根据库存情况，自行决定为您提供维修或更换服务，更换产品可为全新或翻新，功能相近且价值相等或更高。 以下情况不在保修范围内： • 未经许可对产品或序列号/保修标签进行改装； • 非制造缺陷导致的任何损坏； • 因意外、滥用、误用、疏忽、火灾、进水、雷击或其他自然灾害、未经授权改装产品或未遵循产品说明书操作导致的损坏、老化或故障； • 安装不当、未经授权的更改或改装、或由非授权人员进行维修或尝试维修； • 运输途中损坏（需向承运方提出索赔）； • 正常磨损。 我们不保证本产品满足您的所有需求。您有责任判断本产品是否适用于您的用途。官网订单的换货与退货，我们承担往返运费。其他授权经销商处购买的产品，售后不承担退货运费，仅承担换货时寄回给最终用户的单程运费。参与“三日换新”计划的电源供应器，无论购买地点，只要是授权经销商，均提供往返加急配送服务。 # IV. 损害免责条款 本保修项下我们的唯一义务与责任，仅限于自行选择以全新或翻新、功能相近且价值相等或更高的产品维修或更换故障产品。在任何情况下，我们均不对任何间接或继发性损害承担责任，包括但不限于服务中断、数据丢失、业务损失，或因本产品或其使用、持有相关的民事侵权责任。 # V. 默示担保限制 不存在其他明示或默示担保，包括但不限于适销性或特定用途适用性担保。默示担保的有效期仅限于I款规定的保修期限。 # VI. 获取技术支持 如您已查阅产品用户手册仍需帮助，可通过电话、电子邮件联系我们，或访问售后支持网站。 # VII. 如何申请保修服务 直接购买的产品如需保修服务，必须通过售后支持网站提交申请并说明问题。若技术人员判定产品存在故障或需要检测，您需提供购买凭证副本，方可提交退货授权（RMA）申请。 申请获批后，您将收到RMA编号，请在寄回的故障产品外包装上清晰标注或粘贴该编号。建议采取适当措施保护产品，避免运输途中损坏。 # VIII. 适用法律及消费者额外法定权利 本保修赋予您特定的法定权利。本条款受美国加利福尼亚州法律管辖并解释（冲突法条款除外），且明确排除《联合国国际货物销售合同公约》的适用。双方同意加利福尼亚州法院的非专属管辖权，即您可在常住国家提起诉讼，以主张与本全球保修相关的消费者权益保护权利，您可能还享有额外权利。 该等权利可能因地区而异。 对于受所在购买国家、州、省（若不同则为居住国家、州、省）消费者保护法律法规保障的原始消费者，本保修赋予的权益为该等法律法规所规定的全部权利及救济之外的额外保障。 在该等消费者法律允许责任限制的范围内，我们的责任仅限于根据库存情况，自行选择维修或更换为全新或翻新、功能相近且价值相等或更高的产品。 # 在英国： • 对于销售给英国客户的产品，在产品预期使用寿命内，您的法定权利包括： > 购买30天内：若商品存在故障，可立即退款。 > 购买6个月内：若商品无法维修或更换，在大多数情况下您有权获得全额退款。 > 购买6年内：若商品未使用合理期限，您可能有权获得部分退款。 • 若主张保修的并非原始消费者，只要能提供保修权益转让证明，本保修仍适用于该消费者。 • 根据2015年《消费者权益法》的默示担保条款，您所购商品必须与描述一致、适用于该类商品的常规用途，且质量合格。 # 在欧盟： • 若您为消费者且常住欧盟地区，您还将受常住地法律中不可通过协议放弃的条款保护。"
+        },
+        {
+          "chunk_id": "洗碗机手册_s002_t002",
+          "score": 0.0,
+          "metadata": {
+            "type": "text",
+            "linked_images_json": "[]",
+            "manual_id": "洗碗机手册",
+            "bbox_json": "[]",
+            "title_path": "概览 1. 台式（视型号而定）2. 上层喷淋臂 3. 下层碗篮 4. 下层喷淋臂 5. 过滤器 6. 控制面板 7. 机门 8. 洗涤剂盒 9. 下层喷淋臂槽 10. 餐具篮 11. 专用盐箱盖 12. 上层篮导轨 13. 带支架的上层碗篮 14. 风扇烘干系统（视型号而定）<PIC> # 技术参数 # 本产品符合以下指令： 本产品的研发、生产和销售阶段均符合欧盟相关法规中的安全要求。 2006/95/EC，89/336/EC，93/68/EC，IEC 436/DIN 44990，EN 50242 <PIC> 为提升产品品质，技术参数可能会在不事先通知的情况下变更。 本手册中的图示为示意图，可能与实际产品不完全一致。 产品标签或随附文件中标注的数值是在实验室条件下按照相关标准测得的。根据产品的使用环境和操作条件，这些数值可能会有所不同。 # 测试机构须知： 性能测试所需数据可根据要求提供。 请将申请邮件发送至以下地址： 邮件中请务必注明待测产品的型号、库存号和序列号，以及您的联系方式。产品的型号、库存号和序列号位于机门侧面的铭牌上。",
+            "chunk_id": "洗碗机手册_s002_t002",
+            "page": 2,
+            "bbox": [],
+            "linked_images": []
+          },
+          "text": "本章节包含安全说明，有助于避免人身伤害或财产损失。 不遵守这些说明将导致所有保修失效。 # 重要安全说明 本章节包含安全说明，有助于避免人身伤害或财产损失。 不遵守这些说明将导致所有保修失效。 # 一般安全・切勿将产品放置在铺有地毯的地面上；否则，产品下方空气流通不足会导致电器部件过热，从而引发故障。・若电源线 / 插头损坏，禁止使用产品！请联系授权售后服务中心。・将产品连接到带接地的插座，并由符合技术参数规格的保险丝保护。务必由合格电工完成接地安装。若未按当地法规接地使用，制造商不承担任何由此造成的损坏责任。・进水管和排水管必须牢固连接且完好无损。・不使用时请拔掉产品电源插头。・切勿向产品泼水或淋水清洗！有触电危险！・切勿湿手触碰插头！拔插头时请握住插头，切勿拉扯电源线。・安装、维护、清洁和维修时必须拔掉产品电源插头。・安装和维修必须由授权售后服务中心进行。因非授权人员操作造成的损坏，制造商不承担责任。・切勿在产品内使用化学溶剂，有爆炸危险。・当完全拉出上下层碗篮时，机门将承受碗篮的全部重量。请勿在机门上放置其他重物，否则产品可能倾倒。・除取放餐具外，请勿保持机门打开状态。・运行中除非必要，请勿打开机门。如需打开，小心高温蒸汽涌出。 # 预期用途・本产品仅设计用于家庭使用。・仅可用于清洗家用餐具。・必须使用洗碗机专用洗涤剂、亮碟剂及添加剂。・制造商对因不当使用或运输造成的后果不承担责任。・产品使用寿命为 10 年。在此期间，可提供原装配件以保证设备正常运行。"
+        },
+        {
+          "chunk_id": "冰箱手册_s004_t001_img001_Manual17_9_caption",
+          "score": 0.0,
+          "metadata": {
+            "bbox_json": "[]",
+            "chunk_id": "冰箱手册_s004_t001_img001_Manual17_9_caption",
+            "manual_id": "冰箱手册",
+            "type": "image_caption",
+            "page": 4,
+            "title_path": "若电源线或电源插头损坏、插座插孔松动，请勿使用。",
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual17_9.jpg\"]",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual17_9.jpg"
+            ]
+          },
+          "text": "手册插图 Manual17_9.jpg，关联内容：# 若电源线或电源插头损坏、插座插孔松动，请勿使用。 可能引发触电或火灾。 [相关插图] # 重新插拔插头时请等待5分钟或更长时间。 可能导致冰箱运行故障。 [相关插图] # 2. 使用冰箱冰柜时 # 请勿在冰箱顶部放置重物或装液体的物品。 开关门时重物可能坠落导致受伤。装液体的物品可能泄漏、掉落破损，导致受伤或触电。 [相关插图] # 请勿倚靠或悬挂在冰箱"
+        },
+        {
+          "chunk_id": "冰箱手册_s004_t001_img003_Manual17_11_caption",
+          "score": 0.0,
+          "metadata": {
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual17_11.jpg\"]",
+            "title_path": "若电源线或电源插头损坏、插座插孔松动，请勿使用。",
+            "page": 4,
+            "chunk_id": "冰箱手册_s004_t001_img003_Manual17_11_caption",
+            "type": "image_caption",
+            "manual_id": "冰箱手册",
+            "bbox_json": "[]",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual17_11.jpg"
+            ]
+          },
+          "text": "手册插图 Manual17_11.jpg，关联内容：# 若电源线或电源插头损坏、插座插孔松动，请勿使用。 可能引发触电或火灾。 [相关插图] # 重新插拔插头时请等待5分钟或更长时间。 可能导致冰箱运行故障。 [相关插图] # 2. 使用冰箱冰柜时 # 请勿在冰箱顶部放置重物或装液体的物品。 开关门时重物可能坠落导致受伤。装液体的物品可能泄漏、掉落破损，导致受伤或触电。 [相关插图] # 请勿倚靠或悬挂在冰箱"
+        },
+        {
+          "chunk_id": "冰箱手册_s004_t001_img009_Manual17_17_caption",
+          "score": 0.0,
+          "metadata": {
+            "title_path": "若电源线或电源插头损坏、插座插孔松动，请勿使用。",
+            "type": "image_caption",
+            "chunk_id": "冰箱手册_s004_t001_img009_Manual17_17_caption",
+            "page": 4,
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual17_17.jpg\"]",
+            "manual_id": "冰箱手册",
+            "bbox_json": "[]",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual17_17.jpg"
+            ]
+          },
+          "text": "手册插图 Manual17_17.jpg，关联内容：# 若电源线或电源插头损坏、插座插孔松动，请勿使用。 可能引发触电或火灾。 [相关插图] # 重新插拔插头时请等待5分钟或更长时间。 可能导致冰箱运行故障。 [相关插图] # 2. 使用冰箱冰柜时 # 请勿在冰箱顶部放置重物或装液体的物品。 开关门时重物可能坠落导致受伤。装液体的物品可能泄漏、掉落破损，导致受伤或触电。 [相关插图] # 请勿倚靠或悬挂在冰箱"
+        },
+        {
+          "chunk_id": "冰箱手册_s004_t001_img004_Manual17_12_caption",
+          "score": 0.0,
+          "metadata": {
+            "manual_id": "冰箱手册",
+            "page": 4,
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual17_12.jpg\"]",
+            "title_path": "若电源线或电源插头损坏、插座插孔松动，请勿使用。",
+            "type": "image_caption",
+            "chunk_id": "冰箱手册_s004_t001_img004_Manual17_12_caption",
+            "bbox_json": "[]",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual17_12.jpg"
+            ]
+          },
+          "text": "手册插图 Manual17_12.jpg，关联内容：# 若电源线或电源插头损坏、插座插孔松动，请勿使用。 可能引发触电或火灾。 [相关插图] # 重新插拔插头时请等待5分钟或更长时间。 可能导致冰箱运行故障。 [相关插图] # 2. 使用冰箱冰柜时 # 请勿在冰箱顶部放置重物或装液体的物品。 开关门时重物可能坠落导致受伤。装液体的物品可能泄漏、掉落破损，导致受伤或触电。 [相关插图] # 请勿倚靠或悬挂在冰箱"
+        },
+        {
+          "chunk_id": "冰箱手册_s004_t001_img002_Manual17_10_caption",
+          "score": 0.0,
+          "metadata": {
+            "bbox_json": "[]",
+            "type": "image_caption",
+            "chunk_id": "冰箱手册_s004_t001_img002_Manual17_10_caption",
+            "title_path": "若电源线或电源插头损坏、插座插孔松动，请勿使用。",
+            "page": 4,
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual17_10.jpg\"]",
+            "manual_id": "冰箱手册",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual17_10.jpg"
+            ]
+          },
+          "text": "手册插图 Manual17_10.jpg，关联内容：# 若电源线或电源插头损坏、插座插孔松动，请勿使用。 可能引发触电或火灾。 [相关插图] # 重新插拔插头时请等待5分钟或更长时间。 可能导致冰箱运行故障。 [相关插图] # 2. 使用冰箱冰柜时 # 请勿在冰箱顶部放置重物或装液体的物品。 开关门时重物可能坠落导致受伤。装液体的物品可能泄漏、掉落破损，导致受伤或触电。 [相关插图] # 请勿倚靠或悬挂在冰箱"
+        }
+      ],
+      "sources": [
+        "蒸汽清洁机手册_s007_t002",
+        "冰箱手册_s004_t012",
+        "冰箱手册_s004_t006",
+        "功能键盘手册_s016_t001",
+        "洗碗机手册_s002_t002"
+      ],
+      "selected_evidence": [
+        {
+          "chunk_id": "蒸汽清洁机手册_s007_t002",
+          "score": 0.0,
+          "metadata": {
+            "manual_id": "蒸汽清洁机手册",
+            "page": 7,
+            "type": "text",
+            "title_path": "硬质地面清洁 本蒸汽清洁机适用于瓷砖、 Vinyl 地板、复合地板、大理石、石材及封边木地板。 在打蜡或部分未打蜡地板上使用可能降低光泽度。 不可用于未封边木地板。 为达到最佳效果，请在不显眼处测试或查阅地板厂家保养说明。  蒸汽清洁前请先扫地或吸尘  缓慢移动清洁，同时按下开关出蒸汽。  如需对区域消毒，将蒸汽拖把置于该区域至少 15 秒，但不超过 20 秒。  不出蒸汽时，拔掉电源、取下水箱加水后继续清洁。 注： 首次使用时，机器可能需数秒才出蒸汽。 水需通过过滤器流入加热器。 该延迟仅首次使用出现。 # 警告： 使用配件时请安装在手持蒸汽器（部件 13）上。 安装配件前请拔掉电源并等待机器冷却。 # 产品收纳",
+            "chunk_id": "蒸汽清洁机手册_s007_t002",
+            "bbox_json": "[]",
+            "linked_images_json": "[]",
+            "bbox": [],
+            "linked_images": []
+          },
+          "text": "从插座拔下电源线（部件 19），等待机器冷却 从旋转拖头（部件 18）上小心取下拖布（部件 16）。 收纳前请排空水箱（部件 9）内剩余水分。 拖布（部件 16）可热水机洗、烘干。 将电源线（部件 19）绕在机身两侧电源线挂钩（部件 3）上。 用软布擦拭机器所有表面。直立存放于干燥安全处。 # 注意： 拖布潮湿时直立存放可能在地板上留下白印。 可用醋擦拭去除白印。 # 警告： 为降低火灾、触电或受伤风险，维修前请拔掉电源并确保机器完全冷却。 我们不断优化产品；因此，本说明书参数如有更改，恕不另行通知。 # 客户服务如产品出现问题需要技术支持，请联系技术热线： 电压：120V 功率：1500 瓦 联系时请提供产品型号 请记录产品型号 _____________________________ 请记录购买日期 _____________________________ 注：请保留原始购买凭证。 保修时需提供购买证明及日期。 # 重要提示：请保留包装箱 自购买之日起一年内，原始用户可享受免费维修或更换服务。 本保修仅限家用，不适用于商业或租赁用途。 因疏忽、滥用、不当使用或非授权维修造成的损坏不在保修范围内。"
+        },
+        {
+          "chunk_id": "冰箱手册_s004_t012",
+          "score": 0.0,
+          "metadata": {
+            "manual_id": "冰箱手册",
+            "chunk_id": "冰箱手册_s004_t012",
+            "bbox_json": "[]",
+            "page": 4,
+            "linked_images_json": "[]",
+            "type": "text",
+            "title_path": "若电源线或电源插头损坏、插座插孔松动，请勿使用。",
+            "bbox": [],
+            "linked_images": []
+          },
+          "text": "• 冰箱安装地面不平或放置不稳。通过调节底脚调平冰箱。 • 物品掉落或存放在冰箱后方。 # 冷冻食物结霜或冰晶 • 门体未关严或包装卡住门体。 • 开门过于频繁或时间过长。 • 包装内结霜属正常现象。 # 箱体表面产生湿气 • 安装环境湿度大或潮湿时易出现此现象。用干毛巾擦拭即可。 # 故障 可能原因 # 冰箱内部积水、有异味 • 开门过于频繁或时间过长。 • 潮湿天气下，开门时空气中湿气进入冰箱。# 冰箱有异味 • 异味较重的食物应密封存放。 • 检查是否有变质食物。 • 内部需要清洁。参阅清洁章节。 # 门体无法正常关闭 • 食物包装卡住门体。移动阻碍门体关闭的包装。 • 冰箱未调平。调节调平螺丝。 • 冰箱安装地面不平或放置不稳。调节底脚，使冰箱略微向后倾斜。 # 内部灯不亮 • 插座无电。 • 灯泡需要更换。参阅灯泡更换章节 # 旧电器废弃处理 1. 产品带有带叉车轮子符号时，表示产品符合欧盟2002/96/EC指令。 2. 所有电气电子产品应与市政垃圾分开，通过政府或当地指定回收设施处理。 3. 正确处理旧电器有助于避免对环境和人体健康造成潜在负面影响。 4. 如需了解旧电器废弃处理的详细信息，请联系当地市政部门、垃圾处理部门或购买产品的商店。"
+        },
+        {
+          "chunk_id": "冰箱手册_s004_t006",
+          "score": 0.0,
+          "metadata": {
+            "bbox_json": "[]",
+            "manual_id": "冰箱手册",
+            "chunk_id": "冰箱手册_s004_t006",
+            "type": "text",
+            "title_path": "若电源线或电源插头损坏、插座插孔松动，请勿使用。",
+            "page": 4,
+            "linked_images_json": "[]",
+            "bbox": [],
+            "linked_images": []
+          },
+          "text": "发生短路时，接地保护通过为电流提供泄放线路降低触电风险。为防止触电，本电器必须接地。接地插头使用不当可能导致触电。 # 重要安全说明 # 警告 保持电器外壳或嵌入式结构内的通风口畅通无阻。除制造商推荐外，请勿使用机械设备或其他方式加速化霜过程。请勿损坏制冷剂回路。除非为制造商推荐类型，否则请勿在电器食品储藏室内使用电器。 本电器使用的制冷剂及绝缘发泡气体需要特殊处理。废弃处理时请咨询售后服务人员或同等资质人员。 本电器含少量异丁烷制冷剂（R600a），为环保型天然气，但具有可燃性。运输与安装电器时，应确保制冷回路无损坏。管道喷出的制冷剂可能引燃或导致眼部受伤。若发现泄漏，应避免明火及潜在火源，并将电器所在房间通风数分钟。 为避免制冷回路泄漏形成可燃气体混合物，电器安装房间面积需根据制冷剂量确定。每8克R600a制冷剂，房间面积至少1平方米。电器内部铭牌标注本产品制冷剂含量。 若电器有明显损坏，切勿启动。如有疑问，请咨询经销商。 # 重要安全说明 # 注意 • 若墙壁插座松动，请勿插入电源插头。可能引发触电或火灾。 • 切勿拉扯电源线拔下冰箱插头。务必握紧插头直接从插座拔出，否则可能导致电线断开、短路，引发触电或火灾。 • 请勿用湿布清洁插头。清除电源插脚上的异物。 否则有火灾风险。 • 请勿将手伸入电器底部区域。 尖锐边缘可能造成人身伤害。 • 拔下电器插头后，至少等待5分钟再重新插入插座。 冷冻室异常运行可能导致物品损坏。 • 若电器长期不使用，请拔下电源插头。绝缘层老化可能引发火灾。 • 请勿让儿童触碰或玩耍电器正面控制面板。 • 冰箱冰柜使用的制冷剂及绝缘材料气体需要特殊处理。废弃前确保电器背部管道无损坏。 # 部件标识"
+        },
+        {
+          "chunk_id": "功能键盘手册_s016_t001",
+          "score": 0.0,
+          "metadata": {
+            "manual_id": "功能键盘手册",
+            "chunk_id": "功能键盘手册_s016_t001",
+            "linked_images_json": "[]",
+            "title_path": "III. 保修范围与除外责任 请注意，本保修并非无条件保障。若产品在保修期内出现经合理判定的故障，我们将根据库存情况，自行决定为您提供维修或更换服务，更换产品可为全新或翻新，功能相近且价值相等或更高。 以下情况不在保修范围内： • 未经许可对产品或序列号/保修标签进行改装； • 非制造缺陷导致的任何损坏； • 因意外、滥用、误用、疏忽、火灾、进水、雷击或其他自然灾害、未经授权改装产品或未遵循产品说明书操作导致的损坏、老化或故障； • 安装不当、未经授权的更改或改装、或由非授权人员进行维修或尝试维修； • 运输途中损坏（需向承运方提出索赔）； • 正常磨损。 我们不保证本产品满足您的所有需求。您有责任判断本产品是否适用于您的用途。官网订单的换货与退货，我们承担往返运费。其他授权经销商处购买的产品，售后不承担退货运费，仅承担换货时寄回给最终用户的单程运费。参与“三日换新”计划的电源供应器，无论购买地点，只要是授权经销商，均提供往返加急配送服务。 # IV. 损害免责条款 本保修项下我们的唯一义务与责任，仅限于自行选择以全新或翻新、功能相近且价值相等或更高的产品维修或更换故障产品。在任何情况下，我们均不对任何间接或继发性损害承担责任，包括但不限于服务中断、数据丢失、业务损失，或因本产品或其使用、持有相关的民事侵权责任。 # V. 默示担保限制 不存在其他明示或默示担保，包括但不限于适销性或特定用途适用性担保。默示担保的有效期仅限于I款规定的保修期限。 # VI. 获取技术支持 如您已查阅产品用户手册仍需帮助，可通过电话、电子邮件联系我们，或访问售后支持网站。 # VII. 如何申请保修服务 直接购买的产品如需保修服务，必须通过售后支持网站提交申请并说明问题。若技术人员判定产品存在故障或需要检测，您需提供购买凭证副本，方可提交退货授权（RMA）申请。 申请获批后，您将收到RMA编号，请在寄回的故障产品外包装上清晰标注或粘贴该编号。建议采取适当措施保护产品，避免运输途中损坏。 # VIII. 适用法律及消费者额外法定权利 本保修赋予您特定的法定权利。本条款受美国加利福尼亚州法律管辖并解释（冲突法条款除外），且明确排除《联合国国际货物销售合同公约》的适用。双方同意加利福尼亚州法院的非专属管辖权，即您可在常住国家提起诉讼，以主张与本全球保修相关的消费者权益保护权利，您可能还享有额外权利。 该等权利可能因地区而异。 对于受所在购买国家、州、省（若不同则为居住国家、州、省）消费者保护法律法规保障的原始消费者，本保修赋予的权益为该等法律法规所规定的全部权利及救济之外的额外保障。 在该等消费者法律允许责任限制的范围内，我们的责任仅限于根据库存情况，自行选择维修或更换为全新或翻新、功能相近且价值相等或更高的产品。 # 在英国： • 对于销售给英国客户的产品，在产品预期使用寿命内，您的法定权利包括： > 购买30天内：若商品存在故障，可立即退款。 > 购买6个月内：若商品无法维修或更换，在大多数情况下您有权获得全额退款。 > 购买6年内：若商品未使用合理期限，您可能有权获得部分退款。 • 若主张保修的并非原始消费者，只要能提供保修权益转让证明，本保修仍适用于该消费者。 • 根据2015年《消费者权益法》的默示担保条款，您所购商品必须与描述一致、适用于该类商品的常规用途，且质量合格。 # 在欧盟： • 若您为消费者且常住欧盟地区，您还将受常住地法律中不可通过协议放弃的条款保护。",
+            "type": "text",
+            "bbox_json": "[]",
+            "page": 16,
+            "bbox": [],
+            "linked_images": []
+          },
+          "text": "# III. 保修范围与除外责任 请注意，本保修并非无条件保障。若产品在保修期内出现经合理判定的故障，我们将根据库存情况，自行决定为您提供维修或更换服务，更换产品可为全新或翻新，功能相近且价值相等或更高。 以下情况不在保修范围内： • 未经许可对产品或序列号/保修标签进行改装； • 非制造缺陷导致的任何损坏； • 因意外、滥用、误用、疏忽、火灾、进水、雷击或其他自然灾害、未经授权改装产品或未遵循产品说明书操作导致的损坏、老化或故障； • 安装不当、未经授权的更改或改装、或由非授权人员进行维修或尝试维修； • 运输途中损坏（需向承运方提出索赔）； • 正常磨损。 我们不保证本产品满足您的所有需求。您有责任判断本产品是否适用于您的用途。官网订单的换货与退货，我们承担往返运费。其他授权经销商处购买的产品，售后不承担退货运费，仅承担换货时寄回给最终用户的单程运费。参与“三日换新”计划的电源供应器，无论购买地点，只要是授权经销商，均提供往返加急配送服务。 # IV. 损害免责条款 本保修项下我们的唯一义务与责任，仅限于自行选择以全新或翻新、功能相近且价值相等或更高的产品维修或更换故障产品。在任何情况下，我们均不对任何间接或继发性损害承担责任，包括但不限于服务中断、数据丢失、业务损失，或因本产品或其使用、持有相关的民事侵权责任。 # V. 默示担保限制 不存在其他明示或默示担保，包括但不限于适销性或特定用途适用性担保。默示担保的有效期仅限于I款规定的保修期限。 # VI. 获取技术支持 如您已查阅产品用户手册仍需帮助，可通过电话、电子邮件联系我们，或访问售后支持网站。 # VII. 如何申请保修服务 直接购买的产品如需保修服务，必须通过售后支持网站提交申请并说明问题。若技术人员判定产品存在故障或需要检测，您需提供购买凭证副本，方可提交退货授权（RMA）申请。 申请获批后，您将收到RMA编号，请在寄回的故障产品外包装上清晰标注或粘贴该编号。建议采取适当措施保护产品，避免运输途中损坏。 # VIII. 适用法律及消费者额外法定权利 本保修赋予您特定的法定权利。本条款受美国加利福尼亚州法律管辖并解释（冲突法条款除外），且明确排除《联合国国际货物销售合同公约》的适用。双方同意加利福尼亚州法院的非专属管辖权，即您可在常住国家提起诉讼，以主张与本全球保修相关的消费者权益保护权利，您可能还享有额外权利。 该等权利可能因地区而异。 对于受所在购买国家、州、省（若不同则为居住国家、州、省）消费者保护法律法规保障的原始消费者，本保修赋予的权益为该等法律法规所规定的全部权利及救济之外的额外保障。 在该等消费者法律允许责任限制的范围内，我们的责任仅限于根据库存情况，自行选择维修或更换为全新或翻新、功能相近且价值相等或更高的产品。 # 在英国： • 对于销售给英国客户的产品，在产品预期使用寿命内，您的法定权利包括： > 购买30天内：若商品存在故障，可立即退款。 > 购买6个月内：若商品无法维修或更换，在大多数情况下您有权获得全额退款。 > 购买6年内：若商品未使用合理期限，您可能有权获得部分退款。 • 若主张保修的并非原始消费者，只要能提供保修权益转让证明，本保修仍适用于该消费者。 • 根据2015年《消费者权益法》的默示担保条款，您所购商品必须与描述一致、适用于该类商品的常规用途，且质量合格。 # 在欧盟： • 若您为消费者且常住欧盟地区，您还将受常住地法律中不可通过协议放弃的条款保护。"
+        },
+        {
+          "chunk_id": "洗碗机手册_s002_t002",
+          "score": 0.0,
+          "metadata": {
+            "type": "text",
+            "linked_images_json": "[]",
+            "manual_id": "洗碗机手册",
+            "bbox_json": "[]",
+            "title_path": "概览 1. 台式（视型号而定）2. 上层喷淋臂 3. 下层碗篮 4. 下层喷淋臂 5. 过滤器 6. 控制面板 7. 机门 8. 洗涤剂盒 9. 下层喷淋臂槽 10. 餐具篮 11. 专用盐箱盖 12. 上层篮导轨 13. 带支架的上层碗篮 14. 风扇烘干系统（视型号而定）<PIC> # 技术参数 # 本产品符合以下指令： 本产品的研发、生产和销售阶段均符合欧盟相关法规中的安全要求。 2006/95/EC，89/336/EC，93/68/EC，IEC 436/DIN 44990，EN 50242 <PIC> 为提升产品品质，技术参数可能会在不事先通知的情况下变更。 本手册中的图示为示意图，可能与实际产品不完全一致。 产品标签或随附文件中标注的数值是在实验室条件下按照相关标准测得的。根据产品的使用环境和操作条件，这些数值可能会有所不同。 # 测试机构须知： 性能测试所需数据可根据要求提供。 请将申请邮件发送至以下地址： 邮件中请务必注明待测产品的型号、库存号和序列号，以及您的联系方式。产品的型号、库存号和序列号位于机门侧面的铭牌上。",
+            "chunk_id": "洗碗机手册_s002_t002",
+            "page": 2,
+            "bbox": [],
+            "linked_images": []
+          },
+          "text": "本章节包含安全说明，有助于避免人身伤害或财产损失。 不遵守这些说明将导致所有保修失效。 # 重要安全说明 本章节包含安全说明，有助于避免人身伤害或财产损失。 不遵守这些说明将导致所有保修失效。 # 一般安全・切勿将产品放置在铺有地毯的地面上；否则，产品下方空气流通不足会导致电器部件过热，从而引发故障。・若电源线 / 插头损坏，禁止使用产品！请联系授权售后服务中心。・将产品连接到带接地的插座，并由符合技术参数规格的保险丝保护。务必由合格电工完成接地安装。若未按当地法规接地使用，制造商不承担任何由此造成的损坏责任。・进水管和排水管必须牢固连接且完好无损。・不使用时请拔掉产品电源插头。・切勿向产品泼水或淋水清洗！有触电危险！・切勿湿手触碰插头！拔插头时请握住插头，切勿拉扯电源线。・安装、维护、清洁和维修时必须拔掉产品电源插头。・安装和维修必须由授权售后服务中心进行。因非授权人员操作造成的损坏，制造商不承担责任。・切勿在产品内使用化学溶剂，有爆炸危险。・当完全拉出上下层碗篮时，机门将承受碗篮的全部重量。请勿在机门上放置其他重物，否则产品可能倾倒。・除取放餐具外，请勿保持机门打开状态。・运行中除非必要，请勿打开机门。如需打开，小心高温蒸汽涌出。 # 预期用途・本产品仅设计用于家庭使用。・仅可用于清洗家用餐具。・必须使用洗碗机专用洗涤剂、亮碟剂及添加剂。・制造商对因不当使用或运输造成的后果不承担责任。・产品使用寿命为 10 年。在此期间，可提供原装配件以保证设备正常运行。"
+        }
+      ],
+      "confidence": "low"
+    },
+    "validation": {
+      "id": "appendix3_4",
+      "question": "物流一直显示待揽收，是什么原因？",
+      "confidence": "low",
+      "sources": "蒸汽清洁机手册_s007_t002;冰箱手册_s004_t012;冰箱手册_s004_t006;功能键盘手册_s016_t001;洗碗机手册_s002_t002",
+      "keyword_recall": 0.0,
+      "keyword_hits": "",
+      "source_hits": "",
+      "pass_basic": false,
+      "answer": "手册中未找到足够相关的内容，建议补充产品型号、故障代码或联系人工客服。"
+    }
+  },
+  {
+    "case": {
+      "id": "appendix3_5",
+      "question": "我购买的商品，售后维修后，使用不到10天又出现同样的故障，而且维修人员说这次故障是上次维修不彻底导致的，请问该怎么处理？",
+      "expected_keywords": [
+        "维修",
+        "同样故障",
+        "免费",
+        "重新维修",
+        "延长",
+        "质保"
+      ],
+      "expected_source_hint": []
+    },
+    "result": {
+      "answer": "根据提供的信息，您的商品在售后维修后，使用不到10天又出现同样的故障。维修人员指出这是由于上次维修不彻底导致的。在这种情况下，建议您按照以下步骤处理：\n\n1. **确认故障**：首先，请确保故障现象与上次维修时的故障相同。如果故障现象不同，可能是新的问题，需要重新评估。\n   \n2. **申请二次维修**：联系售后客服，说明情况并申请二次维修服务。请准备好购买凭证副本，以便技术人员进行检测和评估。\n\n3. **安全提醒**：在维修过程中，请务必遵守以下安全注意事项：\n   - 关闭总电源并拔下电源插头。\n   - 不要在空调上放置任何物品。\n   - 使用适当的清洁剂进行内部清洁，避免使用腐蚀性强的清洁剂。\n\n4. **后续跟进**：维修完成后，请确保产品正常运行至少一周，观察是否有再次出现故障的情况。如有问题，请及时反馈给售后客服。\n\n参考来源：功能键盘手册，第16页，保修范围与除外责任；空调手册，第81页，故障排除；空调手册，第11页，操作须知；空调手册，第22页，故障排除。\n\n相关图示：无\n\n如果您有任何疑问或需要进一步的帮助，请随时联系售后客服。",
+      "intent": {
+        "intent": "请求售后再次处理商品故障",
+        "question_type": "售后咨询",
+        "image_description": "无",
+        "search_queries": [
+          "商品故障重复出现",
+          "维修不彻底导致故障",
+          "售后服务流程"
+        ],
+        "answer_format": "步骤说明"
+      },
+      "retrieved_chunks": [
+        {
+          "chunk_id": "发电机手册_s051_t001",
+          "score": 0.39544689655303955,
+          "metadata": {
+            "chunk_id": "发电机手册_s051_t001",
+            "type": "text",
+            "page": 51,
+            "bbox_json": "[]",
+            "linked_images_json": "[]",
+            "title_path": "故障排除",
+            "manual_id": "发电机手册",
+            "bbox": [],
+            "linked_images": []
+          },
+          "text": "# 故障排除"
+        },
+        {
+          "chunk_id": "空调手册_s081_t001",
+          "score": 0.39544689655303955,
+          "metadata": {
+            "title_path": "故障排除",
+            "linked_images_json": "[]",
+            "bbox_json": "[]",
+            "manual_id": "空调手册",
+            "chunk_id": "空调手册_s081_t001",
+            "page": 81,
+            "type": "text",
+            "bbox": [],
+            "linked_images": []
+          },
+          "text": "# 故障排除"
+        },
+        {
+          "chunk_id": "空调手册_s011_t002",
+          "score": 0.39503270387649536,
+          "metadata": {
+            "manual_id": "空调手册",
+            "linked_images_json": "[]",
+            "chunk_id": "空调手册_s011_t002",
+            "title_path": "操作须知",
+            "type": "text",
+            "bbox_json": "[]",
+            "page": 11,
+            "bbox": [],
+            "linked_images": []
+          },
+          "text": "・清洁或维修空调时，关闭总电源并拔下电源插头，否则可能导致死亡、严重受伤或产品故障。 ・长时间不使用空调时，拔下电源插头，否则可能导致产品故障。 ・切勿在空调上放置任何物品，否则可能导致产品故障。 ・内部清洁请联系授权服务中心或经销商，切勿使用腐蚀性强的清洁剂，此类清洁剂会损坏设备，还可能导致产品故障、火灾或触电。"
+        },
+        {
+          "chunk_id": "空调手册_s022_t001",
+          "score": 0.3862454891204834,
+          "metadata": {
+            "linked_images_json": "[]",
+            "bbox_json": "[]",
+            "manual_id": "空调手册",
+            "chunk_id": "空调手册_s022_t001",
+            "title_path": "19 故障排除",
+            "type": "text",
+            "page": 22,
+            "bbox": [],
+            "linked_images": []
+          },
+          "text": "# 19 故障排除 19 自诊断功能 19 报修前检查"
+        },
+        {
+          "chunk_id": "功能键盘手册_s016_t001",
+          "score": 0.3752041459083557,
+          "metadata": {
+            "bbox_json": "[]",
+            "manual_id": "功能键盘手册",
+            "page": 16,
+            "type": "text",
+            "chunk_id": "功能键盘手册_s016_t001",
+            "title_path": "III. 保修范围与除外责任 请注意，本保修并非无条件保障。若产品在保修期内出现经合理判定的故障，我们将根据库存情况，自行决定为您提供维修或更换服务，更换产品可为全新或翻新，功能相近且价值相等或更高。 以下情况不在保修范围内： • 未经许可对产品或序列号/保修标签进行改装； • 非制造缺陷导致的任何损坏； • 因意外、滥用、误用、疏忽、火灾、进水、雷击或其他自然灾害、未经授权改装产品或未遵循产品说明书操作导致的损坏、老化或故障； • 安装不当、未经授权的更改或改装、或由非授权人员进行维修或尝试维修； • 运输途中损坏（需向承运方提出索赔）； • 正常磨损。 我们不保证本产品满足您的所有需求。您有责任判断本产品是否适用于您的用途。官网订单的换货与退货，我们承担往返运费。其他授权经销商处购买的产品，售后不承担退货运费，仅承担换货时寄回给最终用户的单程运费。参与“三日换新”计划的电源供应器，无论购买地点，只要是授权经销商，均提供往返加急配送服务。 # IV. 损害免责条款 本保修项下我们的唯一义务与责任，仅限于自行选择以全新或翻新、功能相近且价值相等或更高的产品维修或更换故障产品。在任何情况下，我们均不对任何间接或继发性损害承担责任，包括但不限于服务中断、数据丢失、业务损失，或因本产品或其使用、持有相关的民事侵权责任。 # V. 默示担保限制 不存在其他明示或默示担保，包括但不限于适销性或特定用途适用性担保。默示担保的有效期仅限于I款规定的保修期限。 # VI. 获取技术支持 如您已查阅产品用户手册仍需帮助，可通过电话、电子邮件联系我们，或访问售后支持网站。 # VII. 如何申请保修服务 直接购买的产品如需保修服务，必须通过售后支持网站提交申请并说明问题。若技术人员判定产品存在故障或需要检测，您需提供购买凭证副本，方可提交退货授权（RMA）申请。 申请获批后，您将收到RMA编号，请在寄回的故障产品外包装上清晰标注或粘贴该编号。建议采取适当措施保护产品，避免运输途中损坏。 # VIII. 适用法律及消费者额外法定权利 本保修赋予您特定的法定权利。本条款受美国加利福尼亚州法律管辖并解释（冲突法条款除外），且明确排除《联合国国际货物销售合同公约》的适用。双方同意加利福尼亚州法院的非专属管辖权，即您可在常住国家提起诉讼，以主张与本全球保修相关的消费者权益保护权利，您可能还享有额外权利。 该等权利可能因地区而异。 对于受所在购买国家、州、省（若不同则为居住国家、州、省）消费者保护法律法规保障的原始消费者，本保修赋予的权益为该等法律法规所规定的全部权利及救济之外的额外保障。 在该等消费者法律允许责任限制的范围内，我们的责任仅限于根据库存情况，自行选择维修或更换为全新或翻新、功能相近且价值相等或更高的产品。 # 在英国： • 对于销售给英国客户的产品，在产品预期使用寿命内，您的法定权利包括： > 购买30天内：若商品存在故障，可立即退款。 > 购买6个月内：若商品无法维修或更换，在大多数情况下您有权获得全额退款。 > 购买6年内：若商品未使用合理期限，您可能有权获得部分退款。 • 若主张保修的并非原始消费者，只要能提供保修权益转让证明，本保修仍适用于该消费者。 • 根据2015年《消费者权益法》的默示担保条款，您所购商品必须与描述一致、适用于该类商品的常规用途，且质量合格。 # 在欧盟： • 若您为消费者且常住欧盟地区，您还将受常住地法律中不可通过协议放弃的条款保护。",
+            "linked_images_json": "[]",
+            "bbox": [],
+            "linked_images": []
+          },
+          "text": "# III. 保修范围与除外责任 请注意，本保修并非无条件保障。若产品在保修期内出现经合理判定的故障，我们将根据库存情况，自行决定为您提供维修或更换服务，更换产品可为全新或翻新，功能相近且价值相等或更高。 以下情况不在保修范围内： • 未经许可对产品或序列号/保修标签进行改装； • 非制造缺陷导致的任何损坏； • 因意外、滥用、误用、疏忽、火灾、进水、雷击或其他自然灾害、未经授权改装产品或未遵循产品说明书操作导致的损坏、老化或故障； • 安装不当、未经授权的更改或改装、或由非授权人员进行维修或尝试维修； • 运输途中损坏（需向承运方提出索赔）； • 正常磨损。 我们不保证本产品满足您的所有需求。您有责任判断本产品是否适用于您的用途。官网订单的换货与退货，我们承担往返运费。其他授权经销商处购买的产品，售后不承担退货运费，仅承担换货时寄回给最终用户的单程运费。参与“三日换新”计划的电源供应器，无论购买地点，只要是授权经销商，均提供往返加急配送服务。 # IV. 损害免责条款 本保修项下我们的唯一义务与责任，仅限于自行选择以全新或翻新、功能相近且价值相等或更高的产品维修或更换故障产品。在任何情况下，我们均不对任何间接或继发性损害承担责任，包括但不限于服务中断、数据丢失、业务损失，或因本产品或其使用、持有相关的民事侵权责任。 # V. 默示担保限制 不存在其他明示或默示担保，包括但不限于适销性或特定用途适用性担保。默示担保的有效期仅限于I款规定的保修期限。 # VI. 获取技术支持 如您已查阅产品用户手册仍需帮助，可通过电话、电子邮件联系我们，或访问售后支持网站。 # VII. 如何申请保修服务 直接购买的产品如需保修服务，必须通过售后支持网站提交申请并说明问题。若技术人员判定产品存在故障或需要检测，您需提供购买凭证副本，方可提交退货授权（RMA）申请。 申请获批后，您将收到RMA编号，请在寄回的故障产品外包装上清晰标注或粘贴该编号。建议采取适当措施保护产品，避免运输途中损坏。 # VIII. 适用法律及消费者额外法定权利 本保修赋予您特定的法定权利。本条款受美国加利福尼亚州法律管辖并解释（冲突法条款除外），且明确排除《联合国国际货物销售合同公约》的适用。双方同意加利福尼亚州法院的非专属管辖权，即您可在常住国家提起诉讼，以主张与本全球保修相关的消费者权益保护权利，您可能还享有额外权利。 该等权利可能因地区而异。 对于受所在购买国家、州、省（若不同则为居住国家、州、省）消费者保护法律法规保障的原始消费者，本保修赋予的权益为该等法律法规所规定的全部权利及救济之外的额外保障。 在该等消费者法律允许责任限制的范围内，我们的责任仅限于根据库存情况，自行选择维修或更换为全新或翻新、功能相近且价值相等或更高的产品。 # 在英国： • 对于销售给英国客户的产品，在产品预期使用寿命内，您的法定权利包括： > 购买30天内：若商品存在故障，可立即退款。 > 购买6个月内：若商品无法维修或更换，在大多数情况下您有权获得全额退款。 > 购买6年内：若商品未使用合理期限，您可能有权获得部分退款。 • 若主张保修的并非原始消费者，只要能提供保修权益转让证明，本保修仍适用于该消费者。 • 根据2015年《消费者权益法》的默示担保条款，您所购商品必须与描述一致、适用于该类商品的常规用途，且质量合格。 # 在欧盟： • 若您为消费者且常住欧盟地区，您还将受常住地法律中不可通过协议放弃的条款保护。"
+        },
+        {
+          "chunk_id": "发电机手册_s005_t002",
+          "score": 0.34672147035598755,
+          "metadata": {
+            "type": "text",
+            "page": 5,
+            "title_path": "使用机器前请务必完整阅读并理解本手册。# 注意：发电机厂商持续致力于产品设计与品质的改进。因此，尽管本手册包含印刷时最新的产品信息，但您的发动机与手册内容可能存在细微差异。如对本手册有任何疑问，请咨询发电机经销商。本手册应视为发动机的永久组成部分，转售时应随机器一并移交。本手册中特别重要的信息通过以下标识区分：",
+            "linked_images_json": "[]",
+            "chunk_id": "发电机手册_s005_t002",
+            "manual_id": "发电机手册",
+            "bbox_json": "[]",
+            "bbox": [],
+            "linked_images": []
+          },
+          "text": "任何授权发电机经销商将根据厂商判断，免费维修或更换因原厂材料或工艺缺陷而判定为故障的零部件，具体由发电机厂商决定。保修维修所用零部件在原产品剩余保修期内继续享受保修。所有保修更换的零部件归美国发电机汽车公司所有。# 一般除外责任 以下原因导致的故障不在保修范围内： a. 安装与原厂发电机配件质量不相当的零部件或附件。 b. 异常负荷、疏忽或不当使用。 c. 未按规定进行保养维护。 d. 意外事故或碰撞损坏。# 特定除外责任 因正常磨损或日常保养更换的零部件不在保修范围内。# 用户责任 在本保修条款下，用户应： 1. 按照相应用户手册规定操作和保养发电机； 2. 发现任何明显缺陷后**10天内**通知授权发电机经销商，并及时将设备送至经销商处供检查和维修。# 保修转让"
+        },
+        {
+          "chunk_id": "发电机手册_s005_t004_img006_Manual18_7_caption",
+          "score": 0.3388439416885376,
+          "metadata": {
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual18_7.jpg\"]",
+            "manual_id": "发电机手册",
+            "chunk_id": "发电机手册_s005_t004_img006_Manual18_7_caption",
+            "bbox_json": "[]",
+            "page": 5,
+            "type": "image_caption",
+            "title_path": "使用机器前请务必完整阅读并理解本手册。# 注意：发电机厂商持续致力于产品设计与品质的改进。因此，尽管本手册包含印刷时最新的产品信息，但您的发动机与手册内容可能存在细微差异。如对本手册有任何疑问，请咨询发电机经销商。本手册应视为发动机的永久组成部分，转售时应随机器一并移交。本手册中特别重要的信息通过以下标识区分：",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual18_7.jpg"
+            ]
+          },
+          "text": "手册插图 Manual18_7.jpg，关联内容：答：可以，若您是合格的维修人员并严格按照用户手册及维修手册步骤操作。但我们建议，需要专用工具或设备的保养项目交由发电机经销商处理。问：如果未完全按照用户手册操作或保养新发电机，保修是否会失效或被取消？ 答：不会。新发电机的保修不会被“作废”或“取消”。但是，若因未按手册操作或保养导致特定故障，则该故障可能不在保修范围内。问：我的经销商在保修范围内承担哪些责任"
+        },
+        {
+          "chunk_id": "发电机手册_s005_t004_img002_Manual18_3_caption",
+          "score": 0.336503803730011,
+          "metadata": {
+            "page": 5,
+            "chunk_id": "发电机手册_s005_t004_img002_Manual18_3_caption",
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual18_3.jpg\"]",
+            "title_path": "使用机器前请务必完整阅读并理解本手册。# 注意：发电机厂商持续致力于产品设计与品质的改进。因此，尽管本手册包含印刷时最新的产品信息，但您的发动机与手册内容可能存在细微差异。如对本手册有任何疑问，请咨询发电机经销商。本手册应视为发动机的永久组成部分，转售时应随机器一并移交。本手册中特别重要的信息通过以下标识区分：",
+            "bbox_json": "[]",
+            "type": "image_caption",
+            "manual_id": "发电机手册",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual18_3.jpg"
+            ]
+          },
+          "text": "手册插图 Manual18_3.jpg，关联内容：答：可以，若您是合格的维修人员并严格按照用户手册及维修手册步骤操作。但我们建议，需要专用工具或设备的保养项目交由发电机经销商处理。问：如果未完全按照用户手册操作或保养新发电机，保修是否会失效或被取消？ 答：不会。新发电机的保修不会被“作废”或“取消”。但是，若因未按手册操作或保养导致特定故障，则该故障可能不在保修范围内。问：我的经销商在保修范围内承担哪些责任"
+        },
+        {
+          "chunk_id": "发电机手册_s005_t004_img003_Manual18_4_caption",
+          "score": 0.3363052010536194,
+          "metadata": {
+            "bbox_json": "[]",
+            "title_path": "使用机器前请务必完整阅读并理解本手册。# 注意：发电机厂商持续致力于产品设计与品质的改进。因此，尽管本手册包含印刷时最新的产品信息，但您的发动机与手册内容可能存在细微差异。如对本手册有任何疑问，请咨询发电机经销商。本手册应视为发动机的永久组成部分，转售时应随机器一并移交。本手册中特别重要的信息通过以下标识区分：",
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual18_4.jpg\"]",
+            "chunk_id": "发电机手册_s005_t004_img003_Manual18_4_caption",
+            "type": "image_caption",
+            "manual_id": "发电机手册",
+            "page": 5,
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual18_4.jpg"
+            ]
+          },
+          "text": "手册插图 Manual18_4.jpg，关联内容：答：可以，若您是合格的维修人员并严格按照用户手册及维修手册步骤操作。但我们建议，需要专用工具或设备的保养项目交由发电机经销商处理。问：如果未完全按照用户手册操作或保养新发电机，保修是否会失效或被取消？ 答：不会。新发电机的保修不会被“作废”或“取消”。但是，若因未按手册操作或保养导致特定故障，则该故障可能不在保修范围内。问：我的经销商在保修范围内承担哪些责任"
+        },
+        {
+          "chunk_id": "发电机手册_s005_t004_img005_Manual18_6_caption",
+          "score": 0.335644006729126,
+          "metadata": {
+            "title_path": "使用机器前请务必完整阅读并理解本手册。# 注意：发电机厂商持续致力于产品设计与品质的改进。因此，尽管本手册包含印刷时最新的产品信息，但您的发动机与手册内容可能存在细微差异。如对本手册有任何疑问，请咨询发电机经销商。本手册应视为发动机的永久组成部分，转售时应随机器一并移交。本手册中特别重要的信息通过以下标识区分：",
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual18_6.jpg\"]",
+            "type": "image_caption",
+            "page": 5,
+            "bbox_json": "[]",
+            "chunk_id": "发电机手册_s005_t004_img005_Manual18_6_caption",
+            "manual_id": "发电机手册",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual18_6.jpg"
+            ]
+          },
+          "text": "手册插图 Manual18_6.jpg，关联内容：答：可以，若您是合格的维修人员并严格按照用户手册及维修手册步骤操作。但我们建议，需要专用工具或设备的保养项目交由发电机经销商处理。问：如果未完全按照用户手册操作或保养新发电机，保修是否会失效或被取消？ 答：不会。新发电机的保修不会被“作废”或“取消”。但是，若因未按手册操作或保养导致特定故障，则该故障可能不在保修范围内。问：我的经销商在保修范围内承担哪些责任"
+        }
+      ],
+      "sources": [
+        "发电机手册_s051_t001",
+        "空调手册_s081_t001",
+        "空调手册_s011_t002",
+        "空调手册_s022_t001",
+        "功能键盘手册_s016_t001"
+      ],
+      "selected_evidence": [
+        {
+          "chunk_id": "发电机手册_s051_t001",
+          "score": 0.39544689655303955,
+          "metadata": {
+            "chunk_id": "发电机手册_s051_t001",
+            "type": "text",
+            "page": 51,
+            "bbox_json": "[]",
+            "linked_images_json": "[]",
+            "title_path": "故障排除",
+            "manual_id": "发电机手册",
+            "bbox": [],
+            "linked_images": []
+          },
+          "text": "# 故障排除"
+        },
+        {
+          "chunk_id": "空调手册_s081_t001",
+          "score": 0.39544689655303955,
+          "metadata": {
+            "title_path": "故障排除",
+            "linked_images_json": "[]",
+            "bbox_json": "[]",
+            "manual_id": "空调手册",
+            "chunk_id": "空调手册_s081_t001",
+            "page": 81,
+            "type": "text",
+            "bbox": [],
+            "linked_images": []
+          },
+          "text": "# 故障排除"
+        },
+        {
+          "chunk_id": "空调手册_s011_t002",
+          "score": 0.39503270387649536,
+          "metadata": {
+            "manual_id": "空调手册",
+            "linked_images_json": "[]",
+            "chunk_id": "空调手册_s011_t002",
+            "title_path": "操作须知",
+            "type": "text",
+            "bbox_json": "[]",
+            "page": 11,
+            "bbox": [],
+            "linked_images": []
+          },
+          "text": "・清洁或维修空调时，关闭总电源并拔下电源插头，否则可能导致死亡、严重受伤或产品故障。 ・长时间不使用空调时，拔下电源插头，否则可能导致产品故障。 ・切勿在空调上放置任何物品，否则可能导致产品故障。 ・内部清洁请联系授权服务中心或经销商，切勿使用腐蚀性强的清洁剂，此类清洁剂会损坏设备，还可能导致产品故障、火灾或触电。"
+        },
+        {
+          "chunk_id": "空调手册_s022_t001",
+          "score": 0.3862454891204834,
+          "metadata": {
+            "linked_images_json": "[]",
+            "bbox_json": "[]",
+            "manual_id": "空调手册",
+            "chunk_id": "空调手册_s022_t001",
+            "title_path": "19 故障排除",
+            "type": "text",
+            "page": 22,
+            "bbox": [],
+            "linked_images": []
+          },
+          "text": "# 19 故障排除 19 自诊断功能 19 报修前检查"
+        },
+        {
+          "chunk_id": "功能键盘手册_s016_t001",
+          "score": 0.3752041459083557,
+          "metadata": {
+            "bbox_json": "[]",
+            "manual_id": "功能键盘手册",
+            "page": 16,
+            "type": "text",
+            "chunk_id": "功能键盘手册_s016_t001",
+            "title_path": "III. 保修范围与除外责任 请注意，本保修并非无条件保障。若产品在保修期内出现经合理判定的故障，我们将根据库存情况，自行决定为您提供维修或更换服务，更换产品可为全新或翻新，功能相近且价值相等或更高。 以下情况不在保修范围内： • 未经许可对产品或序列号/保修标签进行改装； • 非制造缺陷导致的任何损坏； • 因意外、滥用、误用、疏忽、火灾、进水、雷击或其他自然灾害、未经授权改装产品或未遵循产品说明书操作导致的损坏、老化或故障； • 安装不当、未经授权的更改或改装、或由非授权人员进行维修或尝试维修； • 运输途中损坏（需向承运方提出索赔）； • 正常磨损。 我们不保证本产品满足您的所有需求。您有责任判断本产品是否适用于您的用途。官网订单的换货与退货，我们承担往返运费。其他授权经销商处购买的产品，售后不承担退货运费，仅承担换货时寄回给最终用户的单程运费。参与“三日换新”计划的电源供应器，无论购买地点，只要是授权经销商，均提供往返加急配送服务。 # IV. 损害免责条款 本保修项下我们的唯一义务与责任，仅限于自行选择以全新或翻新、功能相近且价值相等或更高的产品维修或更换故障产品。在任何情况下，我们均不对任何间接或继发性损害承担责任，包括但不限于服务中断、数据丢失、业务损失，或因本产品或其使用、持有相关的民事侵权责任。 # V. 默示担保限制 不存在其他明示或默示担保，包括但不限于适销性或特定用途适用性担保。默示担保的有效期仅限于I款规定的保修期限。 # VI. 获取技术支持 如您已查阅产品用户手册仍需帮助，可通过电话、电子邮件联系我们，或访问售后支持网站。 # VII. 如何申请保修服务 直接购买的产品如需保修服务，必须通过售后支持网站提交申请并说明问题。若技术人员判定产品存在故障或需要检测，您需提供购买凭证副本，方可提交退货授权（RMA）申请。 申请获批后，您将收到RMA编号，请在寄回的故障产品外包装上清晰标注或粘贴该编号。建议采取适当措施保护产品，避免运输途中损坏。 # VIII. 适用法律及消费者额外法定权利 本保修赋予您特定的法定权利。本条款受美国加利福尼亚州法律管辖并解释（冲突法条款除外），且明确排除《联合国国际货物销售合同公约》的适用。双方同意加利福尼亚州法院的非专属管辖权，即您可在常住国家提起诉讼，以主张与本全球保修相关的消费者权益保护权利，您可能还享有额外权利。 该等权利可能因地区而异。 对于受所在购买国家、州、省（若不同则为居住国家、州、省）消费者保护法律法规保障的原始消费者，本保修赋予的权益为该等法律法规所规定的全部权利及救济之外的额外保障。 在该等消费者法律允许责任限制的范围内，我们的责任仅限于根据库存情况，自行选择维修或更换为全新或翻新、功能相近且价值相等或更高的产品。 # 在英国： • 对于销售给英国客户的产品，在产品预期使用寿命内，您的法定权利包括： > 购买30天内：若商品存在故障，可立即退款。 > 购买6个月内：若商品无法维修或更换，在大多数情况下您有权获得全额退款。 > 购买6年内：若商品未使用合理期限，您可能有权获得部分退款。 • 若主张保修的并非原始消费者，只要能提供保修权益转让证明，本保修仍适用于该消费者。 • 根据2015年《消费者权益法》的默示担保条款，您所购商品必须与描述一致、适用于该类商品的常规用途，且质量合格。 # 在欧盟： • 若您为消费者且常住欧盟地区，您还将受常住地法律中不可通过协议放弃的条款保护。",
+            "linked_images_json": "[]",
+            "bbox": [],
+            "linked_images": []
+          },
+          "text": "# III. 保修范围与除外责任 请注意，本保修并非无条件保障。若产品在保修期内出现经合理判定的故障，我们将根据库存情况，自行决定为您提供维修或更换服务，更换产品可为全新或翻新，功能相近且价值相等或更高。 以下情况不在保修范围内： • 未经许可对产品或序列号/保修标签进行改装； • 非制造缺陷导致的任何损坏； • 因意外、滥用、误用、疏忽、火灾、进水、雷击或其他自然灾害、未经授权改装产品或未遵循产品说明书操作导致的损坏、老化或故障； • 安装不当、未经授权的更改或改装、或由非授权人员进行维修或尝试维修； • 运输途中损坏（需向承运方提出索赔）； • 正常磨损。 我们不保证本产品满足您的所有需求。您有责任判断本产品是否适用于您的用途。官网订单的换货与退货，我们承担往返运费。其他授权经销商处购买的产品，售后不承担退货运费，仅承担换货时寄回给最终用户的单程运费。参与“三日换新”计划的电源供应器，无论购买地点，只要是授权经销商，均提供往返加急配送服务。 # IV. 损害免责条款 本保修项下我们的唯一义务与责任，仅限于自行选择以全新或翻新、功能相近且价值相等或更高的产品维修或更换故障产品。在任何情况下，我们均不对任何间接或继发性损害承担责任，包括但不限于服务中断、数据丢失、业务损失，或因本产品或其使用、持有相关的民事侵权责任。 # V. 默示担保限制 不存在其他明示或默示担保，包括但不限于适销性或特定用途适用性担保。默示担保的有效期仅限于I款规定的保修期限。 # VI. 获取技术支持 如您已查阅产品用户手册仍需帮助，可通过电话、电子邮件联系我们，或访问售后支持网站。 # VII. 如何申请保修服务 直接购买的产品如需保修服务，必须通过售后支持网站提交申请并说明问题。若技术人员判定产品存在故障或需要检测，您需提供购买凭证副本，方可提交退货授权（RMA）申请。 申请获批后，您将收到RMA编号，请在寄回的故障产品外包装上清晰标注或粘贴该编号。建议采取适当措施保护产品，避免运输途中损坏。 # VIII. 适用法律及消费者额外法定权利 本保修赋予您特定的法定权利。本条款受美国加利福尼亚州法律管辖并解释（冲突法条款除外），且明确排除《联合国国际货物销售合同公约》的适用。双方同意加利福尼亚州法院的非专属管辖权，即您可在常住国家提起诉讼，以主张与本全球保修相关的消费者权益保护权利，您可能还享有额外权利。 该等权利可能因地区而异。 对于受所在购买国家、州、省（若不同则为居住国家、州、省）消费者保护法律法规保障的原始消费者，本保修赋予的权益为该等法律法规所规定的全部权利及救济之外的额外保障。 在该等消费者法律允许责任限制的范围内，我们的责任仅限于根据库存情况，自行选择维修或更换为全新或翻新、功能相近且价值相等或更高的产品。 # 在英国： • 对于销售给英国客户的产品，在产品预期使用寿命内，您的法定权利包括： > 购买30天内：若商品存在故障，可立即退款。 > 购买6个月内：若商品无法维修或更换，在大多数情况下您有权获得全额退款。 > 购买6年内：若商品未使用合理期限，您可能有权获得部分退款。 • 若主张保修的并非原始消费者，只要能提供保修权益转让证明，本保修仍适用于该消费者。 • 根据2015年《消费者权益法》的默示担保条款，您所购商品必须与描述一致、适用于该类商品的常规用途，且质量合格。 # 在欧盟： • 若您为消费者且常住欧盟地区，您还将受常住地法律中不可通过协议放弃的条款保护。"
+        }
+      ],
+      "confidence": "normal"
+    },
+    "validation": {
+      "id": "appendix3_5",
+      "question": "我购买的商品，售后维修后，使用不到10天又出现同样的故障，而且维修人员说这次故障是上次维修不彻底导致的，请问该怎么处理？",
+      "confidence": "normal",
+      "sources": "发电机手册_s051_t001;空调手册_s081_t001;空调手册_s011_t002;空调手册_s022_t001;功能键盘手册_s016_t001",
+      "keyword_recall": 0.17,
+      "keyword_hits": "维修",
+      "source_hits": "",
+      "pass_basic": false,
+      "answer": "根据提供的信息，您的商品在售后维修后，使用不到10天又出现同样的故障。维修人员指出这是由于上次维修不彻底导致的。在这种情况下，建议您按照以下步骤处理：  1. **确认故障**：首先，请确保故障现象与上次维修时的故障相同。如果故障现象不同，可能是新的问题，需要重新评估。     2. **申请二次维修**：联系售后客服，说明情况并申请二次维修服务。请准备好购买凭证副本，以便技术人员进行检测和评估。  3. **安全提醒**：在维修过程中，请务必遵守以下安全注意事项：    - 关闭总电源并拔下电源插头。    - 不要在空调上放置任何物品。    - 使用适当的清洁剂进行内部清洁，避免使用腐蚀性强的清洁剂。  4. **后续跟进**：维修完成后，请确保产品正常运行至少一周，观察是否有再次出现故障的情况。如有问题，请及时反馈给售后客服。  参考来源：功能键盘手册，第16页，保修范围与除外责任；空调手册，第81页，故障排除；空调手册，第11页，操作须知；空调手册，第22页，故障排除。  相关图示：无  如果您有任何疑问或需要进一步的帮助，请随时联系售后客服。"
+    }
+  }
+]

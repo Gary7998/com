@@ -1,0 +1,1403 @@
+[
+  {
+    "case": {
+      "id": "appendix3_1",
+      "question": "??DCB107 ? DCB112????????????????????????",
+      "expected_keywords": [
+        "DCB107",
+        "DCB112",
+        "???",
+        "???",
+        "??",
+        "??"
+      ],
+      "expected_source_hint": [
+        "drill0_04",
+        "drill0_05",
+        "drill0_06"
+      ]
+    },
+    "result": {
+      "answer": "手册中未找到足够相关的内容，建议补充产品型号、故障代码或联系人工客服。",
+      "intent": {
+        "intent": "用户询问关于DCB107和DCB112的区别或相似性。",
+        "question_type": "部件识别",
+        "image_description": "无",
+        "search_queries": [
+          "DCB107与DCB112的区别",
+          "DCB107与DCB112的相似性"
+        ],
+        "answer_format": "对照表"
+      },
+      "retrieved_chunks": [
+        {
+          "chunk_id": "VR头显手册_s007_t001",
+          "score": 0.039792418479919434,
+          "metadata": {
+            "title_path": "内容警告……2",
+            "bbox_json": "[]",
+            "page": 7,
+            "type": "text",
+            "linked_images_json": "[]",
+            "manual_id": "VR头显手册",
+            "chunk_id": "VR头显手册_s007_t001",
+            "bbox": [],
+            "linked_images": []
+          },
+          "text": "# 内容警告……2 注意事项……5 使用PS VR……8 部件名称……10 更换耳塞……13 保养与清洁……14 规格……15 版权及商标……17"
+        },
+        {
+          "chunk_id": "VR头显手册_s025_t001",
+          "score": 0.0,
+          "metadata": {
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\vr_01.jpg\", \"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\vr_02.jpg\", \"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\vr_03.jpg\", \"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\vr_04.jpg\"]",
+            "type": "text",
+            "page": 25,
+            "chunk_id": "VR头显手册_s025_t001",
+            "bbox_json": "[]",
+            "manual_id": "VR头显手册",
+            "title_path": "VR头显",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\vr_01.jpg",
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\vr_02.jpg",
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\vr_03.jpg",
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\vr_04.jpg"
+            ]
+          },
+          "text": "# VR头显 正面 [相关插图] [相关插图] A）前侧追踪灯 后侧灯光 蓝色：已开机 所有灯蓝色：VR模式 灯灭：已关机 B）前侧头托 C）后侧头托 D）AUX接口 E）HDMI接口 F）镜罩 G）线缆挂钩 H）麦克风 I）遮光罩 J）镜罩调节键 K）前侧追踪灯 后侧 [相关插图] [相关插图] A）头带 B）附着传感器 C）镜片 D）调节旋钮 E）头带释放键 F）后侧追踪灯 G）线控 H）立体声耳机插孔 I）电源键 J）麦克风静音键 K）音量加键 L）音量减键"
+        },
+        {
+          "chunk_id": "VR头显手册_s025_t001_img001_vr_01_caption",
+          "score": 0.0,
+          "metadata": {
+            "chunk_id": "VR头显手册_s025_t001_img001_vr_01_caption",
+            "type": "image_caption",
+            "page": 25,
+            "bbox_json": "[]",
+            "title_path": "VR头显",
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\vr_01.jpg\"]",
+            "manual_id": "VR头显手册",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\vr_01.jpg"
+            ]
+          },
+          "text": "手册插图 vr_01.jpg，关联内容：# VR头显 正面 [相关插图] [相关插图] A）前侧追踪灯 后侧灯光 蓝色：已开机 所有灯蓝色：VR模式 灯灭：已关机 B）前侧头托 C）后侧头托 D）AUX接口 E）HDMI接口 F）镜罩 G）线缆挂钩 H）麦克风 I）遮光罩 J）镜罩调节键 K）前侧追踪灯 后侧 [相关插图] [相关插图] A）头带 B）附着传感器 C）镜片 D）调节旋钮 E）头带释"
+        },
+        {
+          "chunk_id": "VR头显手册_s025_t001_img003_vr_03_caption",
+          "score": 0.0,
+          "metadata": {
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\vr_03.jpg\"]",
+            "bbox_json": "[]",
+            "title_path": "VR头显",
+            "type": "image_caption",
+            "manual_id": "VR头显手册",
+            "page": 25,
+            "chunk_id": "VR头显手册_s025_t001_img003_vr_03_caption",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\vr_03.jpg"
+            ]
+          },
+          "text": "手册插图 vr_03.jpg，关联内容：# VR头显 正面 [相关插图] [相关插图] A）前侧追踪灯 后侧灯光 蓝色：已开机 所有灯蓝色：VR模式 灯灭：已关机 B）前侧头托 C）后侧头托 D）AUX接口 E）HDMI接口 F）镜罩 G）线缆挂钩 H）麦克风 I）遮光罩 J）镜罩调节键 K）前侧追踪灯 后侧 [相关插图] [相关插图] A）头带 B）附着传感器 C）镜片 D）调节旋钮 E）头带释"
+        },
+        {
+          "chunk_id": "VR头显手册_s025_t001_img002_vr_02_caption",
+          "score": 0.0,
+          "metadata": {
+            "bbox_json": "[]",
+            "title_path": "VR头显",
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\vr_02.jpg\"]",
+            "page": 25,
+            "type": "image_caption",
+            "manual_id": "VR头显手册",
+            "chunk_id": "VR头显手册_s025_t001_img002_vr_02_caption",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\vr_02.jpg"
+            ]
+          },
+          "text": "手册插图 vr_02.jpg，关联内容：# VR头显 正面 [相关插图] [相关插图] A）前侧追踪灯 后侧灯光 蓝色：已开机 所有灯蓝色：VR模式 灯灭：已关机 B）前侧头托 C）后侧头托 D）AUX接口 E）HDMI接口 F）镜罩 G）线缆挂钩 H）麦克风 I）遮光罩 J）镜罩调节键 K）前侧追踪灯 后侧 [相关插图] [相关插图] A）头带 B）附着传感器 C）镜片 D）调节旋钮 E）头带释"
+        },
+        {
+          "chunk_id": "VR头显手册_s025_t001_img004_vr_04_caption",
+          "score": 0.0,
+          "metadata": {
+            "chunk_id": "VR头显手册_s025_t001_img004_vr_04_caption",
+            "type": "image_caption",
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\vr_04.jpg\"]",
+            "title_path": "VR头显",
+            "bbox_json": "[]",
+            "manual_id": "VR头显手册",
+            "page": 25,
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\vr_04.jpg"
+            ]
+          },
+          "text": "手册插图 vr_04.jpg，关联内容：# VR头显 正面 [相关插图] [相关插图] A）前侧追踪灯 后侧灯光 蓝色：已开机 所有灯蓝色：VR模式 灯灭：已关机 B）前侧头托 C）后侧头托 D）AUX接口 E）HDMI接口 F）镜罩 G）线缆挂钩 H）麦克风 I）遮光罩 J）镜罩调节键 K）前侧追踪灯 后侧 [相关插图] [相关插图] A）头带 B）附着传感器 C）镜片 D）调节旋钮 E）头带释"
+        },
+        {
+          "chunk_id": "发电机手册_s053_t001",
+          "score": 0.0,
+          "metadata": {
+            "page": 53,
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual18_66.jpg\"]",
+            "chunk_id": "发电机手册_s053_t001",
+            "title_path": "AE00785 发电机不发电",
+            "manual_id": "发电机手册",
+            "type": "text",
+            "bbox_json": "[]",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual18_66.jpg"
+            ]
+          },
+          "text": "# AE00785 发电机不发电 2 安全装置（交流）处于“关闭”……停机后重新启动。2 安全装置（直流保护器）处于“关闭”……按下复位直流保护器。# AE00515 [相关插图]"
+        },
+        {
+          "chunk_id": "VR头显手册_s026_t001_img002_Manual38_2_caption",
+          "score": 0.0,
+          "metadata": {
+            "bbox_json": "[]",
+            "page": 26,
+            "chunk_id": "VR头显手册_s026_t001_img002_Manual38_2_caption",
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual38_2.jpg\"]",
+            "title_path": "处理器单元",
+            "type": "image_caption",
+            "manual_id": "VR头显手册",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual38_2.jpg"
+            ]
+          },
+          "text": "手册插图 Manual38_2.jpg，关联内容：# 处理器单元 正面 [相关插图] A）状态指示灯 白色：已开机 红色：待机模式 B）AUX端口 C）HDMI输出端口 背面 [相关插图] A）HDMI电视端口 B）HDMI PS4端口 C）USB端口 D）DC IN 12V接口 E）通风口"
+        },
+        {
+          "chunk_id": "VR头显手册_s026_t001_img001_Manual38_1_caption",
+          "score": 0.0,
+          "metadata": {
+            "chunk_id": "VR头显手册_s026_t001_img001_Manual38_1_caption",
+            "manual_id": "VR头显手册",
+            "bbox_json": "[]",
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual38_1.jpg\"]",
+            "page": 26,
+            "title_path": "处理器单元",
+            "type": "image_caption",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual38_1.jpg"
+            ]
+          },
+          "text": "手册插图 Manual38_1.jpg，关联内容：# 处理器单元 正面 [相关插图] A）状态指示灯 白色：已开机 红色：待机模式 B）AUX端口 C）HDMI输出端口 背面 [相关插图] A）HDMI电视端口 B）HDMI PS4端口 C）USB端口 D）DC IN 12V接口 E）通风口"
+        },
+        {
+          "chunk_id": "健身单车手册_s001_t001",
+          "score": 0.0,
+          "metadata": {
+            "title_path": "请遵守以下警告：阅读并理解本机上的所有警告。！仔细阅读并理解装配说明。装配产品时，请始终让旁观者和儿童远离。在得到指示前，请勿将电源连接到机器上。请勿在室外、潮湿或湿润环境中装配本机。请在合适的工作区域完成装配，远离行人通道和旁观者。本机部分部件可能较重或难以握持。进行涉及这些部件的装配步骤时，请由另一人协助。请勿独自完成需要重物搬运或姿势别扭的操作步骤。将本机放置在坚固、水平的平面上。请勿试图更改本机的设计或功能，否则可能降低本机安全性并使保修失效。如需更换零件，请仅使用Nautilus原厂替换零件及配件。未使用原厂零件可能对使用者造成危险、影响机器正常运行并使保修失效。在本机完全装配完毕并按照手册检查性能正常前，请勿使用。首次使用前，请阅读并理解随本机提供的完整手册，并妥善保管以备日后参考。请按给定顺序完成所有装配步骤。装配不当可能导致受伤或功能异常。本产品含有磁铁。近距离情况下，磁场可能干扰部分医疗设备的正常使用。在装配、维护和/或使用产品时，使用者可能靠近磁铁区域。鉴于起搏器等设备的重要性，使用本设备前请务必咨询医疗服务人员。请查阅“安全警告标签与序列号”部分，确定本产品磁铁位置。",
+            "bbox_json": "[]",
+            "chunk_id": "健身单车手册_s001_t001",
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual14_0.jpg\"]",
+            "manual_id": "健身单车手册",
+            "page": 1,
+            "type": "text",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual14_0.jpg"
+            ]
+          },
+          "text": "# 请遵守以下警告：阅读并理解本机上的所有警告。！仔细阅读并理解装配说明。装配产品时，请始终让旁观者和儿童远离。在得到指示前，请勿将电源连接到机器上。请勿在室外、潮湿或湿润环境中装配本机。请在合适的工作区域完成装配，远离行人通道和旁观者。本机部分部件可能较重或难以握持。进行涉及这些部件的装配步骤时，请由另一人协助。请勿独自完成需要重物搬运或姿势别扭的操作步骤。将本机放置在坚固、水平的平面上。请勿试图更改本机的设计或功能，否则可能降低本机安全性并使保修失效。如需更换零件，请仅使用Nautilus原厂替换零件及配件。未使用原厂零件可能对使用者造成危险、影响机器正常运行并使保修失效。在本机完全装配完毕并按照手册检查性能正常前，请勿使用。首次使用前，请阅读并理解随本机提供的完整手册，并妥善保管以备日后参考。请按给定顺序完成所有装配步骤。装配不当可能导致受伤或功能异常。本产品含有磁铁。近距离情况下，磁场可能干扰部分医疗设备的正常使用。在装配、维护和/或使用产品时，使用者可能靠近磁铁区域。鉴于起搏器等设备的重要性，使用本设备前请务必咨询医疗服务人员。请查阅“安全警告标签与序列号”部分，确定本产品磁铁位置。 [相关插图] 技术规格"
+        }
+      ],
+      "sources": [
+        "VR头显手册_s007_t001"
+      ],
+      "selected_evidence": [
+        {
+          "chunk_id": "VR头显手册_s007_t001",
+          "score": 0.039792418479919434,
+          "metadata": {
+            "title_path": "内容警告……2",
+            "bbox_json": "[]",
+            "page": 7,
+            "type": "text",
+            "linked_images_json": "[]",
+            "manual_id": "VR头显手册",
+            "chunk_id": "VR头显手册_s007_t001",
+            "bbox": [],
+            "linked_images": []
+          },
+          "text": "# 内容警告……2 注意事项……5 使用PS VR……8 部件名称……10 更换耳塞……13 保养与清洁……14 规格……15 版权及商标……17"
+        }
+      ],
+      "confidence": "low"
+    },
+    "validation": {
+      "id": "appendix3_1",
+      "question": "??DCB107 ? DCB112????????????????????????",
+      "confidence": "low",
+      "sources": "VR头显手册_s007_t001",
+      "keyword_recall": 0.0,
+      "keyword_hits": "",
+      "source_hits": "",
+      "pass_basic": false,
+      "answer": "手册中未找到足够相关的内容，建议补充产品型号、故障代码或联系人工客服。"
+    }
+  },
+  {
+    "case": {
+      "id": "appendix3_2",
+      "question": "??????????????????????",
+      "expected_keywords": [
+        "??",
+        "??",
+        "????",
+        "??"
+      ],
+      "expected_source_hint": [
+        "Manual16_51",
+        "Manual16_52"
+      ]
+    },
+    "result": {
+      "answer": "用户的问题似乎没有提供足够的信息来确定他们需要了解的具体产品功能。为了更好地帮助您，请提供更多的详细信息或确认您想要了解的产品类型。\n\n参考来源：空调手册，第 34 页，基本功能；洗碗机手册，第 2 页，概览",
+      "intent": {
+        "intent": "用户需要了解某个产品的具体功能。",
+        "question_type": "其他",
+        "image_description": "无",
+        "search_queries": [
+          "产品功能介绍"
+        ],
+        "answer_format": "步骤说明"
+      },
+      "retrieved_chunks": [
+        {
+          "chunk_id": "空调手册_s034_t001",
+          "score": 0.37529420852661133,
+          "metadata": {
+            "chunk_id": "空调手册_s034_t001",
+            "page": 34,
+            "type": "text",
+            "title_path": "基本功能",
+            "linked_images_json": "[]",
+            "manual_id": "空调手册",
+            "bbox_json": "[]",
+            "bbox": [],
+            "linked_images": []
+          },
+          "text": "# 基本功能"
+        },
+        {
+          "chunk_id": "洗碗机手册_s002_t001",
+          "score": 0.2438197135925293,
+          "metadata": {
+            "title_path": "概览 1. 台式（视型号而定）2. 上层喷淋臂 3. 下层碗篮 4. 下层喷淋臂 5. 过滤器 6. 控制面板 7. 机门 8. 洗涤剂盒 9. 下层喷淋臂槽 10. 餐具篮 11. 专用盐箱盖 12. 上层篮导轨 13. 带支架的上层碗篮 14. 风扇烘干系统（视型号而定）<PIC> # 技术参数 # 本产品符合以下指令： 本产品的研发、生产和销售阶段均符合欧盟相关法规中的安全要求。 2006/95/EC，89/336/EC，93/68/EC，IEC 436/DIN 44990，EN 50242 <PIC> 为提升产品品质，技术参数可能会在不事先通知的情况下变更。 本手册中的图示为示意图，可能与实际产品不完全一致。 产品标签或随附文件中标注的数值是在实验室条件下按照相关标准测得的。根据产品的使用环境和操作条件，这些数值可能会有所不同。 # 测试机构须知： 性能测试所需数据可根据要求提供。 请将申请邮件发送至以下地址： 邮件中请务必注明待测产品的型号、库存号和序列号，以及您的联系方式。产品的型号、库存号和序列号位于机门侧面的铭牌上。",
+            "chunk_id": "洗碗机手册_s002_t001",
+            "bbox_json": "[]",
+            "type": "text",
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Dish_washer_08.png\", \"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual06_0.jpg\"]",
+            "page": 2,
+            "manual_id": "洗碗机手册",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Dish_washer_08.png",
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual06_0.jpg"
+            ]
+          },
+          "text": "# 概览 1. 台式（视型号而定）2. 上层喷淋臂 3. 下层碗篮 4. 下层喷淋臂 5. 过滤器 6. 控制面板 7. 机门 8. 洗涤剂盒 9. 下层喷淋臂槽 10. 餐具篮 11. 专用盐箱盖 12. 上层篮导轨 13. 带支架的上层碗篮 14. 风扇烘干系统（视型号而定） [相关插图] # 技术参数 # 本产品符合以下指令： 本产品的研发、生产和销售阶段均符合欧盟相关法规中的安全要求。 2006/95/EC，89/336/EC，93/68/EC，IEC 436/DIN 44990，EN 50242 [相关插图] 为提升产品品质，技术参数可能会在不事先通知的情况下变更。 本手册中的图示为示意图，可能与实际产品不完全一致。 产品标签或随附文件中标注的数值是在实验室条件下按照相关标准测得的。根据产品的使用环境和操作条件，这些数值可能会有所不同。 # 测试机构须知： 性能测试所需数据可根据要求提供。 请将申请邮件发送至以下地址： 邮件中请务必注明待测产品的型号、库存号和序列号，以及您的联系方式。产品的型号、库存号和序列号位于机门侧面的铭牌上。"
+        },
+        {
+          "chunk_id": "空调手册_s024_t001",
+          "score": 0.21886324882507324,
+          "metadata": {
+            "title_path": "部件介绍",
+            "manual_id": "空调手册",
+            "type": "text",
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual01_0.jpg\"]",
+            "page": 24,
+            "chunk_id": "空调手册_s024_t001",
+            "bbox_json": "[]",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual01_0.jpg"
+            ]
+          },
+          "text": "# 部件介绍 室内机 [相关插图] * 功能会根据机型有所调整。"
+        },
+        {
+          "chunk_id": "洗碗机手册_s002_t001_img001_Dish_washer_08_caption",
+          "score": 0.18995726108551025,
+          "metadata": {
+            "manual_id": "洗碗机手册",
+            "title_path": "概览 1. 台式（视型号而定）2. 上层喷淋臂 3. 下层碗篮 4. 下层喷淋臂 5. 过滤器 6. 控制面板 7. 机门 8. 洗涤剂盒 9. 下层喷淋臂槽 10. 餐具篮 11. 专用盐箱盖 12. 上层篮导轨 13. 带支架的上层碗篮 14. 风扇烘干系统（视型号而定）<PIC> # 技术参数 # 本产品符合以下指令： 本产品的研发、生产和销售阶段均符合欧盟相关法规中的安全要求。 2006/95/EC，89/336/EC，93/68/EC，IEC 436/DIN 44990，EN 50242 <PIC> 为提升产品品质，技术参数可能会在不事先通知的情况下变更。 本手册中的图示为示意图，可能与实际产品不完全一致。 产品标签或随附文件中标注的数值是在实验室条件下按照相关标准测得的。根据产品的使用环境和操作条件，这些数值可能会有所不同。 # 测试机构须知： 性能测试所需数据可根据要求提供。 请将申请邮件发送至以下地址： 邮件中请务必注明待测产品的型号、库存号和序列号，以及您的联系方式。产品的型号、库存号和序列号位于机门侧面的铭牌上。",
+            "page": 2,
+            "chunk_id": "洗碗机手册_s002_t001_img001_Dish_washer_08_caption",
+            "type": "image_caption",
+            "bbox_json": "[]",
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Dish_washer_08.png\"]",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Dish_washer_08.png"
+            ]
+          },
+          "text": "手册插图 Dish_washer_08.png，关联内容：# 概览 1. 台式（视型号而定）2. 上层喷淋臂 3. 下层碗篮 4. 下层喷淋臂 5. 过滤器 6. 控制面板 7. 机门 8. 洗涤剂盒 9. 下层喷淋臂槽 10. 餐具篮 11. 专用盐箱盖 12. 上层篮导轨 13. 带支架的上层碗篮 14. 风扇烘干系统（视型号而定） [相关插图] # 技术参数 # 本产品符合以下指令： 本产品的研发、生产和销售"
+        },
+        {
+          "chunk_id": "汇总英文手册_s244_t008",
+          "score": 0.18384313583374023,
+          "metadata": {
+            "title_path": "Power Cord Safety:  • This product is equipped with a grounded plug. This plug will only fit into a grounded power outlet. This is a safety feature. If you are unable to insert the plug into the outlet, call your electrician to replace your obsolete outlet. DO NOT attempt to defeat the purpose of the grounded plug.  • DO NOT allow anything to rest on the power cord.  • DO NOT place this product where others might step on the cord.  • DO NOT place this product in a position where the cord is stretched or strained, as it may become worn or frayed.  • DO NOT use the product if the power cord is frayed or damaged. Doing so may cause an electrical shock or fire.  • DO NOT pull on the middle of the AC power cord; pulling on the middle may cause the cord to separate from the plug. Doing this might cause an electrical shock.  • DO NOT use any un designated cables (or optional devices). Doing so may cause a fire or injuries. Installation must be performed correctly according to the  Quick Setup Guide .  • brand of the fax strongly recommends that you DO NOT use any type of extension cord.  • This product should be positioned so that nothing pinches or constricts the power cord.  • DO NOT use cables that do not meet the cable specifications described in the  Online User's Guide: Specifications . Doing so may cause a fire or injuries.  • If the power cord is provided with this product, use ONLY the provided cord. Installation must be performed correctly as described in the  Quick Setup Guide .  # CAUTION  Wait until pages have exited the product before picking them up. Failure to do this may cause injury to your fingers by trapping them inside the machine.  DO NOT put your hand or any foreign objects into the ink insertion slot. Doing this may cause injury.  If the tray has been extended to hold large paper, position the product so that the tray does not protrude past the edge of the table or desk. If someone hits the tray, the product could fall and cause injury.",
+            "type": "text",
+            "manual_id": "汇总英文手册",
+            "bbox_json": "[]",
+            "chunk_id": "汇总英文手册_s244_t008",
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual15_15.jpg\"]",
+            "page": 244,
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual15_15.jpg"
+            ]
+          },
+          "text": "[相关插图] # IMPORTANT • A distinct change in the product’s performance may indicate a need for service. • DO NOT connect your product to an AC power outlet controlled by wall switches or automatic timers, or to the same circuit as a large appliance or other equipment that requires a significant amount of electricity. It could disrupt the power supply. Disruption of the power supply may also delete information from the product's memory, and repeated cycling of the power supply can damage the product. • DO NOT put any objects on top of the product. Doing so may cause the product to malfunction. # Important Safety Instructions DO NOT attempt to service this product yourself because opening or removing covers may expose you to dangerous voltage points and other risks and may void your warranty. Refer all servicing to a brand of the fax Authorized Service Center."
+        },
+        {
+          "chunk_id": "洗碗机手册_s002_t001_img002_Manual06_0_caption",
+          "score": 0.18248462677001953,
+          "metadata": {
+            "bbox_json": "[]",
+            "type": "image_caption",
+            "chunk_id": "洗碗机手册_s002_t001_img002_Manual06_0_caption",
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual06_0.jpg\"]",
+            "page": 2,
+            "title_path": "概览 1. 台式（视型号而定）2. 上层喷淋臂 3. 下层碗篮 4. 下层喷淋臂 5. 过滤器 6. 控制面板 7. 机门 8. 洗涤剂盒 9. 下层喷淋臂槽 10. 餐具篮 11. 专用盐箱盖 12. 上层篮导轨 13. 带支架的上层碗篮 14. 风扇烘干系统（视型号而定）<PIC> # 技术参数 # 本产品符合以下指令： 本产品的研发、生产和销售阶段均符合欧盟相关法规中的安全要求。 2006/95/EC，89/336/EC，93/68/EC，IEC 436/DIN 44990，EN 50242 <PIC> 为提升产品品质，技术参数可能会在不事先通知的情况下变更。 本手册中的图示为示意图，可能与实际产品不完全一致。 产品标签或随附文件中标注的数值是在实验室条件下按照相关标准测得的。根据产品的使用环境和操作条件，这些数值可能会有所不同。 # 测试机构须知： 性能测试所需数据可根据要求提供。 请将申请邮件发送至以下地址： 邮件中请务必注明待测产品的型号、库存号和序列号，以及您的联系方式。产品的型号、库存号和序列号位于机门侧面的铭牌上。",
+            "manual_id": "洗碗机手册",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual06_0.jpg"
+            ]
+          },
+          "text": "手册插图 Manual06_0.jpg，关联内容：# 概览 1. 台式（视型号而定）2. 上层喷淋臂 3. 下层碗篮 4. 下层喷淋臂 5. 过滤器 6. 控制面板 7. 机门 8. 洗涤剂盒 9. 下层喷淋臂槽 10. 餐具篮 11. 专用盐箱盖 12. 上层篮导轨 13. 带支架的上层碗篮 14. 风扇烘干系统（视型号而定） [相关插图] # 技术参数 # 本产品符合以下指令： 本产品的研发、生产和销售"
+        },
+        {
+          "chunk_id": "汇总英文手册_s240_t001",
+          "score": 0.17648816108703613,
+          "metadata": {
+            "linked_images_json": "[]",
+            "title_path": "IMPORTANT  • DO NOT place your product next to devices that contain magnets or generate magnetic fields. Doing so may interfere with the operation of the product, causing print quality problems. • DO NOT place the product on any tilted/slanted surface. DO NOT tip the product after ink cartridges are installed. Doing so may cause ink spillage and internal damage to the product. • DO NOT place your product next to sources of interference, such as speakers or the base units of non-brand of the fax cordless telephones. Doing so may interfere with the operation of the product's electronic components. • DO NOT place anything in front of the product that will block printed pages or received faxes (models with the fax function only).  # Connect the Product Safely  WARNING  ELECTRICAL HAZARDS  Failure to follow the warnings in this section may create the risk of an electrical shock. In addition, you could create an electrical short, which may create the risk of a fire.  #  There are high-voltage electrodes inside the product. Before you access the inside of the product, including for routine maintenance such as cleaning, make sure you have unplugged the telephone line cord first (models with the fax function only) and then the power cord from the AC power outlet, as well as any telephone/RJ-11 (models with the fax function only) or Ethernet/RJ-45 cables (network models only) from the product.  DO NOT push objects of any kind into this product through slots or openings in the product, as they may touch dangerous voltage points or short-out parts.",
+            "chunk_id": "汇总英文手册_s240_t001",
+            "page": 240,
+            "type": "text",
+            "manual_id": "汇总英文手册",
+            "bbox_json": "[]",
+            "bbox": [],
+            "linked_images": []
+          },
+          "text": "# IMPORTANT • DO NOT place your product next to devices that contain magnets or generate magnetic fields. Doing so may interfere with the operation of the product, causing print quality problems. • DO NOT place the product on any tilted/slanted surface. DO NOT tip the product after ink cartridges are installed. Doing so may cause ink spillage and internal damage to the product. • DO NOT place your product next to sources of interference, such as speakers or the base units of non-brand of the fax cordless telephones. Doing so may interfere with the operation of the product's electronic components. • DO NOT place anything in front of the product that will block printed pages or received faxes (models with the fax function only). # Connect the Product Safely WARNING ELECTRICAL HAZARDS Failure to follow the warnings in this section may create the risk of an electrical shock. In addition, you could create an electrical short, which may create the risk of a fire. # There are high-voltage electrodes inside the product. Before you access the inside of the product, including for routine maintenance such as cleaning, make sure you have unplugged the telephone line cord first (models with the fax function only) and then the power cord from the AC power outlet, as well as any telephone/RJ-11 (models with the fax function only) or Ethernet/RJ-45 cables (network models only) from the product. DO NOT push objects of any kind into this product through slots or openings in the product, as they may touch dangerous voltage points or short-out parts."
+        },
+        {
+          "chunk_id": "空调手册_s024_t001_img001_Manual01_0_caption",
+          "score": 0.17177146673202515,
+          "metadata": {
+            "manual_id": "空调手册",
+            "page": 24,
+            "bbox_json": "[]",
+            "chunk_id": "空调手册_s024_t001_img001_Manual01_0_caption",
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual01_0.jpg\"]",
+            "title_path": "部件介绍",
+            "type": "image_caption",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual01_0.jpg"
+            ]
+          },
+          "text": "手册插图 Manual01_0.jpg，关联内容：# 部件介绍 室内机 [相关插图] * 功能会根据机型有所调整。"
+        },
+        {
+          "chunk_id": "汇总英文手册_s244_t005",
+          "score": 0.15857148170471191,
+          "metadata": {
+            "bbox_json": "[]",
+            "type": "text",
+            "manual_id": "汇总英文手册",
+            "page": 244,
+            "chunk_id": "汇总英文手册_s244_t005",
+            "title_path": "Power Cord Safety:  • This product is equipped with a grounded plug. This plug will only fit into a grounded power outlet. This is a safety feature. If you are unable to insert the plug into the outlet, call your electrician to replace your obsolete outlet. DO NOT attempt to defeat the purpose of the grounded plug.  • DO NOT allow anything to rest on the power cord.  • DO NOT place this product where others might step on the cord.  • DO NOT place this product in a position where the cord is stretched or strained, as it may become worn or frayed.  • DO NOT use the product if the power cord is frayed or damaged. Doing so may cause an electrical shock or fire.  • DO NOT pull on the middle of the AC power cord; pulling on the middle may cause the cord to separate from the plug. Doing this might cause an electrical shock.  • DO NOT use any un designated cables (or optional devices). Doing so may cause a fire or injuries. Installation must be performed correctly according to the  Quick Setup Guide .  • brand of the fax strongly recommends that you DO NOT use any type of extension cord.  • This product should be positioned so that nothing pinches or constricts the power cord.  • DO NOT use cables that do not meet the cable specifications described in the  Online User's Guide: Specifications . Doing so may cause a fire or injuries.  • If the power cord is provided with this product, use ONLY the provided cord. Installation must be performed correctly as described in the  Quick Setup Guide .  # CAUTION  Wait until pages have exited the product before picking them up. Failure to do this may cause injury to your fingers by trapping them inside the machine.  DO NOT put your hand or any foreign objects into the ink insertion slot. Doing this may cause injury.  If the tray has been extended to hold large paper, position the product so that the tray does not protrude past the edge of the table or desk. If someone hits the tray, the product could fall and cause injury.",
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual15_12.jpg\", \"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual15_13.jpg\"]",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual15_12.jpg",
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual15_13.jpg"
+            ]
+          },
+          "text": "[相关插图] When multiple devices, including this product, are connected to a computer using USB cables, you may feel an electric charge when you touch metal parts of the product. If the ink contacts your skin or gets into your eye or mouth, follow these steps immediately: • If your skin comes into contact with the ink, wash your skin with water and soap immediately. • If the ink gets into your eye, rinse it with water, and consult your doctor immediately. If left as is, it may cause redness or mild inflammation of the eye. • If the ink gets into your mouth or you swallow it, spit it out, rinse your mouth, and consult your doctor immediately. Failure to seek medical attention could lead to sickness. [相关插图]"
+        },
+        {
+          "chunk_id": "水泵手册_s005_t001",
+          "score": 0.15384453535079956,
+          "metadata": {
+            "bbox_json": "[]",
+            "title_path": "目录",
+            "type": "text",
+            "chunk_id": "水泵手册_s005_t001",
+            "linked_images_json": "[]",
+            "page": 5,
+            "manual_id": "水泵手册",
+            "bbox": [],
+            "linked_images": []
+          },
+          "text": "# 目录 重要标签位置 3 部件说明 4 控制功能 5 水管安装 5 机油警告系统 5 发动机开关 6 油门手柄 6 操作前检查 7 燃油 7 发动机机油 8 水泵注水 8 操作方法 10 发动机启动 10 发动机停机 11 使用后排水 12 定期保养 13 保养表 13 火花塞检查 14 化油器调整 14 漏水检查 14 发动机机油更换 15 空气滤清器 16 燃油开关 17 油箱滤网 17 消音器滤网与火花消除器 18 故障排除 20 存放 22 燃油排放 22 发动机 22 技术规格 23 尺寸 23 发动机 23 水泵 23 用户信息 24 识别号记录 24 机器标识 24 废气排放控制系统及部件 25 电路图 26 橡胶支架安装 27"
+        }
+      ],
+      "sources": [
+        "空调手册_s034_t001",
+        "洗碗机手册_s002_t001",
+        "空调手册_s024_t001"
+      ],
+      "selected_evidence": [
+        {
+          "chunk_id": "空调手册_s034_t001",
+          "score": 0.37529420852661133,
+          "metadata": {
+            "chunk_id": "空调手册_s034_t001",
+            "page": 34,
+            "type": "text",
+            "title_path": "基本功能",
+            "linked_images_json": "[]",
+            "manual_id": "空调手册",
+            "bbox_json": "[]",
+            "bbox": [],
+            "linked_images": []
+          },
+          "text": "# 基本功能"
+        },
+        {
+          "chunk_id": "洗碗机手册_s002_t001",
+          "score": 0.2438197135925293,
+          "metadata": {
+            "title_path": "概览 1. 台式（视型号而定）2. 上层喷淋臂 3. 下层碗篮 4. 下层喷淋臂 5. 过滤器 6. 控制面板 7. 机门 8. 洗涤剂盒 9. 下层喷淋臂槽 10. 餐具篮 11. 专用盐箱盖 12. 上层篮导轨 13. 带支架的上层碗篮 14. 风扇烘干系统（视型号而定）<PIC> # 技术参数 # 本产品符合以下指令： 本产品的研发、生产和销售阶段均符合欧盟相关法规中的安全要求。 2006/95/EC，89/336/EC，93/68/EC，IEC 436/DIN 44990，EN 50242 <PIC> 为提升产品品质，技术参数可能会在不事先通知的情况下变更。 本手册中的图示为示意图，可能与实际产品不完全一致。 产品标签或随附文件中标注的数值是在实验室条件下按照相关标准测得的。根据产品的使用环境和操作条件，这些数值可能会有所不同。 # 测试机构须知： 性能测试所需数据可根据要求提供。 请将申请邮件发送至以下地址： 邮件中请务必注明待测产品的型号、库存号和序列号，以及您的联系方式。产品的型号、库存号和序列号位于机门侧面的铭牌上。",
+            "chunk_id": "洗碗机手册_s002_t001",
+            "bbox_json": "[]",
+            "type": "text",
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Dish_washer_08.png\", \"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual06_0.jpg\"]",
+            "page": 2,
+            "manual_id": "洗碗机手册",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Dish_washer_08.png",
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual06_0.jpg"
+            ]
+          },
+          "text": "# 概览 1. 台式（视型号而定）2. 上层喷淋臂 3. 下层碗篮 4. 下层喷淋臂 5. 过滤器 6. 控制面板 7. 机门 8. 洗涤剂盒 9. 下层喷淋臂槽 10. 餐具篮 11. 专用盐箱盖 12. 上层篮导轨 13. 带支架的上层碗篮 14. 风扇烘干系统（视型号而定） [相关插图] # 技术参数 # 本产品符合以下指令： 本产品的研发、生产和销售阶段均符合欧盟相关法规中的安全要求。 2006/95/EC，89/336/EC，93/68/EC，IEC 436/DIN 44990，EN 50242 [相关插图] 为提升产品品质，技术参数可能会在不事先通知的情况下变更。 本手册中的图示为示意图，可能与实际产品不完全一致。 产品标签或随附文件中标注的数值是在实验室条件下按照相关标准测得的。根据产品的使用环境和操作条件，这些数值可能会有所不同。 # 测试机构须知： 性能测试所需数据可根据要求提供。 请将申请邮件发送至以下地址： 邮件中请务必注明待测产品的型号、库存号和序列号，以及您的联系方式。产品的型号、库存号和序列号位于机门侧面的铭牌上。"
+        },
+        {
+          "chunk_id": "空调手册_s024_t001",
+          "score": 0.21886324882507324,
+          "metadata": {
+            "title_path": "部件介绍",
+            "manual_id": "空调手册",
+            "type": "text",
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual01_0.jpg\"]",
+            "page": 24,
+            "chunk_id": "空调手册_s024_t001",
+            "bbox_json": "[]",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual01_0.jpg"
+            ]
+          },
+          "text": "# 部件介绍 室内机 [相关插图] * 功能会根据机型有所调整。"
+        }
+      ],
+      "confidence": "normal"
+    },
+    "validation": {
+      "id": "appendix3_2",
+      "question": "??????????????????????",
+      "confidence": "normal",
+      "sources": "空调手册_s034_t001;洗碗机手册_s002_t001;空调手册_s024_t001",
+      "keyword_recall": 0.0,
+      "keyword_hits": "",
+      "source_hits": "",
+      "pass_basic": false,
+      "answer": "用户的问题似乎没有提供足够的信息来确定他们需要了解的具体产品功能。为了更好地帮助您，请提供更多的详细信息或确认您想要了解的产品类型。  参考来源：空调手册，第 34 页，基本功能；洗碗机手册，第 2 页，概览"
+    }
+  },
+  {
+    "case": {
+      "id": "appendix3_3",
+      "question": "????????????????????????????",
+      "expected_keywords": [
+        "??",
+        "???",
+        "??",
+        "48??",
+        "3-5",
+        "5-7"
+      ],
+      "expected_source_hint": []
+    },
+    "result": {
+      "answer": "用户的问题似乎没有提供足够的信息来确定他们需要了解的具体产品功能。为了更好地帮助您，请提供更多的详细信息，例如产品的名称、型号或其他相关描述。\n\n参考来源：空调手册，第 34 页，基本功能；洗碗机手册，第 2 页，概览",
+      "intent": {
+        "intent": "用户需要了解某个产品的具体功能。",
+        "question_type": "其他",
+        "image_description": "无",
+        "search_queries": [
+          "产品功能介绍"
+        ],
+        "answer_format": "步骤说明"
+      },
+      "retrieved_chunks": [
+        {
+          "chunk_id": "空调手册_s034_t001",
+          "score": 0.37529420852661133,
+          "metadata": {
+            "chunk_id": "空调手册_s034_t001",
+            "title_path": "基本功能",
+            "type": "text",
+            "bbox_json": "[]",
+            "manual_id": "空调手册",
+            "page": 34,
+            "linked_images_json": "[]",
+            "bbox": [],
+            "linked_images": []
+          },
+          "text": "# 基本功能"
+        },
+        {
+          "chunk_id": "洗碗机手册_s002_t001",
+          "score": 0.2438197135925293,
+          "metadata": {
+            "type": "text",
+            "title_path": "概览 1. 台式（视型号而定）2. 上层喷淋臂 3. 下层碗篮 4. 下层喷淋臂 5. 过滤器 6. 控制面板 7. 机门 8. 洗涤剂盒 9. 下层喷淋臂槽 10. 餐具篮 11. 专用盐箱盖 12. 上层篮导轨 13. 带支架的上层碗篮 14. 风扇烘干系统（视型号而定）<PIC> # 技术参数 # 本产品符合以下指令： 本产品的研发、生产和销售阶段均符合欧盟相关法规中的安全要求。 2006/95/EC，89/336/EC，93/68/EC，IEC 436/DIN 44990，EN 50242 <PIC> 为提升产品品质，技术参数可能会在不事先通知的情况下变更。 本手册中的图示为示意图，可能与实际产品不完全一致。 产品标签或随附文件中标注的数值是在实验室条件下按照相关标准测得的。根据产品的使用环境和操作条件，这些数值可能会有所不同。 # 测试机构须知： 性能测试所需数据可根据要求提供。 请将申请邮件发送至以下地址： 邮件中请务必注明待测产品的型号、库存号和序列号，以及您的联系方式。产品的型号、库存号和序列号位于机门侧面的铭牌上。",
+            "chunk_id": "洗碗机手册_s002_t001",
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Dish_washer_08.png\", \"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual06_0.jpg\"]",
+            "page": 2,
+            "manual_id": "洗碗机手册",
+            "bbox_json": "[]",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Dish_washer_08.png",
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual06_0.jpg"
+            ]
+          },
+          "text": "# 概览 1. 台式（视型号而定）2. 上层喷淋臂 3. 下层碗篮 4. 下层喷淋臂 5. 过滤器 6. 控制面板 7. 机门 8. 洗涤剂盒 9. 下层喷淋臂槽 10. 餐具篮 11. 专用盐箱盖 12. 上层篮导轨 13. 带支架的上层碗篮 14. 风扇烘干系统（视型号而定） [相关插图] # 技术参数 # 本产品符合以下指令： 本产品的研发、生产和销售阶段均符合欧盟相关法规中的安全要求。 2006/95/EC，89/336/EC，93/68/EC，IEC 436/DIN 44990，EN 50242 [相关插图] 为提升产品品质，技术参数可能会在不事先通知的情况下变更。 本手册中的图示为示意图，可能与实际产品不完全一致。 产品标签或随附文件中标注的数值是在实验室条件下按照相关标准测得的。根据产品的使用环境和操作条件，这些数值可能会有所不同。 # 测试机构须知： 性能测试所需数据可根据要求提供。 请将申请邮件发送至以下地址： 邮件中请务必注明待测产品的型号、库存号和序列号，以及您的联系方式。产品的型号、库存号和序列号位于机门侧面的铭牌上。"
+        },
+        {
+          "chunk_id": "空调手册_s024_t001",
+          "score": 0.21886324882507324,
+          "metadata": {
+            "title_path": "部件介绍",
+            "manual_id": "空调手册",
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual01_0.jpg\"]",
+            "chunk_id": "空调手册_s024_t001",
+            "type": "text",
+            "page": 24,
+            "bbox_json": "[]",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual01_0.jpg"
+            ]
+          },
+          "text": "# 部件介绍 室内机 [相关插图] * 功能会根据机型有所调整。"
+        },
+        {
+          "chunk_id": "洗碗机手册_s002_t001_img001_Dish_washer_08_caption",
+          "score": 0.18995726108551025,
+          "metadata": {
+            "type": "image_caption",
+            "chunk_id": "洗碗机手册_s002_t001_img001_Dish_washer_08_caption",
+            "manual_id": "洗碗机手册",
+            "bbox_json": "[]",
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Dish_washer_08.png\"]",
+            "page": 2,
+            "title_path": "概览 1. 台式（视型号而定）2. 上层喷淋臂 3. 下层碗篮 4. 下层喷淋臂 5. 过滤器 6. 控制面板 7. 机门 8. 洗涤剂盒 9. 下层喷淋臂槽 10. 餐具篮 11. 专用盐箱盖 12. 上层篮导轨 13. 带支架的上层碗篮 14. 风扇烘干系统（视型号而定）<PIC> # 技术参数 # 本产品符合以下指令： 本产品的研发、生产和销售阶段均符合欧盟相关法规中的安全要求。 2006/95/EC，89/336/EC，93/68/EC，IEC 436/DIN 44990，EN 50242 <PIC> 为提升产品品质，技术参数可能会在不事先通知的情况下变更。 本手册中的图示为示意图，可能与实际产品不完全一致。 产品标签或随附文件中标注的数值是在实验室条件下按照相关标准测得的。根据产品的使用环境和操作条件，这些数值可能会有所不同。 # 测试机构须知： 性能测试所需数据可根据要求提供。 请将申请邮件发送至以下地址： 邮件中请务必注明待测产品的型号、库存号和序列号，以及您的联系方式。产品的型号、库存号和序列号位于机门侧面的铭牌上。",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Dish_washer_08.png"
+            ]
+          },
+          "text": "手册插图 Dish_washer_08.png，关联内容：# 概览 1. 台式（视型号而定）2. 上层喷淋臂 3. 下层碗篮 4. 下层喷淋臂 5. 过滤器 6. 控制面板 7. 机门 8. 洗涤剂盒 9. 下层喷淋臂槽 10. 餐具篮 11. 专用盐箱盖 12. 上层篮导轨 13. 带支架的上层碗篮 14. 风扇烘干系统（视型号而定） [相关插图] # 技术参数 # 本产品符合以下指令： 本产品的研发、生产和销售"
+        },
+        {
+          "chunk_id": "汇总英文手册_s244_t008",
+          "score": 0.18384313583374023,
+          "metadata": {
+            "manual_id": "汇总英文手册",
+            "bbox_json": "[]",
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual15_15.jpg\"]",
+            "chunk_id": "汇总英文手册_s244_t008",
+            "type": "text",
+            "title_path": "Power Cord Safety:  • This product is equipped with a grounded plug. This plug will only fit into a grounded power outlet. This is a safety feature. If you are unable to insert the plug into the outlet, call your electrician to replace your obsolete outlet. DO NOT attempt to defeat the purpose of the grounded plug.  • DO NOT allow anything to rest on the power cord.  • DO NOT place this product where others might step on the cord.  • DO NOT place this product in a position where the cord is stretched or strained, as it may become worn or frayed.  • DO NOT use the product if the power cord is frayed or damaged. Doing so may cause an electrical shock or fire.  • DO NOT pull on the middle of the AC power cord; pulling on the middle may cause the cord to separate from the plug. Doing this might cause an electrical shock.  • DO NOT use any un designated cables (or optional devices). Doing so may cause a fire or injuries. Installation must be performed correctly according to the  Quick Setup Guide .  • brand of the fax strongly recommends that you DO NOT use any type of extension cord.  • This product should be positioned so that nothing pinches or constricts the power cord.  • DO NOT use cables that do not meet the cable specifications described in the  Online User's Guide: Specifications . Doing so may cause a fire or injuries.  • If the power cord is provided with this product, use ONLY the provided cord. Installation must be performed correctly as described in the  Quick Setup Guide .  # CAUTION  Wait until pages have exited the product before picking them up. Failure to do this may cause injury to your fingers by trapping them inside the machine.  DO NOT put your hand or any foreign objects into the ink insertion slot. Doing this may cause injury.  If the tray has been extended to hold large paper, position the product so that the tray does not protrude past the edge of the table or desk. If someone hits the tray, the product could fall and cause injury.",
+            "page": 244,
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual15_15.jpg"
+            ]
+          },
+          "text": "[相关插图] # IMPORTANT • A distinct change in the product’s performance may indicate a need for service. • DO NOT connect your product to an AC power outlet controlled by wall switches or automatic timers, or to the same circuit as a large appliance or other equipment that requires a significant amount of electricity. It could disrupt the power supply. Disruption of the power supply may also delete information from the product's memory, and repeated cycling of the power supply can damage the product. • DO NOT put any objects on top of the product. Doing so may cause the product to malfunction. # Important Safety Instructions DO NOT attempt to service this product yourself because opening or removing covers may expose you to dangerous voltage points and other risks and may void your warranty. Refer all servicing to a brand of the fax Authorized Service Center."
+        },
+        {
+          "chunk_id": "洗碗机手册_s002_t001_img002_Manual06_0_caption",
+          "score": 0.18248462677001953,
+          "metadata": {
+            "bbox_json": "[]",
+            "page": 2,
+            "title_path": "概览 1. 台式（视型号而定）2. 上层喷淋臂 3. 下层碗篮 4. 下层喷淋臂 5. 过滤器 6. 控制面板 7. 机门 8. 洗涤剂盒 9. 下层喷淋臂槽 10. 餐具篮 11. 专用盐箱盖 12. 上层篮导轨 13. 带支架的上层碗篮 14. 风扇烘干系统（视型号而定）<PIC> # 技术参数 # 本产品符合以下指令： 本产品的研发、生产和销售阶段均符合欧盟相关法规中的安全要求。 2006/95/EC，89/336/EC，93/68/EC，IEC 436/DIN 44990，EN 50242 <PIC> 为提升产品品质，技术参数可能会在不事先通知的情况下变更。 本手册中的图示为示意图，可能与实际产品不完全一致。 产品标签或随附文件中标注的数值是在实验室条件下按照相关标准测得的。根据产品的使用环境和操作条件，这些数值可能会有所不同。 # 测试机构须知： 性能测试所需数据可根据要求提供。 请将申请邮件发送至以下地址： 邮件中请务必注明待测产品的型号、库存号和序列号，以及您的联系方式。产品的型号、库存号和序列号位于机门侧面的铭牌上。",
+            "manual_id": "洗碗机手册",
+            "chunk_id": "洗碗机手册_s002_t001_img002_Manual06_0_caption",
+            "type": "image_caption",
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual06_0.jpg\"]",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual06_0.jpg"
+            ]
+          },
+          "text": "手册插图 Manual06_0.jpg，关联内容：# 概览 1. 台式（视型号而定）2. 上层喷淋臂 3. 下层碗篮 4. 下层喷淋臂 5. 过滤器 6. 控制面板 7. 机门 8. 洗涤剂盒 9. 下层喷淋臂槽 10. 餐具篮 11. 专用盐箱盖 12. 上层篮导轨 13. 带支架的上层碗篮 14. 风扇烘干系统（视型号而定） [相关插图] # 技术参数 # 本产品符合以下指令： 本产品的研发、生产和销售"
+        },
+        {
+          "chunk_id": "汇总英文手册_s240_t001",
+          "score": 0.17648816108703613,
+          "metadata": {
+            "linked_images_json": "[]",
+            "chunk_id": "汇总英文手册_s240_t001",
+            "type": "text",
+            "page": 240,
+            "bbox_json": "[]",
+            "title_path": "IMPORTANT  • DO NOT place your product next to devices that contain magnets or generate magnetic fields. Doing so may interfere with the operation of the product, causing print quality problems. • DO NOT place the product on any tilted/slanted surface. DO NOT tip the product after ink cartridges are installed. Doing so may cause ink spillage and internal damage to the product. • DO NOT place your product next to sources of interference, such as speakers or the base units of non-brand of the fax cordless telephones. Doing so may interfere with the operation of the product's electronic components. • DO NOT place anything in front of the product that will block printed pages or received faxes (models with the fax function only).  # Connect the Product Safely  WARNING  ELECTRICAL HAZARDS  Failure to follow the warnings in this section may create the risk of an electrical shock. In addition, you could create an electrical short, which may create the risk of a fire.  #  There are high-voltage electrodes inside the product. Before you access the inside of the product, including for routine maintenance such as cleaning, make sure you have unplugged the telephone line cord first (models with the fax function only) and then the power cord from the AC power outlet, as well as any telephone/RJ-11 (models with the fax function only) or Ethernet/RJ-45 cables (network models only) from the product.  DO NOT push objects of any kind into this product through slots or openings in the product, as they may touch dangerous voltage points or short-out parts.",
+            "manual_id": "汇总英文手册",
+            "bbox": [],
+            "linked_images": []
+          },
+          "text": "# IMPORTANT • DO NOT place your product next to devices that contain magnets or generate magnetic fields. Doing so may interfere with the operation of the product, causing print quality problems. • DO NOT place the product on any tilted/slanted surface. DO NOT tip the product after ink cartridges are installed. Doing so may cause ink spillage and internal damage to the product. • DO NOT place your product next to sources of interference, such as speakers or the base units of non-brand of the fax cordless telephones. Doing so may interfere with the operation of the product's electronic components. • DO NOT place anything in front of the product that will block printed pages or received faxes (models with the fax function only). # Connect the Product Safely WARNING ELECTRICAL HAZARDS Failure to follow the warnings in this section may create the risk of an electrical shock. In addition, you could create an electrical short, which may create the risk of a fire. # There are high-voltage electrodes inside the product. Before you access the inside of the product, including for routine maintenance such as cleaning, make sure you have unplugged the telephone line cord first (models with the fax function only) and then the power cord from the AC power outlet, as well as any telephone/RJ-11 (models with the fax function only) or Ethernet/RJ-45 cables (network models only) from the product. DO NOT push objects of any kind into this product through slots or openings in the product, as they may touch dangerous voltage points or short-out parts."
+        },
+        {
+          "chunk_id": "空调手册_s024_t001_img001_Manual01_0_caption",
+          "score": 0.17177146673202515,
+          "metadata": {
+            "chunk_id": "空调手册_s024_t001_img001_Manual01_0_caption",
+            "bbox_json": "[]",
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual01_0.jpg\"]",
+            "type": "image_caption",
+            "page": 24,
+            "manual_id": "空调手册",
+            "title_path": "部件介绍",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual01_0.jpg"
+            ]
+          },
+          "text": "手册插图 Manual01_0.jpg，关联内容：# 部件介绍 室内机 [相关插图] * 功能会根据机型有所调整。"
+        },
+        {
+          "chunk_id": "汇总英文手册_s244_t005",
+          "score": 0.15857148170471191,
+          "metadata": {
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual15_12.jpg\", \"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual15_13.jpg\"]",
+            "chunk_id": "汇总英文手册_s244_t005",
+            "manual_id": "汇总英文手册",
+            "type": "text",
+            "title_path": "Power Cord Safety:  • This product is equipped with a grounded plug. This plug will only fit into a grounded power outlet. This is a safety feature. If you are unable to insert the plug into the outlet, call your electrician to replace your obsolete outlet. DO NOT attempt to defeat the purpose of the grounded plug.  • DO NOT allow anything to rest on the power cord.  • DO NOT place this product where others might step on the cord.  • DO NOT place this product in a position where the cord is stretched or strained, as it may become worn or frayed.  • DO NOT use the product if the power cord is frayed or damaged. Doing so may cause an electrical shock or fire.  • DO NOT pull on the middle of the AC power cord; pulling on the middle may cause the cord to separate from the plug. Doing this might cause an electrical shock.  • DO NOT use any un designated cables (or optional devices). Doing so may cause a fire or injuries. Installation must be performed correctly according to the  Quick Setup Guide .  • brand of the fax strongly recommends that you DO NOT use any type of extension cord.  • This product should be positioned so that nothing pinches or constricts the power cord.  • DO NOT use cables that do not meet the cable specifications described in the  Online User's Guide: Specifications . Doing so may cause a fire or injuries.  • If the power cord is provided with this product, use ONLY the provided cord. Installation must be performed correctly as described in the  Quick Setup Guide .  # CAUTION  Wait until pages have exited the product before picking them up. Failure to do this may cause injury to your fingers by trapping them inside the machine.  DO NOT put your hand or any foreign objects into the ink insertion slot. Doing this may cause injury.  If the tray has been extended to hold large paper, position the product so that the tray does not protrude past the edge of the table or desk. If someone hits the tray, the product could fall and cause injury.",
+            "page": 244,
+            "bbox_json": "[]",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual15_12.jpg",
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual15_13.jpg"
+            ]
+          },
+          "text": "[相关插图] When multiple devices, including this product, are connected to a computer using USB cables, you may feel an electric charge when you touch metal parts of the product. If the ink contacts your skin or gets into your eye or mouth, follow these steps immediately: • If your skin comes into contact with the ink, wash your skin with water and soap immediately. • If the ink gets into your eye, rinse it with water, and consult your doctor immediately. If left as is, it may cause redness or mild inflammation of the eye. • If the ink gets into your mouth or you swallow it, spit it out, rinse your mouth, and consult your doctor immediately. Failure to seek medical attention could lead to sickness. [相关插图]"
+        },
+        {
+          "chunk_id": "水泵手册_s005_t001",
+          "score": 0.15384453535079956,
+          "metadata": {
+            "manual_id": "水泵手册",
+            "bbox_json": "[]",
+            "linked_images_json": "[]",
+            "type": "text",
+            "chunk_id": "水泵手册_s005_t001",
+            "title_path": "目录",
+            "page": 5,
+            "bbox": [],
+            "linked_images": []
+          },
+          "text": "# 目录 重要标签位置 3 部件说明 4 控制功能 5 水管安装 5 机油警告系统 5 发动机开关 6 油门手柄 6 操作前检查 7 燃油 7 发动机机油 8 水泵注水 8 操作方法 10 发动机启动 10 发动机停机 11 使用后排水 12 定期保养 13 保养表 13 火花塞检查 14 化油器调整 14 漏水检查 14 发动机机油更换 15 空气滤清器 16 燃油开关 17 油箱滤网 17 消音器滤网与火花消除器 18 故障排除 20 存放 22 燃油排放 22 发动机 22 技术规格 23 尺寸 23 发动机 23 水泵 23 用户信息 24 识别号记录 24 机器标识 24 废气排放控制系统及部件 25 电路图 26 橡胶支架安装 27"
+        }
+      ],
+      "sources": [
+        "空调手册_s034_t001",
+        "洗碗机手册_s002_t001",
+        "空调手册_s024_t001"
+      ],
+      "selected_evidence": [
+        {
+          "chunk_id": "空调手册_s034_t001",
+          "score": 0.37529420852661133,
+          "metadata": {
+            "chunk_id": "空调手册_s034_t001",
+            "title_path": "基本功能",
+            "type": "text",
+            "bbox_json": "[]",
+            "manual_id": "空调手册",
+            "page": 34,
+            "linked_images_json": "[]",
+            "bbox": [],
+            "linked_images": []
+          },
+          "text": "# 基本功能"
+        },
+        {
+          "chunk_id": "洗碗机手册_s002_t001",
+          "score": 0.2438197135925293,
+          "metadata": {
+            "type": "text",
+            "title_path": "概览 1. 台式（视型号而定）2. 上层喷淋臂 3. 下层碗篮 4. 下层喷淋臂 5. 过滤器 6. 控制面板 7. 机门 8. 洗涤剂盒 9. 下层喷淋臂槽 10. 餐具篮 11. 专用盐箱盖 12. 上层篮导轨 13. 带支架的上层碗篮 14. 风扇烘干系统（视型号而定）<PIC> # 技术参数 # 本产品符合以下指令： 本产品的研发、生产和销售阶段均符合欧盟相关法规中的安全要求。 2006/95/EC，89/336/EC，93/68/EC，IEC 436/DIN 44990，EN 50242 <PIC> 为提升产品品质，技术参数可能会在不事先通知的情况下变更。 本手册中的图示为示意图，可能与实际产品不完全一致。 产品标签或随附文件中标注的数值是在实验室条件下按照相关标准测得的。根据产品的使用环境和操作条件，这些数值可能会有所不同。 # 测试机构须知： 性能测试所需数据可根据要求提供。 请将申请邮件发送至以下地址： 邮件中请务必注明待测产品的型号、库存号和序列号，以及您的联系方式。产品的型号、库存号和序列号位于机门侧面的铭牌上。",
+            "chunk_id": "洗碗机手册_s002_t001",
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Dish_washer_08.png\", \"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual06_0.jpg\"]",
+            "page": 2,
+            "manual_id": "洗碗机手册",
+            "bbox_json": "[]",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Dish_washer_08.png",
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual06_0.jpg"
+            ]
+          },
+          "text": "# 概览 1. 台式（视型号而定）2. 上层喷淋臂 3. 下层碗篮 4. 下层喷淋臂 5. 过滤器 6. 控制面板 7. 机门 8. 洗涤剂盒 9. 下层喷淋臂槽 10. 餐具篮 11. 专用盐箱盖 12. 上层篮导轨 13. 带支架的上层碗篮 14. 风扇烘干系统（视型号而定） [相关插图] # 技术参数 # 本产品符合以下指令： 本产品的研发、生产和销售阶段均符合欧盟相关法规中的安全要求。 2006/95/EC，89/336/EC，93/68/EC，IEC 436/DIN 44990，EN 50242 [相关插图] 为提升产品品质，技术参数可能会在不事先通知的情况下变更。 本手册中的图示为示意图，可能与实际产品不完全一致。 产品标签或随附文件中标注的数值是在实验室条件下按照相关标准测得的。根据产品的使用环境和操作条件，这些数值可能会有所不同。 # 测试机构须知： 性能测试所需数据可根据要求提供。 请将申请邮件发送至以下地址： 邮件中请务必注明待测产品的型号、库存号和序列号，以及您的联系方式。产品的型号、库存号和序列号位于机门侧面的铭牌上。"
+        },
+        {
+          "chunk_id": "空调手册_s024_t001",
+          "score": 0.21886324882507324,
+          "metadata": {
+            "title_path": "部件介绍",
+            "manual_id": "空调手册",
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual01_0.jpg\"]",
+            "chunk_id": "空调手册_s024_t001",
+            "type": "text",
+            "page": 24,
+            "bbox_json": "[]",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual01_0.jpg"
+            ]
+          },
+          "text": "# 部件介绍 室内机 [相关插图] * 功能会根据机型有所调整。"
+        }
+      ],
+      "confidence": "normal"
+    },
+    "validation": {
+      "id": "appendix3_3",
+      "question": "????????????????????????????",
+      "confidence": "normal",
+      "sources": "空调手册_s034_t001;洗碗机手册_s002_t001;空调手册_s024_t001",
+      "keyword_recall": 0.0,
+      "keyword_hits": "",
+      "source_hits": "",
+      "pass_basic": false,
+      "answer": "用户的问题似乎没有提供足够的信息来确定他们需要了解的具体产品功能。为了更好地帮助您，请提供更多的详细信息，例如产品的名称、型号或其他相关描述。  参考来源：空调手册，第 34 页，基本功能；洗碗机手册，第 2 页，概览"
+    }
+  },
+  {
+    "case": {
+      "id": "appendix3_4",
+      "question": "????????????????",
+      "expected_keywords": [
+        "???",
+        "??",
+        "???",
+        "24??",
+        "??"
+      ],
+      "expected_source_hint": []
+    },
+    "result": {
+      "answer": "用户的问题似乎没有完整显示出来，但根据提供的证据，我们无法直接回答关于某个产品的具体功能的问题。证据中提到了空调手册的部分内容，包括基本功能介绍和部件介绍，但并未涉及洗碗机或其他具体产品的功能介绍。\n\n为了更好地回答用户的问题，请提供更详细的信息或确认您想要了解的产品类型。如果需要了解特定产品的功能，请告知该产品的型号或名称，以便我能为您提供准确的信息。\n\n参考来源：空调手册，第 34 页，基本功能；空调手册，第 24 页，部件介绍。",
+      "intent": {
+        "intent": "用户需要了解某个产品的具体功能。",
+        "question_type": "其他",
+        "image_description": "无",
+        "search_queries": [
+          "产品功能介绍"
+        ],
+        "answer_format": "步骤说明"
+      },
+      "retrieved_chunks": [
+        {
+          "chunk_id": "空调手册_s034_t001",
+          "score": 0.37529420852661133,
+          "metadata": {
+            "manual_id": "空调手册",
+            "chunk_id": "空调手册_s034_t001",
+            "bbox_json": "[]",
+            "page": 34,
+            "type": "text",
+            "linked_images_json": "[]",
+            "title_path": "基本功能",
+            "bbox": [],
+            "linked_images": []
+          },
+          "text": "# 基本功能"
+        },
+        {
+          "chunk_id": "洗碗机手册_s002_t001",
+          "score": 0.2438197135925293,
+          "metadata": {
+            "type": "text",
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Dish_washer_08.png\", \"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual06_0.jpg\"]",
+            "title_path": "概览 1. 台式（视型号而定）2. 上层喷淋臂 3. 下层碗篮 4. 下层喷淋臂 5. 过滤器 6. 控制面板 7. 机门 8. 洗涤剂盒 9. 下层喷淋臂槽 10. 餐具篮 11. 专用盐箱盖 12. 上层篮导轨 13. 带支架的上层碗篮 14. 风扇烘干系统（视型号而定）<PIC> # 技术参数 # 本产品符合以下指令： 本产品的研发、生产和销售阶段均符合欧盟相关法规中的安全要求。 2006/95/EC，89/336/EC，93/68/EC，IEC 436/DIN 44990，EN 50242 <PIC> 为提升产品品质，技术参数可能会在不事先通知的情况下变更。 本手册中的图示为示意图，可能与实际产品不完全一致。 产品标签或随附文件中标注的数值是在实验室条件下按照相关标准测得的。根据产品的使用环境和操作条件，这些数值可能会有所不同。 # 测试机构须知： 性能测试所需数据可根据要求提供。 请将申请邮件发送至以下地址： 邮件中请务必注明待测产品的型号、库存号和序列号，以及您的联系方式。产品的型号、库存号和序列号位于机门侧面的铭牌上。",
+            "page": 2,
+            "bbox_json": "[]",
+            "chunk_id": "洗碗机手册_s002_t001",
+            "manual_id": "洗碗机手册",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Dish_washer_08.png",
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual06_0.jpg"
+            ]
+          },
+          "text": "# 概览 1. 台式（视型号而定）2. 上层喷淋臂 3. 下层碗篮 4. 下层喷淋臂 5. 过滤器 6. 控制面板 7. 机门 8. 洗涤剂盒 9. 下层喷淋臂槽 10. 餐具篮 11. 专用盐箱盖 12. 上层篮导轨 13. 带支架的上层碗篮 14. 风扇烘干系统（视型号而定） [相关插图] # 技术参数 # 本产品符合以下指令： 本产品的研发、生产和销售阶段均符合欧盟相关法规中的安全要求。 2006/95/EC，89/336/EC，93/68/EC，IEC 436/DIN 44990，EN 50242 [相关插图] 为提升产品品质，技术参数可能会在不事先通知的情况下变更。 本手册中的图示为示意图，可能与实际产品不完全一致。 产品标签或随附文件中标注的数值是在实验室条件下按照相关标准测得的。根据产品的使用环境和操作条件，这些数值可能会有所不同。 # 测试机构须知： 性能测试所需数据可根据要求提供。 请将申请邮件发送至以下地址： 邮件中请务必注明待测产品的型号、库存号和序列号，以及您的联系方式。产品的型号、库存号和序列号位于机门侧面的铭牌上。"
+        },
+        {
+          "chunk_id": "空调手册_s024_t001",
+          "score": 0.21886324882507324,
+          "metadata": {
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual01_0.jpg\"]",
+            "title_path": "部件介绍",
+            "type": "text",
+            "bbox_json": "[]",
+            "page": 24,
+            "chunk_id": "空调手册_s024_t001",
+            "manual_id": "空调手册",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual01_0.jpg"
+            ]
+          },
+          "text": "# 部件介绍 室内机 [相关插图] * 功能会根据机型有所调整。"
+        },
+        {
+          "chunk_id": "洗碗机手册_s002_t001_img001_Dish_washer_08_caption",
+          "score": 0.18995726108551025,
+          "metadata": {
+            "manual_id": "洗碗机手册",
+            "bbox_json": "[]",
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Dish_washer_08.png\"]",
+            "page": 2,
+            "type": "image_caption",
+            "title_path": "概览 1. 台式（视型号而定）2. 上层喷淋臂 3. 下层碗篮 4. 下层喷淋臂 5. 过滤器 6. 控制面板 7. 机门 8. 洗涤剂盒 9. 下层喷淋臂槽 10. 餐具篮 11. 专用盐箱盖 12. 上层篮导轨 13. 带支架的上层碗篮 14. 风扇烘干系统（视型号而定）<PIC> # 技术参数 # 本产品符合以下指令： 本产品的研发、生产和销售阶段均符合欧盟相关法规中的安全要求。 2006/95/EC，89/336/EC，93/68/EC，IEC 436/DIN 44990，EN 50242 <PIC> 为提升产品品质，技术参数可能会在不事先通知的情况下变更。 本手册中的图示为示意图，可能与实际产品不完全一致。 产品标签或随附文件中标注的数值是在实验室条件下按照相关标准测得的。根据产品的使用环境和操作条件，这些数值可能会有所不同。 # 测试机构须知： 性能测试所需数据可根据要求提供。 请将申请邮件发送至以下地址： 邮件中请务必注明待测产品的型号、库存号和序列号，以及您的联系方式。产品的型号、库存号和序列号位于机门侧面的铭牌上。",
+            "chunk_id": "洗碗机手册_s002_t001_img001_Dish_washer_08_caption",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Dish_washer_08.png"
+            ]
+          },
+          "text": "手册插图 Dish_washer_08.png，关联内容：# 概览 1. 台式（视型号而定）2. 上层喷淋臂 3. 下层碗篮 4. 下层喷淋臂 5. 过滤器 6. 控制面板 7. 机门 8. 洗涤剂盒 9. 下层喷淋臂槽 10. 餐具篮 11. 专用盐箱盖 12. 上层篮导轨 13. 带支架的上层碗篮 14. 风扇烘干系统（视型号而定） [相关插图] # 技术参数 # 本产品符合以下指令： 本产品的研发、生产和销售"
+        },
+        {
+          "chunk_id": "汇总英文手册_s244_t008",
+          "score": 0.18384313583374023,
+          "metadata": {
+            "manual_id": "汇总英文手册",
+            "type": "text",
+            "chunk_id": "汇总英文手册_s244_t008",
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual15_15.jpg\"]",
+            "page": 244,
+            "bbox_json": "[]",
+            "title_path": "Power Cord Safety:  • This product is equipped with a grounded plug. This plug will only fit into a grounded power outlet. This is a safety feature. If you are unable to insert the plug into the outlet, call your electrician to replace your obsolete outlet. DO NOT attempt to defeat the purpose of the grounded plug.  • DO NOT allow anything to rest on the power cord.  • DO NOT place this product where others might step on the cord.  • DO NOT place this product in a position where the cord is stretched or strained, as it may become worn or frayed.  • DO NOT use the product if the power cord is frayed or damaged. Doing so may cause an electrical shock or fire.  • DO NOT pull on the middle of the AC power cord; pulling on the middle may cause the cord to separate from the plug. Doing this might cause an electrical shock.  • DO NOT use any un designated cables (or optional devices). Doing so may cause a fire or injuries. Installation must be performed correctly according to the  Quick Setup Guide .  • brand of the fax strongly recommends that you DO NOT use any type of extension cord.  • This product should be positioned so that nothing pinches or constricts the power cord.  • DO NOT use cables that do not meet the cable specifications described in the  Online User's Guide: Specifications . Doing so may cause a fire or injuries.  • If the power cord is provided with this product, use ONLY the provided cord. Installation must be performed correctly as described in the  Quick Setup Guide .  # CAUTION  Wait until pages have exited the product before picking them up. Failure to do this may cause injury to your fingers by trapping them inside the machine.  DO NOT put your hand or any foreign objects into the ink insertion slot. Doing this may cause injury.  If the tray has been extended to hold large paper, position the product so that the tray does not protrude past the edge of the table or desk. If someone hits the tray, the product could fall and cause injury.",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual15_15.jpg"
+            ]
+          },
+          "text": "[相关插图] # IMPORTANT • A distinct change in the product’s performance may indicate a need for service. • DO NOT connect your product to an AC power outlet controlled by wall switches or automatic timers, or to the same circuit as a large appliance or other equipment that requires a significant amount of electricity. It could disrupt the power supply. Disruption of the power supply may also delete information from the product's memory, and repeated cycling of the power supply can damage the product. • DO NOT put any objects on top of the product. Doing so may cause the product to malfunction. # Important Safety Instructions DO NOT attempt to service this product yourself because opening or removing covers may expose you to dangerous voltage points and other risks and may void your warranty. Refer all servicing to a brand of the fax Authorized Service Center."
+        },
+        {
+          "chunk_id": "洗碗机手册_s002_t001_img002_Manual06_0_caption",
+          "score": 0.18248462677001953,
+          "metadata": {
+            "chunk_id": "洗碗机手册_s002_t001_img002_Manual06_0_caption",
+            "manual_id": "洗碗机手册",
+            "type": "image_caption",
+            "page": 2,
+            "bbox_json": "[]",
+            "title_path": "概览 1. 台式（视型号而定）2. 上层喷淋臂 3. 下层碗篮 4. 下层喷淋臂 5. 过滤器 6. 控制面板 7. 机门 8. 洗涤剂盒 9. 下层喷淋臂槽 10. 餐具篮 11. 专用盐箱盖 12. 上层篮导轨 13. 带支架的上层碗篮 14. 风扇烘干系统（视型号而定）<PIC> # 技术参数 # 本产品符合以下指令： 本产品的研发、生产和销售阶段均符合欧盟相关法规中的安全要求。 2006/95/EC，89/336/EC，93/68/EC，IEC 436/DIN 44990，EN 50242 <PIC> 为提升产品品质，技术参数可能会在不事先通知的情况下变更。 本手册中的图示为示意图，可能与实际产品不完全一致。 产品标签或随附文件中标注的数值是在实验室条件下按照相关标准测得的。根据产品的使用环境和操作条件，这些数值可能会有所不同。 # 测试机构须知： 性能测试所需数据可根据要求提供。 请将申请邮件发送至以下地址： 邮件中请务必注明待测产品的型号、库存号和序列号，以及您的联系方式。产品的型号、库存号和序列号位于机门侧面的铭牌上。",
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual06_0.jpg\"]",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual06_0.jpg"
+            ]
+          },
+          "text": "手册插图 Manual06_0.jpg，关联内容：# 概览 1. 台式（视型号而定）2. 上层喷淋臂 3. 下层碗篮 4. 下层喷淋臂 5. 过滤器 6. 控制面板 7. 机门 8. 洗涤剂盒 9. 下层喷淋臂槽 10. 餐具篮 11. 专用盐箱盖 12. 上层篮导轨 13. 带支架的上层碗篮 14. 风扇烘干系统（视型号而定） [相关插图] # 技术参数 # 本产品符合以下指令： 本产品的研发、生产和销售"
+        },
+        {
+          "chunk_id": "汇总英文手册_s240_t001",
+          "score": 0.17648816108703613,
+          "metadata": {
+            "linked_images_json": "[]",
+            "chunk_id": "汇总英文手册_s240_t001",
+            "page": 240,
+            "bbox_json": "[]",
+            "title_path": "IMPORTANT  • DO NOT place your product next to devices that contain magnets or generate magnetic fields. Doing so may interfere with the operation of the product, causing print quality problems. • DO NOT place the product on any tilted/slanted surface. DO NOT tip the product after ink cartridges are installed. Doing so may cause ink spillage and internal damage to the product. • DO NOT place your product next to sources of interference, such as speakers or the base units of non-brand of the fax cordless telephones. Doing so may interfere with the operation of the product's electronic components. • DO NOT place anything in front of the product that will block printed pages or received faxes (models with the fax function only).  # Connect the Product Safely  WARNING  ELECTRICAL HAZARDS  Failure to follow the warnings in this section may create the risk of an electrical shock. In addition, you could create an electrical short, which may create the risk of a fire.  #  There are high-voltage electrodes inside the product. Before you access the inside of the product, including for routine maintenance such as cleaning, make sure you have unplugged the telephone line cord first (models with the fax function only) and then the power cord from the AC power outlet, as well as any telephone/RJ-11 (models with the fax function only) or Ethernet/RJ-45 cables (network models only) from the product.  DO NOT push objects of any kind into this product through slots or openings in the product, as they may touch dangerous voltage points or short-out parts.",
+            "manual_id": "汇总英文手册",
+            "type": "text",
+            "bbox": [],
+            "linked_images": []
+          },
+          "text": "# IMPORTANT • DO NOT place your product next to devices that contain magnets or generate magnetic fields. Doing so may interfere with the operation of the product, causing print quality problems. • DO NOT place the product on any tilted/slanted surface. DO NOT tip the product after ink cartridges are installed. Doing so may cause ink spillage and internal damage to the product. • DO NOT place your product next to sources of interference, such as speakers or the base units of non-brand of the fax cordless telephones. Doing so may interfere with the operation of the product's electronic components. • DO NOT place anything in front of the product that will block printed pages or received faxes (models with the fax function only). # Connect the Product Safely WARNING ELECTRICAL HAZARDS Failure to follow the warnings in this section may create the risk of an electrical shock. In addition, you could create an electrical short, which may create the risk of a fire. # There are high-voltage electrodes inside the product. Before you access the inside of the product, including for routine maintenance such as cleaning, make sure you have unplugged the telephone line cord first (models with the fax function only) and then the power cord from the AC power outlet, as well as any telephone/RJ-11 (models with the fax function only) or Ethernet/RJ-45 cables (network models only) from the product. DO NOT push objects of any kind into this product through slots or openings in the product, as they may touch dangerous voltage points or short-out parts."
+        },
+        {
+          "chunk_id": "空调手册_s024_t001_img001_Manual01_0_caption",
+          "score": 0.17177146673202515,
+          "metadata": {
+            "manual_id": "空调手册",
+            "page": 24,
+            "type": "image_caption",
+            "title_path": "部件介绍",
+            "chunk_id": "空调手册_s024_t001_img001_Manual01_0_caption",
+            "bbox_json": "[]",
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual01_0.jpg\"]",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual01_0.jpg"
+            ]
+          },
+          "text": "手册插图 Manual01_0.jpg，关联内容：# 部件介绍 室内机 [相关插图] * 功能会根据机型有所调整。"
+        },
+        {
+          "chunk_id": "汇总英文手册_s244_t005",
+          "score": 0.15857148170471191,
+          "metadata": {
+            "chunk_id": "汇总英文手册_s244_t005",
+            "type": "text",
+            "page": 244,
+            "bbox_json": "[]",
+            "manual_id": "汇总英文手册",
+            "title_path": "Power Cord Safety:  • This product is equipped with a grounded plug. This plug will only fit into a grounded power outlet. This is a safety feature. If you are unable to insert the plug into the outlet, call your electrician to replace your obsolete outlet. DO NOT attempt to defeat the purpose of the grounded plug.  • DO NOT allow anything to rest on the power cord.  • DO NOT place this product where others might step on the cord.  • DO NOT place this product in a position where the cord is stretched or strained, as it may become worn or frayed.  • DO NOT use the product if the power cord is frayed or damaged. Doing so may cause an electrical shock or fire.  • DO NOT pull on the middle of the AC power cord; pulling on the middle may cause the cord to separate from the plug. Doing this might cause an electrical shock.  • DO NOT use any un designated cables (or optional devices). Doing so may cause a fire or injuries. Installation must be performed correctly according to the  Quick Setup Guide .  • brand of the fax strongly recommends that you DO NOT use any type of extension cord.  • This product should be positioned so that nothing pinches or constricts the power cord.  • DO NOT use cables that do not meet the cable specifications described in the  Online User's Guide: Specifications . Doing so may cause a fire or injuries.  • If the power cord is provided with this product, use ONLY the provided cord. Installation must be performed correctly as described in the  Quick Setup Guide .  # CAUTION  Wait until pages have exited the product before picking them up. Failure to do this may cause injury to your fingers by trapping them inside the machine.  DO NOT put your hand or any foreign objects into the ink insertion slot. Doing this may cause injury.  If the tray has been extended to hold large paper, position the product so that the tray does not protrude past the edge of the table or desk. If someone hits the tray, the product could fall and cause injury.",
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual15_12.jpg\", \"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual15_13.jpg\"]",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual15_12.jpg",
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual15_13.jpg"
+            ]
+          },
+          "text": "[相关插图] When multiple devices, including this product, are connected to a computer using USB cables, you may feel an electric charge when you touch metal parts of the product. If the ink contacts your skin or gets into your eye or mouth, follow these steps immediately: • If your skin comes into contact with the ink, wash your skin with water and soap immediately. • If the ink gets into your eye, rinse it with water, and consult your doctor immediately. If left as is, it may cause redness or mild inflammation of the eye. • If the ink gets into your mouth or you swallow it, spit it out, rinse your mouth, and consult your doctor immediately. Failure to seek medical attention could lead to sickness. [相关插图]"
+        },
+        {
+          "chunk_id": "水泵手册_s005_t001",
+          "score": 0.15384453535079956,
+          "metadata": {
+            "chunk_id": "水泵手册_s005_t001",
+            "bbox_json": "[]",
+            "title_path": "目录",
+            "type": "text",
+            "linked_images_json": "[]",
+            "manual_id": "水泵手册",
+            "page": 5,
+            "bbox": [],
+            "linked_images": []
+          },
+          "text": "# 目录 重要标签位置 3 部件说明 4 控制功能 5 水管安装 5 机油警告系统 5 发动机开关 6 油门手柄 6 操作前检查 7 燃油 7 发动机机油 8 水泵注水 8 操作方法 10 发动机启动 10 发动机停机 11 使用后排水 12 定期保养 13 保养表 13 火花塞检查 14 化油器调整 14 漏水检查 14 发动机机油更换 15 空气滤清器 16 燃油开关 17 油箱滤网 17 消音器滤网与火花消除器 18 故障排除 20 存放 22 燃油排放 22 发动机 22 技术规格 23 尺寸 23 发动机 23 水泵 23 用户信息 24 识别号记录 24 机器标识 24 废气排放控制系统及部件 25 电路图 26 橡胶支架安装 27"
+        }
+      ],
+      "sources": [
+        "空调手册_s034_t001",
+        "洗碗机手册_s002_t001",
+        "空调手册_s024_t001"
+      ],
+      "selected_evidence": [
+        {
+          "chunk_id": "空调手册_s034_t001",
+          "score": 0.37529420852661133,
+          "metadata": {
+            "manual_id": "空调手册",
+            "chunk_id": "空调手册_s034_t001",
+            "bbox_json": "[]",
+            "page": 34,
+            "type": "text",
+            "linked_images_json": "[]",
+            "title_path": "基本功能",
+            "bbox": [],
+            "linked_images": []
+          },
+          "text": "# 基本功能"
+        },
+        {
+          "chunk_id": "洗碗机手册_s002_t001",
+          "score": 0.2438197135925293,
+          "metadata": {
+            "type": "text",
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Dish_washer_08.png\", \"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual06_0.jpg\"]",
+            "title_path": "概览 1. 台式（视型号而定）2. 上层喷淋臂 3. 下层碗篮 4. 下层喷淋臂 5. 过滤器 6. 控制面板 7. 机门 8. 洗涤剂盒 9. 下层喷淋臂槽 10. 餐具篮 11. 专用盐箱盖 12. 上层篮导轨 13. 带支架的上层碗篮 14. 风扇烘干系统（视型号而定）<PIC> # 技术参数 # 本产品符合以下指令： 本产品的研发、生产和销售阶段均符合欧盟相关法规中的安全要求。 2006/95/EC，89/336/EC，93/68/EC，IEC 436/DIN 44990，EN 50242 <PIC> 为提升产品品质，技术参数可能会在不事先通知的情况下变更。 本手册中的图示为示意图，可能与实际产品不完全一致。 产品标签或随附文件中标注的数值是在实验室条件下按照相关标准测得的。根据产品的使用环境和操作条件，这些数值可能会有所不同。 # 测试机构须知： 性能测试所需数据可根据要求提供。 请将申请邮件发送至以下地址： 邮件中请务必注明待测产品的型号、库存号和序列号，以及您的联系方式。产品的型号、库存号和序列号位于机门侧面的铭牌上。",
+            "page": 2,
+            "bbox_json": "[]",
+            "chunk_id": "洗碗机手册_s002_t001",
+            "manual_id": "洗碗机手册",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Dish_washer_08.png",
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual06_0.jpg"
+            ]
+          },
+          "text": "# 概览 1. 台式（视型号而定）2. 上层喷淋臂 3. 下层碗篮 4. 下层喷淋臂 5. 过滤器 6. 控制面板 7. 机门 8. 洗涤剂盒 9. 下层喷淋臂槽 10. 餐具篮 11. 专用盐箱盖 12. 上层篮导轨 13. 带支架的上层碗篮 14. 风扇烘干系统（视型号而定） [相关插图] # 技术参数 # 本产品符合以下指令： 本产品的研发、生产和销售阶段均符合欧盟相关法规中的安全要求。 2006/95/EC，89/336/EC，93/68/EC，IEC 436/DIN 44990，EN 50242 [相关插图] 为提升产品品质，技术参数可能会在不事先通知的情况下变更。 本手册中的图示为示意图，可能与实际产品不完全一致。 产品标签或随附文件中标注的数值是在实验室条件下按照相关标准测得的。根据产品的使用环境和操作条件，这些数值可能会有所不同。 # 测试机构须知： 性能测试所需数据可根据要求提供。 请将申请邮件发送至以下地址： 邮件中请务必注明待测产品的型号、库存号和序列号，以及您的联系方式。产品的型号、库存号和序列号位于机门侧面的铭牌上。"
+        },
+        {
+          "chunk_id": "空调手册_s024_t001",
+          "score": 0.21886324882507324,
+          "metadata": {
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual01_0.jpg\"]",
+            "title_path": "部件介绍",
+            "type": "text",
+            "bbox_json": "[]",
+            "page": 24,
+            "chunk_id": "空调手册_s024_t001",
+            "manual_id": "空调手册",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual01_0.jpg"
+            ]
+          },
+          "text": "# 部件介绍 室内机 [相关插图] * 功能会根据机型有所调整。"
+        }
+      ],
+      "confidence": "normal"
+    },
+    "validation": {
+      "id": "appendix3_4",
+      "question": "????????????????",
+      "confidence": "normal",
+      "sources": "空调手册_s034_t001;洗碗机手册_s002_t001;空调手册_s024_t001",
+      "keyword_recall": 0.0,
+      "keyword_hits": "",
+      "source_hits": "",
+      "pass_basic": false,
+      "answer": "用户的问题似乎没有完整显示出来，但根据提供的证据，我们无法直接回答关于某个产品的具体功能的问题。证据中提到了空调手册的部分内容，包括基本功能介绍和部件介绍，但并未涉及洗碗机或其他具体产品的功能介绍。  为了更好地回答用户的问题，请提供更详细的信息或确认您想要了解的产品类型。如果需要了解特定产品的功能，请告知该产品的型号或名称，以便我能为您提供准确的信息。  参考来源：空调手册，第 34 页，基本功能；空调手册，第 24 页，部件介绍。"
+    }
+  },
+  {
+    "case": {
+      "id": "appendix3_5",
+      "question": "?????????????????10?????????????????????????????????????????",
+      "expected_keywords": [
+        "??",
+        "????",
+        "??",
+        "????",
+        "??",
+        "??"
+      ],
+      "expected_source_hint": []
+    },
+    "result": {
+      "answer": "用户的问题似乎是一个错误输入，可能是由于乱码导致的。为了更好地帮助您，请提供一个清晰的问题或者描述一下您遇到的具体问题。如果您是在询问关于某个产品的安装步骤，可以尝试重新输入您的问题，以便我能为您提供准确的帮助。\n\n参考来源：洗碗机手册，第2页，标题：概览",
+      "intent": {
+        "intent": "询问关于某个产品的具体操作步骤。",
+        "question_type": "安装",
+        "image_description": "无",
+        "search_queries": [
+          "产品安装步骤"
+        ],
+        "answer_format": "步骤说明"
+      },
+      "retrieved_chunks": [
+        {
+          "chunk_id": "洗碗机手册_s002_t003",
+          "score": 0.3700560927391052,
+          "metadata": {
+            "manual_id": "洗碗机手册",
+            "bbox_json": "[]",
+            "title_path": "概览 1. 台式（视型号而定）2. 上层喷淋臂 3. 下层碗篮 4. 下层喷淋臂 5. 过滤器 6. 控制面板 7. 机门 8. 洗涤剂盒 9. 下层喷淋臂槽 10. 餐具篮 11. 专用盐箱盖 12. 上层篮导轨 13. 带支架的上层碗篮 14. 风扇烘干系统（视型号而定）<PIC> # 技术参数 # 本产品符合以下指令： 本产品的研发、生产和销售阶段均符合欧盟相关法规中的安全要求。 2006/95/EC，89/336/EC，93/68/EC，IEC 436/DIN 44990，EN 50242 <PIC> 为提升产品品质，技术参数可能会在不事先通知的情况下变更。 本手册中的图示为示意图，可能与实际产品不完全一致。 产品标签或随附文件中标注的数值是在实验室条件下按照相关标准测得的。根据产品的使用环境和操作条件，这些数值可能会有所不同。 # 测试机构须知： 性能测试所需数据可根据要求提供。 请将申请邮件发送至以下地址： 邮件中请务必注明待测产品的型号、库存号和序列号，以及您的联系方式。产品的型号、库存号和序列号位于机门侧面的铭牌上。",
+            "type": "text",
+            "chunk_id": "洗碗机手册_s002_t003",
+            "page": 2,
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual06_1.jpg\", \"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual06_2.jpg\", \"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual06_3.jpg\"]",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual06_1.jpg",
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual06_2.jpg",
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual06_3.jpg"
+            ]
+          },
+          "text": "・身体、感官或精神有障碍，或缺乏相关知识和经验的人员（包括儿童），除非有负责其安全的人员监督或指导使用，否则不得使用本产品。 # 儿童安全・电器对儿童具有危险性。使用时请让儿童远离产品，切勿让他们摆弄产品。・离开产品所在房间时，请务必关闭机门。・请将所有洗涤剂和添加剂存放在儿童接触不到的安全地方。 # 安装 请联系最近的授权售后服务中心进行产品安装。 致电售后服务中心前，请确保电源、自来水供应和排水系统符合要求。如不符合，请联系合格技术人员和水管工进行必要的改造。 安装位置的准备以及电气、自来水和排水安装由用户负责。安装和电气连接必须由授权售后服务中心进行。因非授权人员操作造成的损坏，制造商不承担责任。 安装前请目视检查产品是否有损坏。如有损坏，请勿安装。 损坏的产品会带来安全隐患。 安装或清洁后推入产品时，确保进水管和排水管不被弯折、挤压或压扁。 放置产品时，注意不要损坏地面、墙壁、管道等。移动产品时请勿抓住机门或面板。 # 合适的安装位置 地面平整且有足够承重能力！产品必须安装在平整表面，以确保机门能顺畅、牢固关闭。 请勿将产品安装在温度可能低于 0℃的地方。 产品与其他家具边缘至少保持 1 厘米距离。 请将产品放置在坚硬的地面上， 请勿放置在长毛地毯或类似表面上。 请勿将产品放置在电源线上。 请选择便于快速、舒适取放餐具的位置。 请将产品安装在靠近水龙头和排水孔的地方。 选择安装位置时请考虑连接后不再移动。 # 供水连接 我们建议在家庭 / 公寓进水口安装过滤器，以保护机器免受市政供水系统或自备水系统中的杂质（沙、污垢、铁锈等）损坏，并防止洗涤结束后出现发黄或污垢堆积等问题。 产品需放置在坚固平整的地面上！ # 进水管有两种类型： 冷水进水管（最高 25℃） 热水进水管（最高 60℃） 请确认您的型号适用哪一种。 如果计划将机器连接到自然能源或中央热水系统，请先查看进水管上标注的温度值，确保适用。如不适用，请联系授权售后服务中心更换。 新品请勿使用旧的或用过的进水管，请使用产品随附的全新进水管。 将进水管直接连接到水龙头。 水龙头水压最低 0.3 巴，最高 10 巴。 若水压超过 10 巴，需安装减压阀。 使用螺纹接头将进水管连接到外螺纹水龙头。必要时可使用滤芯过滤管道沉积物。 [相关插图] 连接完成后完全打开水龙头检查是否漏水。 为安全起见，洗涤程序结束后请完全关闭进水水龙头。 # 排水连接 排水管可直接连接到排水孔或水槽排水口。 连接点距地面高度最小 50 厘米，最大 100 厘米。 [相关插图] 排水管长度超过 4 米会导致洗涤不干净。 将排水管平直连接到排水管，不得弯折。 牢固固定排水管，防止工作时脱落。 排水管必须连接到污水系统，不得连接到地表水。 # 支脚调节 若机门无法正常关闭，或轻推产品时晃动，则需要调节产品支脚。 请按照随产品提供的安装手册图示调节支脚。 # 防漏水保护系统（视型号而定） 保护防漏水系统免受进水管漏水影响。 防止水接触系统阀盒，否则电器组件会损坏。 若防漏水系统损坏，请拔掉产品电源并联系授权售后服务中心。 由于软管组件包含电气连接和组件，切勿用延长管缩短或加长软管。 [相关插图] # 电气连接 将产品连接到带接地的插座，并由符合技术参数规格的保险丝保护。若未按当地法规接地使用，制造商不承担任何由此造成的损坏责任。 连接必须符合国家法规。 安装后电源插头应便于触及。 洗涤程序结束后拔掉产品电源。 电压和允许的保险丝或断路器保护值在技术参数章节注明。 若家中保险丝或断路器电流小于 16 安培，请由合格电工安装 16 安培保险丝。 额定电压必须与市电电压一致。 请勿通过延长线或多孔插排连接。 损坏的电源线必须由授权售后服务中心更换。 产品出现故障时，未经授权售后服务中心维修，禁止使用！有触电危险！ # 首次使用 开始使用产品前，请确保已按照重要安全说明和安装章节的要求完成所有准备工作。 首次使用前，请空载运行最短程序并加入洗涤剂。 首次使用时，添加专用盐前先向盐箱注入 1 升水。 由于生产过程中的质量检测，产品内可能残留少量水，这对产品无害。 # 包装材料处理 包装材料对儿童具有危险性。请将包装材料存放在儿童接触不到的安全地方。 产品包装材料由可回收材料制成。请按照回收垃圾规定正确分类处理，请勿与普通生活垃圾一起丢弃。 # 产品运输 如需搬运产品，请直立放置并从后部握持。向前倾斜可能导致内部电子部件受潮损坏。 1. 运输前拔掉产品电源。 2. 断开排水和供水连接。 3. 完全排干产品内残留的水。 # 旧产品处理 请以环保方式处理旧产品。 产品部分部件由可回收材料制成。 材料上带有回收标志及材质信息（PE、PS、POM 等）。 这些材料不应作为普通生活垃圾丢弃。 请咨询当地经销商或固体废物收集中心了解处理方法。 为儿童安全，处理前请剪断电源线，并破坏机门锁扣使其无法使用。 # 预洗"
+        },
+        {
+          "chunk_id": "健身单车手册_s001_t001_img001_Manual14_0_caption",
+          "score": 0.2737336754798889,
+          "metadata": {
+            "manual_id": "健身单车手册",
+            "type": "image_caption",
+            "chunk_id": "健身单车手册_s001_t001_img001_Manual14_0_caption",
+            "page": 1,
+            "title_path": "请遵守以下警告：阅读并理解本机上的所有警告。！仔细阅读并理解装配说明。装配产品时，请始终让旁观者和儿童远离。在得到指示前，请勿将电源连接到机器上。请勿在室外、潮湿或湿润环境中装配本机。请在合适的工作区域完成装配，远离行人通道和旁观者。本机部分部件可能较重或难以握持。进行涉及这些部件的装配步骤时，请由另一人协助。请勿独自完成需要重物搬运或姿势别扭的操作步骤。将本机放置在坚固、水平的平面上。请勿试图更改本机的设计或功能，否则可能降低本机安全性并使保修失效。如需更换零件，请仅使用Nautilus原厂替换零件及配件。未使用原厂零件可能对使用者造成危险、影响机器正常运行并使保修失效。在本机完全装配完毕并按照手册检查性能正常前，请勿使用。首次使用前，请阅读并理解随本机提供的完整手册，并妥善保管以备日后参考。请按给定顺序完成所有装配步骤。装配不当可能导致受伤或功能异常。本产品含有磁铁。近距离情况下，磁场可能干扰部分医疗设备的正常使用。在装配、维护和/或使用产品时，使用者可能靠近磁铁区域。鉴于起搏器等设备的重要性，使用本设备前请务必咨询医疗服务人员。请查阅“安全警告标签与序列号”部分，确定本产品磁铁位置。",
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual14_0.jpg\"]",
+            "bbox_json": "[]",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual14_0.jpg"
+            ]
+          },
+          "text": "手册插图 Manual14_0.jpg，关联内容：# 请遵守以下警告：阅读并理解本机上的所有警告。！仔细阅读并理解装配说明。装配产品时，请始终让旁观者和儿童远离。在得到指示前，请勿将电源连接到机器上。请勿在室外、潮湿或湿润环境中装配本机。请在合适的工作区域完成装配，远离行人通道和旁观者。本机部分部件可能较重或难以握持。进行涉及这些部件的装配步骤时，请由另一人协助。请勿独自完成需要重物搬运或姿势别扭的操作步骤"
+        },
+        {
+          "chunk_id": "洗碗机手册_s002_t001",
+          "score": 0.27343976497650146,
+          "metadata": {
+            "chunk_id": "洗碗机手册_s002_t001",
+            "manual_id": "洗碗机手册",
+            "type": "text",
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Dish_washer_08.png\", \"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual06_0.jpg\"]",
+            "bbox_json": "[]",
+            "title_path": "概览 1. 台式（视型号而定）2. 上层喷淋臂 3. 下层碗篮 4. 下层喷淋臂 5. 过滤器 6. 控制面板 7. 机门 8. 洗涤剂盒 9. 下层喷淋臂槽 10. 餐具篮 11. 专用盐箱盖 12. 上层篮导轨 13. 带支架的上层碗篮 14. 风扇烘干系统（视型号而定）<PIC> # 技术参数 # 本产品符合以下指令： 本产品的研发、生产和销售阶段均符合欧盟相关法规中的安全要求。 2006/95/EC，89/336/EC，93/68/EC，IEC 436/DIN 44990，EN 50242 <PIC> 为提升产品品质，技术参数可能会在不事先通知的情况下变更。 本手册中的图示为示意图，可能与实际产品不完全一致。 产品标签或随附文件中标注的数值是在实验室条件下按照相关标准测得的。根据产品的使用环境和操作条件，这些数值可能会有所不同。 # 测试机构须知： 性能测试所需数据可根据要求提供。 请将申请邮件发送至以下地址： 邮件中请务必注明待测产品的型号、库存号和序列号，以及您的联系方式。产品的型号、库存号和序列号位于机门侧面的铭牌上。",
+            "page": 2,
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Dish_washer_08.png",
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual06_0.jpg"
+            ]
+          },
+          "text": "# 概览 1. 台式（视型号而定）2. 上层喷淋臂 3. 下层碗篮 4. 下层喷淋臂 5. 过滤器 6. 控制面板 7. 机门 8. 洗涤剂盒 9. 下层喷淋臂槽 10. 餐具篮 11. 专用盐箱盖 12. 上层篮导轨 13. 带支架的上层碗篮 14. 风扇烘干系统（视型号而定） [相关插图] # 技术参数 # 本产品符合以下指令： 本产品的研发、生产和销售阶段均符合欧盟相关法规中的安全要求。 2006/95/EC，89/336/EC，93/68/EC，IEC 436/DIN 44990，EN 50242 [相关插图] 为提升产品品质，技术参数可能会在不事先通知的情况下变更。 本手册中的图示为示意图，可能与实际产品不完全一致。 产品标签或随附文件中标注的数值是在实验室条件下按照相关标准测得的。根据产品的使用环境和操作条件，这些数值可能会有所不同。 # 测试机构须知： 性能测试所需数据可根据要求提供。 请将申请邮件发送至以下地址： 邮件中请务必注明待测产品的型号、库存号和序列号，以及您的联系方式。产品的型号、库存号和序列号位于机门侧面的铭牌上。"
+        },
+        {
+          "chunk_id": "汇总英文手册_s237_t001",
+          "score": 0.2578023076057434,
+          "metadata": {
+            "bbox_json": "[]",
+            "type": "text",
+            "manual_id": "汇总英文手册",
+            "title_path": "Product Safety Guide  Read this guide before attempting to operate the product, or before attempting any maintenance, and ensure that you follow all warnings and instructions marked on the product. If you have concerns about how to use your product safely after reading this guide, contact brand of the fax customer service or your local brand of the fax dealer. Failure to follow these instructions may result in an increased risk of personal injury or damage to property, including through fire, electrical shock, burns or suffocation. brand of the fax shall not be liable for the damage caused where the product owner has failed to follow the instructions set out in this guide or on the product.  For more advanced instructions, information, and product specifications, see the  Online User's Guide.  # Symbols and Conventions Used in the Documentation  Prohibition icons indicate actions that must not be performed.",
+            "linked_images_json": "[]",
+            "page": 237,
+            "chunk_id": "汇总英文手册_s237_t001",
+            "bbox": [],
+            "linked_images": []
+          },
+          "text": "# Product Safety Guide Read this guide before attempting to operate the product, or before attempting any maintenance, and ensure that you follow all warnings and instructions marked on the product. If you have concerns about how to use your product safely after reading this guide, contact brand of the fax customer service or your local brand of the fax dealer. Failure to follow these instructions may result in an increased risk of personal injury or damage to property, including through fire, electrical shock, burns or suffocation. brand of the fax shall not be liable for the damage caused where the product owner has failed to follow the instructions set out in this guide or on the product. For more advanced instructions, information, and product specifications, see the Online User's Guide. # Symbols and Conventions Used in the Documentation Prohibition icons indicate actions that must not be performed."
+        },
+        {
+          "chunk_id": "人体工学椅手册_s001_t001_img002_Manual02_1_caption",
+          "score": 0.2570371627807617,
+          "metadata": {
+            "chunk_id": "人体工学椅手册_s001_t001_img002_Manual02_1_caption",
+            "title_path": "组装说明 请阅读本手册",
+            "type": "image_caption",
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual02_1.jpg\"]",
+            "bbox_json": "[]",
+            "manual_id": "人体工学椅手册",
+            "page": 1,
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual02_1.jpg"
+            ]
+          },
+          "text": "手册插图 Manual02_1.jpg，关联内容：# 组装说明 请阅读本手册 在阅读并理解本手册中的说明前，请勿使用本产品。请妥善保管本手册以备日后查阅。检查各类配件 配件详情 [相关插图] 使用椅子前须知 安装说明 请保留原包装箱，以备可能需要退换产品时使用。用螺丝将 C1 与 C2 组装在一起 [相关插图] 安装脚轮。用底座盖盖住底座中心，并安装气杆。 [相关插图] 安装底盘。 [相关插图] 安装脚踏，"
+        },
+        {
+          "chunk_id": "人体工学椅手册_s001_t001_img011_Manual02_10_caption",
+          "score": 0.2568756341934204,
+          "metadata": {
+            "chunk_id": "人体工学椅手册_s001_t001_img011_Manual02_10_caption",
+            "page": 1,
+            "bbox_json": "[]",
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual02_10.jpg\"]",
+            "manual_id": "人体工学椅手册",
+            "title_path": "组装说明 请阅读本手册",
+            "type": "image_caption",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual02_10.jpg"
+            ]
+          },
+          "text": "手册插图 Manual02_10.jpg，关联内容：# 组装说明 请阅读本手册 在阅读并理解本手册中的说明前，请勿使用本产品。请妥善保管本手册以备日后查阅。检查各类配件 配件详情 [相关插图] 使用椅子前须知 安装说明 请保留原包装箱，以备可能需要退换产品时使用。用螺丝将 C1 与 C2 组装在一起 [相关插图] 安装脚轮。用底座盖盖住底座中心，并安装气杆。 [相关插图] 安装底盘。 [相关插图] 安装脚踏，"
+        },
+        {
+          "chunk_id": "人体工学椅手册_s001_t001_img010_Manual02_9_caption",
+          "score": 0.25572431087493896,
+          "metadata": {
+            "chunk_id": "人体工学椅手册_s001_t001_img010_Manual02_9_caption",
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual02_9.jpg\"]",
+            "page": 1,
+            "title_path": "组装说明 请阅读本手册",
+            "manual_id": "人体工学椅手册",
+            "bbox_json": "[]",
+            "type": "image_caption",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual02_9.jpg"
+            ]
+          },
+          "text": "手册插图 Manual02_9.jpg，关联内容：# 组装说明 请阅读本手册 在阅读并理解本手册中的说明前，请勿使用本产品。请妥善保管本手册以备日后查阅。检查各类配件 配件详情 [相关插图] 使用椅子前须知 安装说明 请保留原包装箱，以备可能需要退换产品时使用。用螺丝将 C1 与 C2 组装在一起 [相关插图] 安装脚轮。用底座盖盖住底座中心，并安装气杆。 [相关插图] 安装底盘。 [相关插图] 安装脚踏，"
+        },
+        {
+          "chunk_id": "人体工学椅手册_s001_t001_img008_Manual02_7_caption",
+          "score": 0.25562524795532227,
+          "metadata": {
+            "type": "image_caption",
+            "bbox_json": "[]",
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual02_7.jpg\"]",
+            "title_path": "组装说明 请阅读本手册",
+            "page": 1,
+            "chunk_id": "人体工学椅手册_s001_t001_img008_Manual02_7_caption",
+            "manual_id": "人体工学椅手册",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual02_7.jpg"
+            ]
+          },
+          "text": "手册插图 Manual02_7.jpg，关联内容：# 组装说明 请阅读本手册 在阅读并理解本手册中的说明前，请勿使用本产品。请妥善保管本手册以备日后查阅。检查各类配件 配件详情 [相关插图] 使用椅子前须知 安装说明 请保留原包装箱，以备可能需要退换产品时使用。用螺丝将 C1 与 C2 组装在一起 [相关插图] 安装脚轮。用底座盖盖住底座中心，并安装气杆。 [相关插图] 安装底盘。 [相关插图] 安装脚踏，"
+        },
+        {
+          "chunk_id": "人体工学椅手册_s001_t001_img009_Manual02_8_caption",
+          "score": 0.2552124261856079,
+          "metadata": {
+            "type": "image_caption",
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual02_8.jpg\"]",
+            "chunk_id": "人体工学椅手册_s001_t001_img009_Manual02_8_caption",
+            "title_path": "组装说明 请阅读本手册",
+            "page": 1,
+            "manual_id": "人体工学椅手册",
+            "bbox_json": "[]",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual02_8.jpg"
+            ]
+          },
+          "text": "手册插图 Manual02_8.jpg，关联内容：# 组装说明 请阅读本手册 在阅读并理解本手册中的说明前，请勿使用本产品。请妥善保管本手册以备日后查阅。检查各类配件 配件详情 [相关插图] 使用椅子前须知 安装说明 请保留原包装箱，以备可能需要退换产品时使用。用螺丝将 C1 与 C2 组装在一起 [相关插图] 安装脚轮。用底座盖盖住底座中心，并安装气杆。 [相关插图] 安装底盘。 [相关插图] 安装脚踏，"
+        },
+        {
+          "chunk_id": "人体工学椅手册_s001_t001_img005_Manual02_4_caption",
+          "score": 0.25484907627105713,
+          "metadata": {
+            "chunk_id": "人体工学椅手册_s001_t001_img005_Manual02_4_caption",
+            "type": "image_caption",
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual02_4.jpg\"]",
+            "title_path": "组装说明 请阅读本手册",
+            "bbox_json": "[]",
+            "manual_id": "人体工学椅手册",
+            "page": 1,
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual02_4.jpg"
+            ]
+          },
+          "text": "手册插图 Manual02_4.jpg，关联内容：# 组装说明 请阅读本手册 在阅读并理解本手册中的说明前，请勿使用本产品。请妥善保管本手册以备日后查阅。检查各类配件 配件详情 [相关插图] 使用椅子前须知 安装说明 请保留原包装箱，以备可能需要退换产品时使用。用螺丝将 C1 与 C2 组装在一起 [相关插图] 安装脚轮。用底座盖盖住底座中心，并安装气杆。 [相关插图] 安装底盘。 [相关插图] 安装脚踏，"
+        }
+      ],
+      "sources": [
+        "洗碗机手册_s002_t003",
+        "健身单车手册_s001_t001_img001_Manual14_0_caption",
+        "洗碗机手册_s002_t001",
+        "汇总英文手册_s237_t001",
+        "人体工学椅手册_s001_t001_img002_Manual02_1_caption"
+      ],
+      "selected_evidence": [
+        {
+          "chunk_id": "洗碗机手册_s002_t003",
+          "score": 0.3700560927391052,
+          "metadata": {
+            "manual_id": "洗碗机手册",
+            "bbox_json": "[]",
+            "title_path": "概览 1. 台式（视型号而定）2. 上层喷淋臂 3. 下层碗篮 4. 下层喷淋臂 5. 过滤器 6. 控制面板 7. 机门 8. 洗涤剂盒 9. 下层喷淋臂槽 10. 餐具篮 11. 专用盐箱盖 12. 上层篮导轨 13. 带支架的上层碗篮 14. 风扇烘干系统（视型号而定）<PIC> # 技术参数 # 本产品符合以下指令： 本产品的研发、生产和销售阶段均符合欧盟相关法规中的安全要求。 2006/95/EC，89/336/EC，93/68/EC，IEC 436/DIN 44990，EN 50242 <PIC> 为提升产品品质，技术参数可能会在不事先通知的情况下变更。 本手册中的图示为示意图，可能与实际产品不完全一致。 产品标签或随附文件中标注的数值是在实验室条件下按照相关标准测得的。根据产品的使用环境和操作条件，这些数值可能会有所不同。 # 测试机构须知： 性能测试所需数据可根据要求提供。 请将申请邮件发送至以下地址： 邮件中请务必注明待测产品的型号、库存号和序列号，以及您的联系方式。产品的型号、库存号和序列号位于机门侧面的铭牌上。",
+            "type": "text",
+            "chunk_id": "洗碗机手册_s002_t003",
+            "page": 2,
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual06_1.jpg\", \"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual06_2.jpg\", \"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual06_3.jpg\"]",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual06_1.jpg",
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual06_2.jpg",
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual06_3.jpg"
+            ]
+          },
+          "text": "・身体、感官或精神有障碍，或缺乏相关知识和经验的人员（包括儿童），除非有负责其安全的人员监督或指导使用，否则不得使用本产品。 # 儿童安全・电器对儿童具有危险性。使用时请让儿童远离产品，切勿让他们摆弄产品。・离开产品所在房间时，请务必关闭机门。・请将所有洗涤剂和添加剂存放在儿童接触不到的安全地方。 # 安装 请联系最近的授权售后服务中心进行产品安装。 致电售后服务中心前，请确保电源、自来水供应和排水系统符合要求。如不符合，请联系合格技术人员和水管工进行必要的改造。 安装位置的准备以及电气、自来水和排水安装由用户负责。安装和电气连接必须由授权售后服务中心进行。因非授权人员操作造成的损坏，制造商不承担责任。 安装前请目视检查产品是否有损坏。如有损坏，请勿安装。 损坏的产品会带来安全隐患。 安装或清洁后推入产品时，确保进水管和排水管不被弯折、挤压或压扁。 放置产品时，注意不要损坏地面、墙壁、管道等。移动产品时请勿抓住机门或面板。 # 合适的安装位置 地面平整且有足够承重能力！产品必须安装在平整表面，以确保机门能顺畅、牢固关闭。 请勿将产品安装在温度可能低于 0℃的地方。 产品与其他家具边缘至少保持 1 厘米距离。 请将产品放置在坚硬的地面上， 请勿放置在长毛地毯或类似表面上。 请勿将产品放置在电源线上。 请选择便于快速、舒适取放餐具的位置。 请将产品安装在靠近水龙头和排水孔的地方。 选择安装位置时请考虑连接后不再移动。 # 供水连接 我们建议在家庭 / 公寓进水口安装过滤器，以保护机器免受市政供水系统或自备水系统中的杂质（沙、污垢、铁锈等）损坏，并防止洗涤结束后出现发黄或污垢堆积等问题。 产品需放置在坚固平整的地面上！ # 进水管有两种类型： 冷水进水管（最高 25℃） 热水进水管（最高 60℃） 请确认您的型号适用哪一种。 如果计划将机器连接到自然能源或中央热水系统，请先查看进水管上标注的温度值，确保适用。如不适用，请联系授权售后服务中心更换。 新品请勿使用旧的或用过的进水管，请使用产品随附的全新进水管。 将进水管直接连接到水龙头。 水龙头水压最低 0.3 巴，最高 10 巴。 若水压超过 10 巴，需安装减压阀。 使用螺纹接头将进水管连接到外螺纹水龙头。必要时可使用滤芯过滤管道沉积物。 [相关插图] 连接完成后完全打开水龙头检查是否漏水。 为安全起见，洗涤程序结束后请完全关闭进水水龙头。 # 排水连接 排水管可直接连接到排水孔或水槽排水口。 连接点距地面高度最小 50 厘米，最大 100 厘米。 [相关插图] 排水管长度超过 4 米会导致洗涤不干净。 将排水管平直连接到排水管，不得弯折。 牢固固定排水管，防止工作时脱落。 排水管必须连接到污水系统，不得连接到地表水。 # 支脚调节 若机门无法正常关闭，或轻推产品时晃动，则需要调节产品支脚。 请按照随产品提供的安装手册图示调节支脚。 # 防漏水保护系统（视型号而定） 保护防漏水系统免受进水管漏水影响。 防止水接触系统阀盒，否则电器组件会损坏。 若防漏水系统损坏，请拔掉产品电源并联系授权售后服务中心。 由于软管组件包含电气连接和组件，切勿用延长管缩短或加长软管。 [相关插图] # 电气连接 将产品连接到带接地的插座，并由符合技术参数规格的保险丝保护。若未按当地法规接地使用，制造商不承担任何由此造成的损坏责任。 连接必须符合国家法规。 安装后电源插头应便于触及。 洗涤程序结束后拔掉产品电源。 电压和允许的保险丝或断路器保护值在技术参数章节注明。 若家中保险丝或断路器电流小于 16 安培，请由合格电工安装 16 安培保险丝。 额定电压必须与市电电压一致。 请勿通过延长线或多孔插排连接。 损坏的电源线必须由授权售后服务中心更换。 产品出现故障时，未经授权售后服务中心维修，禁止使用！有触电危险！ # 首次使用 开始使用产品前，请确保已按照重要安全说明和安装章节的要求完成所有准备工作。 首次使用前，请空载运行最短程序并加入洗涤剂。 首次使用时，添加专用盐前先向盐箱注入 1 升水。 由于生产过程中的质量检测，产品内可能残留少量水，这对产品无害。 # 包装材料处理 包装材料对儿童具有危险性。请将包装材料存放在儿童接触不到的安全地方。 产品包装材料由可回收材料制成。请按照回收垃圾规定正确分类处理，请勿与普通生活垃圾一起丢弃。 # 产品运输 如需搬运产品，请直立放置并从后部握持。向前倾斜可能导致内部电子部件受潮损坏。 1. 运输前拔掉产品电源。 2. 断开排水和供水连接。 3. 完全排干产品内残留的水。 # 旧产品处理 请以环保方式处理旧产品。 产品部分部件由可回收材料制成。 材料上带有回收标志及材质信息（PE、PS、POM 等）。 这些材料不应作为普通生活垃圾丢弃。 请咨询当地经销商或固体废物收集中心了解处理方法。 为儿童安全，处理前请剪断电源线，并破坏机门锁扣使其无法使用。 # 预洗"
+        },
+        {
+          "chunk_id": "健身单车手册_s001_t001_img001_Manual14_0_caption",
+          "score": 0.2737336754798889,
+          "metadata": {
+            "manual_id": "健身单车手册",
+            "type": "image_caption",
+            "chunk_id": "健身单车手册_s001_t001_img001_Manual14_0_caption",
+            "page": 1,
+            "title_path": "请遵守以下警告：阅读并理解本机上的所有警告。！仔细阅读并理解装配说明。装配产品时，请始终让旁观者和儿童远离。在得到指示前，请勿将电源连接到机器上。请勿在室外、潮湿或湿润环境中装配本机。请在合适的工作区域完成装配，远离行人通道和旁观者。本机部分部件可能较重或难以握持。进行涉及这些部件的装配步骤时，请由另一人协助。请勿独自完成需要重物搬运或姿势别扭的操作步骤。将本机放置在坚固、水平的平面上。请勿试图更改本机的设计或功能，否则可能降低本机安全性并使保修失效。如需更换零件，请仅使用Nautilus原厂替换零件及配件。未使用原厂零件可能对使用者造成危险、影响机器正常运行并使保修失效。在本机完全装配完毕并按照手册检查性能正常前，请勿使用。首次使用前，请阅读并理解随本机提供的完整手册，并妥善保管以备日后参考。请按给定顺序完成所有装配步骤。装配不当可能导致受伤或功能异常。本产品含有磁铁。近距离情况下，磁场可能干扰部分医疗设备的正常使用。在装配、维护和/或使用产品时，使用者可能靠近磁铁区域。鉴于起搏器等设备的重要性，使用本设备前请务必咨询医疗服务人员。请查阅“安全警告标签与序列号”部分，确定本产品磁铁位置。",
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual14_0.jpg\"]",
+            "bbox_json": "[]",
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual14_0.jpg"
+            ]
+          },
+          "text": "手册插图 Manual14_0.jpg，关联内容：# 请遵守以下警告：阅读并理解本机上的所有警告。！仔细阅读并理解装配说明。装配产品时，请始终让旁观者和儿童远离。在得到指示前，请勿将电源连接到机器上。请勿在室外、潮湿或湿润环境中装配本机。请在合适的工作区域完成装配，远离行人通道和旁观者。本机部分部件可能较重或难以握持。进行涉及这些部件的装配步骤时，请由另一人协助。请勿独自完成需要重物搬运或姿势别扭的操作步骤"
+        },
+        {
+          "chunk_id": "洗碗机手册_s002_t001",
+          "score": 0.27343976497650146,
+          "metadata": {
+            "chunk_id": "洗碗机手册_s002_t001",
+            "manual_id": "洗碗机手册",
+            "type": "text",
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Dish_washer_08.png\", \"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual06_0.jpg\"]",
+            "bbox_json": "[]",
+            "title_path": "概览 1. 台式（视型号而定）2. 上层喷淋臂 3. 下层碗篮 4. 下层喷淋臂 5. 过滤器 6. 控制面板 7. 机门 8. 洗涤剂盒 9. 下层喷淋臂槽 10. 餐具篮 11. 专用盐箱盖 12. 上层篮导轨 13. 带支架的上层碗篮 14. 风扇烘干系统（视型号而定）<PIC> # 技术参数 # 本产品符合以下指令： 本产品的研发、生产和销售阶段均符合欧盟相关法规中的安全要求。 2006/95/EC，89/336/EC，93/68/EC，IEC 436/DIN 44990，EN 50242 <PIC> 为提升产品品质，技术参数可能会在不事先通知的情况下变更。 本手册中的图示为示意图，可能与实际产品不完全一致。 产品标签或随附文件中标注的数值是在实验室条件下按照相关标准测得的。根据产品的使用环境和操作条件，这些数值可能会有所不同。 # 测试机构须知： 性能测试所需数据可根据要求提供。 请将申请邮件发送至以下地址： 邮件中请务必注明待测产品的型号、库存号和序列号，以及您的联系方式。产品的型号、库存号和序列号位于机门侧面的铭牌上。",
+            "page": 2,
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Dish_washer_08.png",
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual06_0.jpg"
+            ]
+          },
+          "text": "# 概览 1. 台式（视型号而定）2. 上层喷淋臂 3. 下层碗篮 4. 下层喷淋臂 5. 过滤器 6. 控制面板 7. 机门 8. 洗涤剂盒 9. 下层喷淋臂槽 10. 餐具篮 11. 专用盐箱盖 12. 上层篮导轨 13. 带支架的上层碗篮 14. 风扇烘干系统（视型号而定） [相关插图] # 技术参数 # 本产品符合以下指令： 本产品的研发、生产和销售阶段均符合欧盟相关法规中的安全要求。 2006/95/EC，89/336/EC，93/68/EC，IEC 436/DIN 44990，EN 50242 [相关插图] 为提升产品品质，技术参数可能会在不事先通知的情况下变更。 本手册中的图示为示意图，可能与实际产品不完全一致。 产品标签或随附文件中标注的数值是在实验室条件下按照相关标准测得的。根据产品的使用环境和操作条件，这些数值可能会有所不同。 # 测试机构须知： 性能测试所需数据可根据要求提供。 请将申请邮件发送至以下地址： 邮件中请务必注明待测产品的型号、库存号和序列号，以及您的联系方式。产品的型号、库存号和序列号位于机门侧面的铭牌上。"
+        },
+        {
+          "chunk_id": "汇总英文手册_s237_t001",
+          "score": 0.2578023076057434,
+          "metadata": {
+            "bbox_json": "[]",
+            "type": "text",
+            "manual_id": "汇总英文手册",
+            "title_path": "Product Safety Guide  Read this guide before attempting to operate the product, or before attempting any maintenance, and ensure that you follow all warnings and instructions marked on the product. If you have concerns about how to use your product safely after reading this guide, contact brand of the fax customer service or your local brand of the fax dealer. Failure to follow these instructions may result in an increased risk of personal injury or damage to property, including through fire, electrical shock, burns or suffocation. brand of the fax shall not be liable for the damage caused where the product owner has failed to follow the instructions set out in this guide or on the product.  For more advanced instructions, information, and product specifications, see the  Online User's Guide.  # Symbols and Conventions Used in the Documentation  Prohibition icons indicate actions that must not be performed.",
+            "linked_images_json": "[]",
+            "page": 237,
+            "chunk_id": "汇总英文手册_s237_t001",
+            "bbox": [],
+            "linked_images": []
+          },
+          "text": "# Product Safety Guide Read this guide before attempting to operate the product, or before attempting any maintenance, and ensure that you follow all warnings and instructions marked on the product. If you have concerns about how to use your product safely after reading this guide, contact brand of the fax customer service or your local brand of the fax dealer. Failure to follow these instructions may result in an increased risk of personal injury or damage to property, including through fire, electrical shock, burns or suffocation. brand of the fax shall not be liable for the damage caused where the product owner has failed to follow the instructions set out in this guide or on the product. For more advanced instructions, information, and product specifications, see the Online User's Guide. # Symbols and Conventions Used in the Documentation Prohibition icons indicate actions that must not be performed."
+        },
+        {
+          "chunk_id": "人体工学椅手册_s001_t001_img002_Manual02_1_caption",
+          "score": 0.2570371627807617,
+          "metadata": {
+            "chunk_id": "人体工学椅手册_s001_t001_img002_Manual02_1_caption",
+            "title_path": "组装说明 请阅读本手册",
+            "type": "image_caption",
+            "linked_images_json": "[\"E:\\\\com\\\\multimodal_agent\\\\知识库资料\\\\插图\\\\Manual02_1.jpg\"]",
+            "bbox_json": "[]",
+            "manual_id": "人体工学椅手册",
+            "page": 1,
+            "bbox": [],
+            "linked_images": [
+              "E:\\com\\multimodal_agent\\知识库资料\\插图\\Manual02_1.jpg"
+            ]
+          },
+          "text": "手册插图 Manual02_1.jpg，关联内容：# 组装说明 请阅读本手册 在阅读并理解本手册中的说明前，请勿使用本产品。请妥善保管本手册以备日后查阅。检查各类配件 配件详情 [相关插图] 使用椅子前须知 安装说明 请保留原包装箱，以备可能需要退换产品时使用。用螺丝将 C1 与 C2 组装在一起 [相关插图] 安装脚轮。用底座盖盖住底座中心，并安装气杆。 [相关插图] 安装底盘。 [相关插图] 安装脚踏，"
+        }
+      ],
+      "confidence": "normal"
+    },
+    "validation": {
+      "id": "appendix3_5",
+      "question": "?????????????????10?????????????????????????????????????????",
+      "confidence": "normal",
+      "sources": "洗碗机手册_s002_t003;健身单车手册_s001_t001_img001_Manual14_0_caption;洗碗机手册_s002_t001;汇总英文手册_s237_t001;人体工学椅手册_s001_t001_img002_Manual02_1_caption",
+      "keyword_recall": 0.0,
+      "keyword_hits": "",
+      "source_hits": "",
+      "pass_basic": false,
+      "answer": "用户的问题似乎是一个错误输入，可能是由于乱码导致的。为了更好地帮助您，请提供一个清晰的问题或者描述一下您遇到的具体问题。如果您是在询问关于某个产品的安装步骤，可以尝试重新输入您的问题，以便我能为您提供准确的帮助。  参考来源：洗碗机手册，第2页，标题：概览"
+    }
+  }
+]
