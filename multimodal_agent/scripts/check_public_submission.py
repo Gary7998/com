@@ -209,7 +209,7 @@ def _check_answer_quality(
         cjk = sum(1 for char in answer if "\u4e00" <= char <= "\u9fff")
         if ascii_letters <= max(30, cjk):
             suspected_notes.append("english_question_non_english_answer")
-        if "汇总英文手册" not in answer:
+        if "汇总英文手册" not in answer and "English Manual" not in answer:
             suspected_notes.append("english_manual_source_missing")
     elif route_name == "manual_zh":
         if not any(term in answer for term in ("步骤", "说明", "操作", "注意", "结论")):

@@ -20,7 +20,7 @@ class ParsedTextManual:
 
 
 class TextManualParser:
-    def __init__(self, image_dir: str | Path, chunk_max_chars: int = 600):
+    def __init__(self, image_dir: str | Path, chunk_max_chars: int = 520):
         self.image_dir = Path(image_dir)
         self.chunk_max_chars = chunk_max_chars
         self._image_index = self._build_image_index(self.image_dir)
@@ -129,6 +129,7 @@ class TextManualParser:
         sections = self._split_sections(text)
         chunks: list[dict[str, Any]] = []
         image_cursor = 0
+        current_product_id = ""
 
         for section_index, section in enumerate(sections, start=1):
             title_path, section_text = self._extract_title(section)
@@ -144,11 +145,15 @@ class TextManualParser:
                 clean_text = self._clean_text(part)
                 if not clean_text:
                     continue
+                product_id = self._infer_product_id(manual_id, title_path, clean_text, linked_images, current_product_id)
+                if product_id:
+                    current_product_id = product_id
                 chunk_id = f"{manual_id}_s{section_index:03d}_t{part_index:03d}"
                 chunks.append(
                     {
                         "chunk_id": chunk_id,
                         "manual_id": manual_id,
+                        "product_id": product_id,
                         "page": section_index,
                         "type": "text",
                         "title_path": title_path,
@@ -167,10 +172,11 @@ class TextManualParser:
                                 f"_img{linked_index:03d}_{image_name}_caption"
                             ),
                             "manual_id": manual_id,
+                            "product_id": product_id,
                             "page": section_index,
                             "type": "image_caption",
                             "title_path": title_path,
-                            "text": f"手册插图 {Path(image_path).name}，关联内容：{clean_text[:180]}",
+                            "text": self._caption_text(manual_id, title_path, clean_text, image_path, product_id),
                             "bbox": [],
                             "linked_images": [image_path],
                             "image_path": image_path,
@@ -181,6 +187,7 @@ class TextManualParser:
 
     def _split_sections(self, text: str) -> list[str]:
         normalized = text.replace("\\n", "\n")
+        normalized = re.sub(r"\s+(#{1,4}\s+)", r"\n\1", normalized)
         pieces = re.split(r"(?=^#\s*)", normalized, flags=re.MULTILINE)
         sections = [piece.strip() for piece in pieces if piece.strip()]
         return sections or [normalized.strip()]
@@ -191,14 +198,19 @@ class TextManualParser:
             return "", ""
         first = lines[0]
         if first.startswith("#"):
-            title = first.lstrip("#").strip()
+            title = self._clean_text(first.lstrip("#").strip())[:180]
             return title, "\n".join(lines)
         return "", "\n".join(lines)
 
     def _split_long_text(self, text: str) -> list[str]:
         if len(text) <= self.chunk_max_chars:
             return [text]
-        paragraphs = [line.strip() for line in text.splitlines() if line.strip()]
+        paragraphs = []
+        for line in text.splitlines():
+            line = line.strip()
+            if not line:
+                continue
+            paragraphs.extend(self._split_long_paragraph(line))
         parts: list[str] = []
         current = ""
         for paragraph in paragraphs:
@@ -213,6 +225,80 @@ class TextManualParser:
 
     def _clean_text(self, text: str) -> str:
         return re.sub(r"\s+", " ", text.replace("<PIC>", " [相关插图] ")).strip()
+
+    def _split_long_paragraph(self, paragraph: str) -> list[str]:
+        if len(paragraph) <= self.chunk_max_chars:
+            return [paragraph]
+        sentences = [
+            item.strip()
+            for item in re.split(r"(?<=[。！？.!?])\s+|(?<=[。！？])", paragraph)
+            if item.strip()
+        ]
+        if len(sentences) <= 1:
+            sentences = [
+                item.strip()
+                for item in re.split(r"(?<=[.;；])\s+|(?<=,)\s+(?=[A-Z0-9])", paragraph)
+                if item.strip()
+            ]
+        parts: list[str] = []
+        current = ""
+        for sentence in sentences:
+            if current and len(current) + len(sentence) + 1 > self.chunk_max_chars:
+                parts.append(current)
+                current = sentence
+            else:
+                current = f"{current} {sentence}".strip() if current else sentence
+        if current:
+            parts.append(current)
+        return parts or [paragraph[: self.chunk_max_chars]]
+
+    def _caption_text(self, manual_id: str, title: str, text: str, image_path: str | Path, product_id: str) -> str:
+        image_name = Path(image_path).name
+        compact_title = self._clean_text(title or text)[:140]
+        if manual_id == "汇总英文手册":
+            product = product_id.replace("_", " ") if product_id else "manual"
+            return f"Figure {image_name} for {product}: {compact_title}"
+        return f"手册插图 {image_name}：{compact_title}"
+
+    def _infer_product_id(
+        self,
+        manual_id: str,
+        title: str,
+        text: str,
+        linked_images: list[str],
+        current_product_id: str,
+    ) -> str:
+        if manual_id != "汇总英文手册":
+            return ""
+        haystack = " ".join([title, text, " ".join(Path(path).stem for path in linked_images)]).lower()
+        aliases = {
+            "camera": ("camera", "eos", "lens", "shutter", "battery pack", "cp direct"),
+            "boat": ("jet boat", "boat", "bimini", "sailing", "jet wash", "anchor light"),
+            "jetski": ("jetski", "personal watercraft", "watercraft", "qsts", "boarding", "deep water"),
+            "motherboard": ("motherboard", "bios", "pci express", "com)", "tpm", "asus", "connector"),
+            "pressure_cooker": ("pressure cooker", "air fryer", "quick release", "float valve", "anti-block shield", "silicone cap"),
+            "electric_toothbrush": ("electric toothbrush", "toothbrush", "brushsync", "oral care", "intensity"),
+            "coffee": ("coffee", "espresso", "lungo", "descaling"),
+            "earphones": ("earphones", "earbuds", "headphones"),
+            "ereader": ("ereader", "e-reader", "ebook", "photo viewer", "navigation keys"),
+            "fax": ("fax", "facsimile"),
+            "grill": ("grill", "charcoal"),
+            "landline": ("landline", "telephone"),
+            "lawn_mower": ("lawn mower", "mower", "blade-control", "anti-scalp", "engine oil"),
+            "microwave": ("microwave", "over-the-range", "charcoal filter", "turntable"),
+            "vacuum": ("vacuum", "home base", "dust bin"),
+            "snowmobile": ("snowmobile",),
+            "television": ("television", "tv", "caption", "on-screen text"),
+            "antenna": ("antenna",),
+        }
+        best_product = current_product_id
+        best_score = 0
+        for product_id, terms in aliases.items():
+            score = sum(3 if " " in term else 1 for term in terms if term in haystack)
+            if score > best_score:
+                best_product = product_id
+                best_score = score
+        return best_product
 
     def _build_image_index(self, image_dir: Path) -> dict[str, Path]:
         if not image_dir.exists():

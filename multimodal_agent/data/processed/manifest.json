@@ -1,13 +1,13 @@
 {
-  "created_at": "2026-05-29T04:56:12.357274+00:00",
+  "created_at": "2026-05-31T15:19:43.303410+00:00",
   "source_type": "txt_manuals",
   "manual_count": 21,
-  "chunk_count": 4462,
+  "chunk_count": 7385,
   "image_file_count": 2608,
   "manuals": [
     {
       "manual_id": "VR头显手册",
-      "source_path": "E:\\com\\multimodal_agent\\知识库资料\\VR头显手册.txt",
+      "source_path": "知识库资料\\VR头显手册.txt",
       "chunk_count": 46,
       "declared_image_count": 10,
       "linked_image_count": 20,
@@ -15,87 +15,87 @@
     },
     {
       "manual_id": "人体工学椅手册",
-      "source_path": "E:\\com\\multimodal_agent\\知识库资料\\人体工学椅手册.txt",
-      "chunk_count": 17,
+      "source_path": "知识库资料\\人体工学椅手册.txt",
+      "chunk_count": 18,
       "declared_image_count": 16,
       "linked_image_count": 32,
       "sha256": "8e4dfb6e4a20a16f66ec7c8b8918dd762821848c96b45a7c0c8c0507e40bd860"
     },
     {
       "manual_id": "健身单车手册",
-      "source_path": "E:\\com\\multimodal_agent\\知识库资料\\健身单车手册.txt",
-      "chunk_count": 58,
+      "source_path": "知识库资料\\健身单车手册.txt",
+      "chunk_count": 81,
       "declared_image_count": 43,
       "linked_image_count": 86,
       "sha256": "6301ead1df84f3cadb2cf67da5d7d3f5c95650326fc5ec6895cde0a6bce917d3"
     },
     {
       "manual_id": "健身追踪器手册",
-      "source_path": "E:\\com\\multimodal_agent\\知识库资料\\健身追踪器手册.txt",
-      "chunk_count": 126,
+      "source_path": "知识库资料\\健身追踪器手册.txt",
+      "chunk_count": 146,
       "declared_image_count": 57,
       "linked_image_count": 114,
       "sha256": "f117751f910a986ddaac2c4d93c957a6841e5a33f3c46a112296598b981af04f"
     },
     {
       "manual_id": "儿童电动摩托车手册",
-      "source_path": "E:\\com\\multimodal_agent\\知识库资料\\儿童电动摩托车手册.txt",
-      "chunk_count": 33,
+      "source_path": "知识库资料\\儿童电动摩托车手册.txt",
+      "chunk_count": 53,
       "declared_image_count": 23,
       "linked_image_count": 46,
       "sha256": "d53505c44a8bed2156a3babd032469cb77291580f73809287bd84ce87764939c"
     },
     {
       "manual_id": "冰箱手册",
-      "source_path": "E:\\com\\multimodal_agent\\知识库资料\\冰箱手册.txt",
-      "chunk_count": 74,
+      "source_path": "知识库资料\\冰箱手册.txt",
+      "chunk_count": 182,
       "declared_image_count": 58,
       "linked_image_count": 116,
       "sha256": "cb78a8de832e0ebbc3ac7f84765d0bb76f5437923dab53840f5ca9c9a42bd32b"
     },
     {
       "manual_id": "功能键盘手册",
-      "source_path": "E:\\com\\multimodal_agent\\知识库资料\\功能键盘手册.txt",
-      "chunk_count": 39,
+      "source_path": "知识库资料\\功能键盘手册.txt",
+      "chunk_count": 64,
       "declared_image_count": 19,
       "linked_image_count": 38,
       "sha256": "12c209a96225dcce80d4ed52154e9b302d04b3d29a491e3ba87f20af9369fcb7"
     },
     {
       "manual_id": "发电机手册",
-      "source_path": "E:\\com\\multimodal_agent\\知识库资料\\发电机手册.txt",
-      "chunk_count": 163,
+      "source_path": "知识库资料\\发电机手册.txt",
+      "chunk_count": 165,
       "declared_image_count": 101,
       "linked_image_count": 202,
       "sha256": "939d74103b955433e26ae9cdfc9cba7ebba0cb2f562b6706421bd6040fbb1520"
     },
     {
       "manual_id": "可编程温控器手册",
-      "source_path": "E:\\com\\multimodal_agent\\知识库资料\\可编程温控器手册.txt",
-      "chunk_count": 71,
+      "source_path": "知识库资料\\可编程温控器手册.txt",
+      "chunk_count": 104,
       "declared_image_count": 58,
       "linked_image_count": 114,
       "sha256": "ea91aeafef528c1b1f5170ae054cc4c1b879be954fb79e056a061562aa829291"
     },
     {
       "manual_id": "吹风机手册",
-      "source_path": "E:\\com\\multimodal_agent\\知识库资料\\吹风机手册.txt",
-      "chunk_count": 56,
+      "source_path": "知识库资料\\吹风机手册.txt",
+      "chunk_count": 111,
       "declared_image_count": 54,
       "linked_image_count": 108,
       "sha256": "b706824aeeccf168535023ec2b4b83dd1ba9aae49c881ecc2d75a4132f3265b8"
     },
     {
       "manual_id": "摩托艇手册",
-      "source_path": "E:\\com\\multimodal_agent\\知识库资料\\摩托艇手册.txt",
-      "chunk_count": 101,
+      "source_path": "知识库资料\\摩托艇手册.txt",
+      "chunk_count": 106,
       "declared_image_count": 35,
       "linked_image_count": 70,
       "sha256": "952fb068336410f2ed6ba39a3341f51b39d9567ff1ffe4b64f23062bbf77c6ee"
     },
     {
       "manual_id": "水泵手册",
-      "source_path": "E:\\com\\multimodal_agent\\知识库资料\\水泵手册.txt",
+      "source_path": "知识库资料\\水泵手册.txt",
       "chunk_count": 130,
       "declared_image_count": 78,
       "linked_image_count": 156,
@@ -103,72 +103,72 @@
     },
     {
       "manual_id": "汇总英文手册",
-      "source_path": "E:\\com\\multimodal_agent\\知识库资料\\汇总英文手册.txt",
-      "chunk_count": 3064,
+      "source_path": "知识库资料\\汇总英文手册.txt",
+      "chunk_count": 5488,
       "declared_image_count": 1783,
       "linked_image_count": 3566,
       "sha256": "9d15bd34a36a53679d8046f69f1c5d2fc72616e42df132cb893a4bd5eaed7b6c"
     },
     {
       "manual_id": "洗碗机手册",
-      "source_path": "E:\\com\\multimodal_agent\\知识库资料\\洗碗机手册.txt",
-      "chunk_count": 50,
+      "source_path": "知识库资料\\洗碗机手册.txt",
+      "chunk_count": 115,
       "declared_image_count": 30,
       "linked_image_count": 58,
       "sha256": "f3b8ae2efefd98fb5490646d8dc595bc76a2a12652cab30aab582f300307f8cf"
     },
     {
       "manual_id": "烤箱手册",
-      "source_path": "E:\\com\\multimodal_agent\\知识库资料\\烤箱手册.txt",
-      "chunk_count": 43,
+      "source_path": "知识库资料\\烤箱手册.txt",
+      "chunk_count": 50,
       "declared_image_count": 30,
       "linked_image_count": 60,
       "sha256": "757ecf86529744eea17528a4bf4665347d28f7bb45806d0ef16d914fa20efee9"
     },
     {
       "manual_id": "电钻手册",
-      "source_path": "E:\\com\\multimodal_agent\\知识库资料\\电钻手册.txt",
-      "chunk_count": 32,
+      "source_path": "知识库资料\\电钻手册.txt",
+      "chunk_count": 75,
       "declared_image_count": 26,
       "linked_image_count": 52,
       "sha256": "8348312dd1a0e4843a79fdb3d2866b3fcb63dd33911ff60eee6e7b3c4e37edde"
     },
     {
       "manual_id": "相机手册",
-      "source_path": "E:\\com\\multimodal_agent\\知识库资料\\相机手册.txt",
-      "chunk_count": 155,
+      "source_path": "知识库资料\\相机手册.txt",
+      "chunk_count": 191,
       "declared_image_count": 87,
       "linked_image_count": 174,
       "sha256": "bb92354dd610c3714b8b9c3752b98717cb13c01cdb19d2647979af422422d660"
     },
     {
       "manual_id": "空气净化器手册",
-      "source_path": "E:\\com\\multimodal_agent\\知识库资料\\空气净化器手册.txt",
-      "chunk_count": 28,
+      "source_path": "知识库资料\\空气净化器手册.txt",
+      "chunk_count": 55,
       "declared_image_count": 27,
       "linked_image_count": 54,
       "sha256": "342def2894dcb87e3579ac8feaabddc206934f3ff9eb023c7bc488a9a06bec8b"
     },
     {
       "manual_id": "空调手册",
-      "source_path": "E:\\com\\multimodal_agent\\知识库资料\\空调手册.txt",
-      "chunk_count": 120,
+      "source_path": "知识库资料\\空调手册.txt",
+      "chunk_count": 121,
       "declared_image_count": 36,
       "linked_image_count": 72,
       "sha256": "4b780009856aafd0dfdb6723db4928e5b7bab51ebcedd3c9999182b8b308b62f"
     },
     {
       "manual_id": "蒸汽清洁机手册",
-      "source_path": "E:\\com\\multimodal_agent\\知识库资料\\蒸汽清洁机手册.txt",
-      "chunk_count": 26,
+      "source_path": "知识库资料\\蒸汽清洁机手册.txt",
+      "chunk_count": 41,
       "declared_image_count": 17,
       "linked_image_count": 34,
       "sha256": "a5b737b57484b9005ed1596948434541f945123935f826a86d228028d88213d9"
     },
     {
       "manual_id": "蓝牙激光鼠标手册",
-      "source_path": "E:\\com\\multimodal_agent\\知识库资料\\蓝牙激光鼠标手册.txt",
-      "chunk_count": 30,
+      "source_path": "知识库资料\\蓝牙激光鼠标手册.txt",
+      "chunk_count": 43,
       "declared_image_count": 19,
       "linked_image_count": 38,
       "sha256": "254af8314f4cb4d8c2090c924744b408fdcce0521a14f13d711da6934c995cec"
@@ -176,7 +176,7 @@
   ],
   "parser": {
     "name": "TextManualParser",
-    "chunk_max_chars": 600,
+    "chunk_max_chars": 520,
     "pic_marker": "<PIC>"
   },
   "vector_index": {

@@ -14,9 +14,11 @@ def to_chroma_metadata(chunk: dict[str, Any]) -> dict[str, Any]:
     return {
         "chunk_id": chunk["chunk_id"],
         "manual_id": chunk["manual_id"],
+        "product_id": chunk.get("product_id", ""),
         "page": int(chunk["page"]),
         "type": chunk["type"],
         "title_path": chunk.get("title_path", ""),
+        "image_path": chunk.get("image_path", ""),
         "bbox_json": json.dumps(chunk.get("bbox", []), ensure_ascii=False),
         "linked_images_json": json.dumps(chunk.get("linked_images", []), ensure_ascii=False),
     }
@@ -106,21 +108,20 @@ class KnowledgeBaseBuilder:
         metadatas = [to_chroma_metadata(chunk) for chunk in chunks]
 
         client = chromadb.PersistentClient(path=str(chroma_dir))
-        collection = client.get_or_create_collection(name=self.config.retrieval.collection_name)
-        existing = collection.get(ids=ids, include=[])
-        existing_ids = set(existing.get("ids", []))
-        new_rows = [
-            (row_id, doc, metadata, embedding)
-            for row_id, doc, metadata, embedding in zip(ids, documents, metadatas, embeddings)
-            if row_id not in existing_ids
-        ]
-        if not new_rows:
-            return model_ref
+        collection_name = self.config.retrieval.collection_name
+        try:
+            client.delete_collection(name=collection_name)
+        except Exception:
+            pass
+        collection = client.get_or_create_collection(name=collection_name)
 
-        collection.add(
-            ids=[row[0] for row in new_rows],
-            documents=[row[1] for row in new_rows],
-            metadatas=[row[2] for row in new_rows],
-            embeddings=[row[3] for row in new_rows],
-        )
+        batch_size = 5000
+        for start in range(0, len(ids), batch_size):
+            end = start + batch_size
+            collection.add(
+                ids=ids[start:end],
+                documents=documents[start:end],
+                metadatas=metadatas[start:end],
+                embeddings=embeddings[start:end],
+            )
         return model_ref

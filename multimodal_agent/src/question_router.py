@@ -77,6 +77,7 @@ def route_question(question: str) -> dict[str, Any]:
     normalized = normalize_question(question)
     language = "en" if _is_english(normalized) else "zh"
     manual_hint = _manual_hint(normalized, language)
+    product_hint = _product_hint(normalized, language, manual_hint)
     policy_category = "" if manual_hint else _policy_category(normalized)
 
     if manual_hint:
@@ -90,6 +91,7 @@ def route_question(question: str) -> dict[str, Any]:
         "route": route,
         "policy_category": policy_category,
         "manual_hint": manual_hint,
+        "product_hint": product_hint,
         "language": language,
         "question_type": _question_type(normalized, route, policy_category),
         "keywords": _matched_keywords(normalized, manual_hint, policy_category),
@@ -120,6 +122,50 @@ def _manual_hint(text: str, language: str) -> str:
         if any(keyword.lower() in lowered for keyword in keywords):
             return manual_id
     return ""
+
+
+def _product_hint(text: str, language: str, manual_hint: str) -> str:
+    lowered = text.lower()
+    if language == "en":
+        explicit_aliases = (
+            ("snowmobile", ("snowmobile",)),
+            ("electric toothbrush", ("electric toothbrush", "toothbrush")),
+            ("pressure cooker", ("pressure cooker", "air fryer", "multi-use pressure cooker")),
+            ("motherboard", ("motherboard",)),
+            ("jetski", ("jetski", "personal watercraft")),
+            ("ereader", ("ereader", "e-reader")),
+            ("lawn mower", ("lawn mower", "mower")),
+            ("television", ("television", "tv")),
+            ("microwave", ("microwave", "over-the-range")),
+            ("camera", ("camera",)),
+            ("earphones", ("earphones", "earbuds", "headphones")),
+            ("fax", ("fax", "facsimile")),
+            ("boat", ("boat", "jet boat")),
+        )
+        for product, terms in explicit_aliases:
+            if any(term in lowered for term in terms):
+                return product
+        aliases = (
+            ("electric toothbrush", ("electric toothbrush", "toothbrush", "brushsync", "oral care")),
+            ("pressure cooker", ("pressure cooker", "air fryer", "quick release", "pressure cooking")),
+            ("motherboard", ("motherboard", "pci express", "bios", "asus", "slot")),
+            ("jetski", ("jetski", "personal watercraft", "watercraft", "vessels")),
+            ("snowmobile", ("snowmobile",)),
+            ("boat", ("boat", "jet thrust nozzle", "pre-operation", "jet wash", "bimini")),
+            ("camera", ("camera", "battery pack", "lens", "shutter", "eos")),
+            ("earphones", ("earphones", "earbuds", "headphones")),
+            ("ereader", ("ereader", "e-reader", "kindle")),
+            ("fax", ("fax", "facsimile")),
+            ("television", ("television", "tv")),
+            ("vacuum", ("vacuum", "cleaner")),
+            ("microwave", ("microwave",)),
+            ("lawn mower", ("lawn mower", "mower")),
+        )
+        for product, terms in aliases:
+            if any(term in lowered for term in terms):
+                return product
+        return ""
+    return manual_hint.replace("手册", "") if manual_hint else ""
 
 
 def _policy_category(text: str) -> str:
